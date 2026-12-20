@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Language Models | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/language-models/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/language-models/index.xml" rel="self" type="application/rss+xml" />
+    <description>Language Models</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 20 May 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>Language Models</title>
+      <link>https://gyeongtaekang.github.io/en/tag/language-models/</link>
+    </image>
+    
+    <item>
+      <title>Reducing Hallucination by Mitigating Attention Sinks with Register Tokens</title>
+      <link>https://gyeongtaekang.github.io/en/field/07-register-token/</link>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/07-register-token/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+A POSTECH natural language processing course project, done in a team of three, testing whether register tokens can relieve the &#34;attention sink&#34; in language models, where attention piles onto a single meaningless token, and whether that reduces hallucination.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;Problem&lt;/strong&gt;&lt;br&gt;
+Transformer language models give disproportionate attention to a few tokens that carry no meaning, such as the beginning-of-sequence token. This interferes with information flow and is considered one cause of hallucination.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Idea&lt;/strong&gt;&lt;br&gt;
+In vision transformers, adding learnable register tokens has relieved a similar problem. We checked whether the same approach works for language model inference.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Method&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The weights of Llama-3.1-8B were frozen, and only the embeddings of four register tokens placed at the start of the sequence were trained.&lt;/li&gt;
+&lt;li&gt;Attention distributions before and after training were compared layer by layer.&lt;/li&gt;
+&lt;li&gt;Accuracy changes were measured on MMLU questions the model was uncertain about.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Results&lt;/strong&gt;&lt;br&gt;
+The register tokens absorbed attention in place of the beginning-of-sequence token in every layer, and accuracy on uncertain questions rose slightly. The gain was small, so a larger evaluation is needed before claiming an effect.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

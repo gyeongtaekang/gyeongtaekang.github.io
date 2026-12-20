@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<!-- This site was created with Hugo Blox. https://hugoblox.com -->
+<!-- Last Published: 2026년 12월 20일 --><html lang="ko" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <link rel="stylesheet" href="/css/vendor-bundle.min.css" media="print" onload="this.media='all'">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css" integrity="sha512-IW0nhlW5MgNydsXJO40En2EoCkTTjZhI3yuODrZIc8cQ4h1XcF53PsqDHa09NqnkXuIe0Oiyyj171BqZFwISBw==" crossorigin="anonymous" media="print" onload="this.media='all'">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.css" integrity="" crossorigin="anonymous" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/wowchemy.css" />
+    <link rel="stylesheet" href="/css/libs/chroma/github-light.min.css" title="hl-light" media="print" onload="this.media='all'" >
+    <link rel="stylesheet" href="/css/libs/chroma/dracula.min.css" title="hl-dark" media="print" onload="this.media='all'" disabled>
+  <meta name="google-site-verification" content="foEXPySUXat0TT5_gVbfRU_Qr7K2dtrR69ChBilLuhs" />
+  <meta name="author" content="강경태" />
+<meta name="description" content="
+언어 모델의 어텐션이 의미 없는 토큰 하나에 몰리는 &#39;어텐션 싱크&#39; 현상을 레지스터 토큰으로 완화하면 환각이 줄어드는지 실험한 POSTECH 자연어처리 수업 프로젝트입니다. 3인 팀으로 수행했습니다." />
+  <link rel="alternate" hreflang="en" href="https://gyeongtaekang.github.io/en/field/07-register-token/" />
+<link rel="alternate" hreflang="ko" href="https://gyeongtaekang.github.io/field/07-register-token/" />
+<link rel="canonical" href="https://gyeongtaekang.github.io/field/07-register-token/" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+<link rel="icon" type="image/png" href="/media/icon_hu019888003e7a053d4576e1464751eb51_859407_32x32_fill_lanczos_center_3.png" />
+<link rel="apple-touch-icon" type="image/png" href="/media/icon_hu019888003e7a053d4576e1464751eb51_859407_180x180_fill_lanczos_center_3.png" />
+<meta name="theme-color" content="#1f4e79" />
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://gyeongtaekang.github.io/field/07-register-token/featured.jpg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="강경태 | 의료 인공지능 연구" />
+<meta property="og:url" content="https://gyeongtaekang.github.io/field/07-register-token/" />
+<meta property="og:title" content="레지스터 토큰으로 어텐션 싱크를 완화해 언어 모델의 환각 줄이기 | 강경태 | 의료 인공지능 연구" />
+<meta property="og:description" content="
+언어 모델의 어텐션이 의미 없는 토큰 하나에 몰리는 &#39;어텐션 싱크&#39; 현상을 레지스터 토큰으로 완화하면 환각이 줄어드는지 실험한 POSTECH 자연어처리 수업 프로젝트입니다. 3인 팀으로 수행했습니다." /><meta property="og:image" content="https://gyeongtaekang.github.io/field/07-register-token/featured.jpg" /><meta property="og:locale" content="ko" />
+    <meta
+      property="article:published_time"
+      content="2026-05-20T00:00:00&#43;00:00"
+    />
+    <meta property="article:modified_time" content="2026-05-20T00:00:00&#43;00:00">
+  <title>레지스터 토큰으로 어텐션 싱크를 완화해 언어 모델의 환각 줄이기 | 강경태 | 의료 인공지능 연구</title>
+</head>
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="73d8313e4df7daefa06c3dfe495f0cd9" >
+  <script src="/js/wowchemy-init.min.js"></script>
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>검색</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div id="search-box">
+        <input name="q" id="search-query" placeholder="검색..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="검색...">
+      </div>
+    </section>
+    <section class="section-search-results">
+      <div id="search-hits">
+      </div>
+    </section>
+  </div>
+</aside>
+  <div class="page-header header--fixed">
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+    <div class="container-xl">
+      <div class="d-none d-lg-inline-flex">
+        <a class="navbar-brand" href="/"><img src="/media/logo_hucb416709a018607b1201a39a8f06a527_97614_0x70_resize_lanczos_3.png" alt="강경태 | 의료 인공지능 연구"
+            ></a>
+      </div>
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="네비게이션">
+      <span><i class="fas fa-bars"></i></span>
+      </button>
+      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+        <a class="navbar-brand" href="/"><img src="/media/logo_hucb416709a018607b1201a39a8f06a527_97614_0x70_resize_lanczos_3.png" alt="강경태 | 의료 인공지능 연구"
+          ></a>
+      </div>
+      <div class="navbar-collapse main-menu-item collapse justify-content-center" id="navbar-content">
+        <ul class="navbar-nav d-md-inline-flex">
+          <li class="nav-item">
+            <a class="nav-link " href="/about/"><span>소개</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="/research/"><span>연구</span></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true"><span>프로젝트와 개발</span><span class="caret"></span></a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="/projects/"><span>개요</span></a>
+                <a class="dropdown-item" href="/field/"><span>프로젝트 글</span></a>
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true"><span>이력</span><span class="caret"></span></a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="/spec/"><span>이력 요약</span></a>
+                <a class="dropdown-item" href="/campus-life/awards/"><span>수상</span></a>
+                <a class="dropdown-item" href="/campus-life/activities/"><span>활동 이력</span></a>
+                <a class="dropdown-item" href="/post/"><span>수상 소식</span></a>
+                <a class="dropdown-item" href="/notification/"><span>발표·공모전 기록</span></a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="/life/"><span>일상과 취미</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="/contact/"><span>연락처</span></a>
+          </li>
+        </ul>
+      </div>
+      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+        <li class="nav-item">
+          <a class="nav-link js-search" href="#" aria-label="검색"><i class="fas fa-search" aria-hidden="true"></i></a>
+        </li>
+        <li class="nav-item dropdown theme-dropdown">
+          <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+            <i class="fas fa-moon" aria-hidden="true"></i></a>
+          <div class="dropdown-menu">
+            <a href="#" class="dropdown-item js-set-theme-light">
+              <span>Light</span></a>
+            <a href="#" class="dropdown-item js-set-theme-dark">
+              <span>Dark</span></a>
+            <a href="#" class="dropdown-item js-set-theme-auto">
+              <span>Automatic</span></a>
+          </div>
+        </li>
+        <li class="nav-item dropdown i18n-dropdown">
+          <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown"
+             aria-haspopup="true" aria-label="Languages">
+            <i class="fas fa-globe mr-1" aria-hidden="true"></i><span class="d-none d-lg-inline">한국어</span></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-item dropdown-item-active">
+              <span>한국어</span>
+            </div>
+            <a class="dropdown-item" href="/en/field/07-register-token/">
+              <span>English</span></a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+  </div>
+  <div class="page-body">
+    <article class="article">
+<div class="article-container pt-3">
+  <h1>레지스터 토큰으로 어텐션 싱크를 완화해 언어 모델의 환각 줄이기</h1>
+<div class="article-metadata">
+  <span class="article-date">
+    5월 20, 2026
+  </span>
+</div>
+</div>
+<div class="article-header article-container featured-image-wrapper mt-4 mb-4" style="max-width: 720px; max-height: 405px;">
+  <div style="position: relative">
+    <img src="/field/07-register-token/featured_huc996d14c6df97009f05f931d6eeec47c_65362_6ed5a78e3dcc0ef9b0c25920c149c8b5.webp" width="720" height="405" alt="" class="featured-image">
+  </div>
+</div>
+  <div class="article-container">
+    <div class="article-style">
+      <div class="justify-text">
+언어 모델의 어텐션이 의미 없는 토큰 하나에 몰리는 '어텐션 싱크' 현상을 레지스터 토큰으로 완화하면 환각이 줄어드는지 실험한 POSTECH 자연어처리 수업 프로젝트입니다. 3인 팀으로 수행했습니다.
+<br>
+<p><strong>문제</strong><br>
+트랜스포머 언어 모델은 문장 시작 토큰처럼 의미가 없는 소수의 토큰에 어텐션을 과도하게 배분합니다. 이 현상은 정보 전달을 방해하고 환각의 원인 중 하나로 지목됩니다.</p>
+<p><strong>아이디어</strong><br>
+비전 트랜스포머에서는 학습 가능한 레지스터 토큰을 추가해 비슷한 문제를 완화한 연구가 있습니다. 같은 방법이 언어 모델의 추론에서도 통하는지 확인했습니다.</p>
+<p><strong>방법</strong></p>
+<ul>
+<li>Llama-3.1-8B의 가중치는 고정하고, 문장 앞에 넣은 레지스터 토큰 4개의 임베딩만 학습했습니다.</li>
+<li>학습 전후의 어텐션 분포를 층별로 비교했습니다.</li>
+<li>MMLU에서 모델이 불확실해하는 문항을 골라 정확도 변화를 측정했습니다.</li>
+</ul>
+<p><strong>결과</strong><br>
+레지스터 토큰이 문장 시작 토큰 대신 어텐션을 흡수하는 것을 모든 층에서 확인했고, 불확실한 문항에서 정확도가 소폭 올랐습니다. 다만 향상 폭이 작아, 효과를 주장하려면 더 큰 평가가 필요합니다.</p>
+</div>
+    </div>
+<div class="article-tags">
+  <a class="badge badge-light" href="/tag/%EC%97%B0%EA%B5%AC/">연구</a>
+  <a class="badge badge-light" href="/tag/%ED%99%98%EA%B0%81/">환각</a>
+  <a class="badge badge-light" href="/tag/%EC%96%B8%EC%96%B4-%EB%AA%A8%EB%8D%B8/">언어 모델</a>
+  <a class="badge badge-light" href="/tag/%EC%96%B4%ED%85%90%EC%85%98/">어텐션</a>
+  <a class="badge badge-light" href="/tag/%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0-%ED%86%A0%ED%81%B0/">레지스터 토큰</a>
+  <a class="badge badge-light" href="/tag/%EC%9E%90%EC%97%B0%EC%96%B4%EC%B2%98%EB%A6%AC/">자연어처리</a>
+</div>
+<div class="share-box">
+  <ul class="share">
+      <li>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgyeongtaekang.github.io%2Ffield%2F07-register-token%2F&amp;text=%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0&#43;%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C&#43;%EC%96%B4%ED%85%90%EC%85%98&#43;%EC%8B%B1%ED%81%AC%EB%A5%BC&#43;%EC%99%84%ED%99%94%ED%95%B4&#43;%EC%96%B8%EC%96%B4&#43;%EB%AA%A8%EB%8D%B8%EC%9D%98&#43;%ED%99%98%EA%B0%81&#43;%EC%A4%84%EC%9D%B4%EA%B8%B0" target="_blank" rel="noopener" class="share-btn-twitter" aria-label="twitter">
+          <i class="fab fa-twitter"></i></a>
+      </li>
+      <li>
+        <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fgyeongtaekang.github.io%2Ffield%2F07-register-token%2F&amp;t=%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0&#43;%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C&#43;%EC%96%B4%ED%85%90%EC%85%98&#43;%EC%8B%B1%ED%81%AC%EB%A5%BC&#43;%EC%99%84%ED%99%94%ED%95%B4&#43;%EC%96%B8%EC%96%B4&#43;%EB%AA%A8%EB%8D%B8%EC%9D%98&#43;%ED%99%98%EA%B0%81&#43;%EC%A4%84%EC%9D%B4%EA%B8%B0" target="_blank" rel="noopener" class="share-btn-facebook" aria-label="facebook">
+          <i class="fab fa-facebook"></i></a>
+      </li>
+      <li>
+        <a href="mailto:?subject=%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0%20%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C%20%EC%96%B4%ED%85%90%EC%85%98%20%EC%8B%B1%ED%81%AC%EB%A5%BC%20%EC%99%84%ED%99%94%ED%95%B4%20%EC%96%B8%EC%96%B4%20%EB%AA%A8%EB%8D%B8%EC%9D%98%20%ED%99%98%EA%B0%81%20%EC%A4%84%EC%9D%B4%EA%B8%B0&amp;body=https%3A%2F%2Fgyeongtaekang.github.io%2Ffield%2F07-register-token%2F" target="_blank" rel="noopener" class="share-btn-email" aria-label="envelope">
+          <i class="fas fa-envelope"></i></a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fgyeongtaekang.github.io%2Ffield%2F07-register-token%2F&amp;title=%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0&#43;%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C&#43;%EC%96%B4%ED%85%90%EC%85%98&#43;%EC%8B%B1%ED%81%AC%EB%A5%BC&#43;%EC%99%84%ED%99%94%ED%95%B4&#43;%EC%96%B8%EC%96%B4&#43;%EB%AA%A8%EB%8D%B8%EC%9D%98&#43;%ED%99%98%EA%B0%81&#43;%EC%A4%84%EC%9D%B4%EA%B8%B0" target="_blank" rel="noopener" class="share-btn-linkedin" aria-label="linkedin-in">
+          <i class="fab fa-linkedin-in"></i></a>
+      </li>
+      <li>
+        <a href="whatsapp://send?text=%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0&#43;%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C&#43;%EC%96%B4%ED%85%90%EC%85%98&#43;%EC%8B%B1%ED%81%AC%EB%A5%BC&#43;%EC%99%84%ED%99%94%ED%95%B4&#43;%EC%96%B8%EC%96%B4&#43;%EB%AA%A8%EB%8D%B8%EC%9D%98&#43;%ED%99%98%EA%B0%81&#43;%EC%A4%84%EC%9D%B4%EA%B8%B0%20https%3A%2F%2Fgyeongtaekang.github.io%2Ffield%2F07-register-token%2F" target="_blank" rel="noopener" class="share-btn-whatsapp" aria-label="whatsapp">
+          <i class="fab fa-whatsapp"></i></a>
+      </li>
+      <li>
+        <a href="https://service.weibo.com/share/share.php?url=https%3A%2F%2Fgyeongtaekang.github.io%2Ffield%2F07-register-token%2F&amp;title=%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0&#43;%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C&#43;%EC%96%B4%ED%85%90%EC%85%98&#43;%EC%8B%B1%ED%81%AC%EB%A5%BC&#43;%EC%99%84%ED%99%94%ED%95%B4&#43;%EC%96%B8%EC%96%B4&#43;%EB%AA%A8%EB%8D%B8%EC%9D%98&#43;%ED%99%98%EA%B0%81&#43;%EC%A4%84%EC%9D%B4%EA%B8%B0" target="_blank" rel="noopener" class="share-btn-weibo" aria-label="weibo">
+          <i class="fab fa-weibo"></i></a>
+      </li>
+  </ul>
+</div>
+  <div class="media author-card content-widget-hr">
+      <a href="/"><img class="avatar mr-3 avatar-circle" src="/author/%EA%B0%95%EA%B2%BD%ED%83%9C/avatar_hub5de518c5575503084e9d5fbe91e47bc_121624_270x270_fill_q75_lanczos_center.jpg" alt="강경태"></a>
+    <div class="media-body">
+      <h5 class="card-title"><a href="/">강경태</a></h5>
+      <h6 class="card-subtitle">석사과정</h6>
+      <p class="card-text">재능보다 꾸준함으로, 누구나 좋은 의료를 받는 세상을 향해 가는 의료 AI 연구자.</p>
+      <ul class="network-icon" aria-hidden="true">
+    <li>
+      <a href="mailto:namwon420@naver.com" >
+        <i class="fas fa-envelope"></i></a>
+    </li>
+    <li>
+      <a href="https://github.com/gyeongtaekang" target="_blank" rel="noopener">
+        <i class="fab fa-github"></i></a>
+    </li>
+    <li>
+      <a href="https://www.instagram.com/gyeongtae1101/" target="_blank" rel="noopener">
+        <i class="fab fa-instagram"></i></a>
+    </li>
+</ul>
+    </div>
+  </div>
+  </div>
+</article>
+  </div>
+  <div class="page-footer">
+    <div class="container">
+      <footer class="site-footer">
+  <p class="powered-by copyright-license-text">
+    © 2026 강경태. This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0" rel="noopener noreferrer" target="_blank">CC BY NC ND 4.0</a>
+  </p>
+  <p class="powered-by footer-license-icons">
+    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0" rel="noopener noreferrer" target="_blank" aria-label="Creative Commons">
+      <i class="fab fa-creative-commons fa-2x" aria-hidden="true"></i>
+      <i class="fab fa-creative-commons-by fa-2x" aria-hidden="true"></i>
+        <i class="fab fa-creative-commons-nc fa-2x" aria-hidden="true"></i>
+        <i class="fab fa-creative-commons-nd fa-2x" aria-hidden="true"></i></a>
+  </p>
+  <p class="powered-by">
+      Published with <a href="https://hugoblox.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Hugo Blox Builder</a> — the free, <a href="https://github.com/HugoBlox/hugo-blox-builder" target="_blank" rel="noopener">open source</a> website builder that empowers creators.
+  </p>
+</footer>
+    </div>
+  </div>
+<script src="/js/vendor-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.js" integrity="" crossorigin="anonymous"></script>
+  <script id="search-hit-fuse-template" type="text/x-template">
+    <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+    </div>
+  </script>
+    <script src="https://cdn.jsdelivr.net/gh/krisk/Fuse@v3.2.1/dist/fuse.min.js" integrity="sha512-o38bmzBGX+hD3JHWUFCDA09btWaqrNmoJ3RXLlrysA7PP01Kgs4UlE4MhelE1v5dJR3+cxlR4qQlotsW7jKsnw==" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/gh/julmot/mark.js@8.11.1/dist/jquery.mark.min.js" integrity="sha512-mhbv5DqBMgrWL+32MmsDOt/OAvqr/cHimk6B8y/bx/xS88MVkYGPiVv2ixKVrkywF2qHplNRUvFsAHUdxZ3Krg==" crossorigin="anonymous"></script>
+<script id="page-data" type="application/json">{"use_headroom":true}</script>
+  <script src="/js/wowchemy-headroom.js" type="module"></script>
+<script src="/ko/js/wowchemy.min.js"></script>
+  <script src="/js/wowchemy-map.js" type="module"></script>
+</body>
+</html>

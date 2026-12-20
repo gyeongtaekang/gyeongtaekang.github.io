@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Recent &amp; Upcoming Events | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/event/</link>
+      <atom:link href="https://gyeongtaekang.github.io/event/index.xml" rel="self" type="application/rss+xml" />
+    <description>Recent &amp; Upcoming Events</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ko</language>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>Recent &amp; Upcoming Events</title>
+      <link>https://gyeongtaekang.github.io/event/</link>
+    </image>
+    
+  </channel>
+</rss>

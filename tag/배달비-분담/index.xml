@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>배달비 분담 | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/tag/%EB%B0%B0%EB%8B%AC%EB%B9%84-%EB%B6%84%EB%8B%B4/</link>
+      <atom:link href="https://gyeongtaekang.github.io/tag/%EB%B0%B0%EB%8B%AC%EB%B9%84-%EB%B6%84%EB%8B%B4/index.xml" rel="self" type="application/rss+xml" />
+    <description>배달비 분담</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ko</language><lastBuildDate>Tue, 26 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>배달비 분담</title>
+      <link>https://gyeongtaekang.github.io/tag/%EB%B0%B0%EB%8B%AC%EB%B9%84-%EB%B6%84%EB%8B%B4/</link>
+    </image>
+    
+    <item>
+      <title>배달 조각 앱 개발</title>
+      <link>https://gyeongtaekang.github.io/field/04-aerospace/</link>
+      <pubDate>Tue, 26 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/field/04-aerospace/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+&#34;배달 조각&#34; 앱은 사용자가 현재 위치 주변에서 함께 배달비를 나눌 사람을 찾을 수 있도록 하는 플랫폼입니다. 이 앱은 배달 음식을 시킬 때 부담스러울 수 있는 배달비를 줄이기 위해 고안된 서비스로, 사용자들이 실시간으로 주변에서 함께 주문할 사람을 찾을 수 있게 도와줍니다.
+&lt;br&gt;
+## 앱의 주요 기능과 특징
+&lt;p&gt;&lt;strong&gt;위치 기반 매칭&lt;/strong&gt;&lt;br&gt;
+앱 사용자의 현재 위치를 기반으로 주변에 함께 배달비를 나눌 사람을 찾습니다. 이를 통해 배달비 부담을 줄이고 더 저렴한 비용으로 음식을 즐길 수 있게 됩니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;실시간 매칭 시스템&lt;/strong&gt;&lt;br&gt;
+앱은 실시간으로 사용자들의 참여 상황을 업데이트하며, 주문하고자 하는 메뉴, 인원 수, 예상 배달비 등의 정보를 공유합니다. 이를 통해 사용자는 자신의 선호도에 맞는 사람들과 배달을 나누어 시킬 수 있습니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;편리한 채팅 기능&lt;/strong&gt;&lt;br&gt;
+매칭된 사용자들끼리 채팅을 통해 주문할 음식을 논의하고 배달비를 분담하는 방법을 결정할 수 있습니다. 이를 통해 매칭된 그룹 간의 의사소통을 원활하게 하며, 배달 주문이 원활하게 진행될 수 있도록 돕습니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;안전한 결제 시스템&lt;/strong&gt;&lt;br&gt;
+앱 내에서 배달비와 음식 값을 안전하게 분담하고 결제할 수 있는 기능을 제공합니다. 이를 통해 사용자는 상대방과 금전적인 문제를 해결하고 안심하고 거래할 수 있습니다.&lt;/p&gt;
+&lt;h2 id=&#34;앱의-가치와-활용성&#34;&gt;앱의 가치와 활용성&lt;/h2&gt;
+&lt;p&gt;&amp;ldquo;배달 조각&amp;rdquo; 앱은 배달음식을 자주 이용하는 사용자에게 효율적으로 배달비를 나눌 수 있는 환경을 제공합니다. 특히 1인 가구나 배달비 부담을 느끼는 학생, 직장인 등에게 유용하며, 이를 통해 배달비 부담을 줄이고 더 많은 사람들이 합리적인 가격으로 배달음식을 즐길 수 있게 돕습니다.&lt;/p&gt;
+&lt;p&gt;이러한 앱 개발은 사용자들의 배달비 부담을 줄여주고 소셜 매칭을 통해 새로운 경험을 만들어주며, 배달 음식 문화의 새로운 트렌드를 선도하는 데 기여합니다.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

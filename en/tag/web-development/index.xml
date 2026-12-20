@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Web Development | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/web-development/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/web-development/index.xml" rel="self" type="application/rss+xml" />
+    <description>Web Development</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 29 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>Web Development</title>
+      <link>https://gyeongtaekang.github.io/en/tag/web-development/</link>
+    </image>
+    
+    <item>
+      <title>Map Creation, Marker Display, and Filtering Outsourcing</title>
+      <link>https://gyeongtaekang.github.io/en/field/01-medical-imaging/</link>
+      <pubDate>Fri, 29 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/01-medical-imaging/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+Creating a map and displaying markers with filtering options for a cigarette sales site was a crucial project to help users easily find and access branch locations. This outsourced work significantly improved the site&#39;s functionality and user experience, and it was executed with the following key aspects.
+&lt;br&gt;
+**Map Creation for Branch Locations**  
+A map-based system was built to provide a clear overview of branch locations on the site. The addresses and related information of each branch were collected and accurately displayed on the map, allowing users to easily find branches within a specific area. This enables customers to quickly locate the branch in their desired location.
+&lt;p&gt;&lt;strong&gt;Marker Display and Detailed Information&lt;/strong&gt;&lt;br&gt;
+Each branch on the map is represented by a marker, clearly indicating its location. When a marker is clicked, detailed information about the branch (such as branch name, address, business hours, contact information, etc.) is displayed. This intuitive design allows users to easily access branch information, providing effective information delivery through the map.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Filtering Function&lt;/strong&gt;&lt;br&gt;
+Since the site&amp;rsquo;s branches are distributed nationwide, various filtering options were added to help users find branches that meet their specific conditions. Users can search branches by region, business hours, specific services offered, and other criteria. This functionality allows users to efficiently find their desired branch, enhancing the site&amp;rsquo;s usability.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Significance and Achievements&lt;/strong&gt;&lt;br&gt;
+Through this project, the site was equipped with a map-based system that allows users to easily find the branch they want, and users were able to obtain branch information more efficiently. The filtering function greatly simplified the branch search process, significantly increasing the site&amp;rsquo;s usefulness, and the intuitive display of branch information through markers improved the user experience.&lt;/p&gt;
+&lt;p&gt;Providing branch information through a map goes beyond simply showing locations; it makes the process of finding a desired branch much simpler and more convenient. This outsourcing project has greatly contributed to enhancing the value of the cigarette sales site and helping customers use the site more conveniently.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Link&lt;/strong&gt;&lt;br&gt;
+&lt;a href=&#34;https://jkorea0201.cafe24.com/default/AIRIX/franchisee.php&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cigarette Sales Site Branch Map&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>&#34;Gyeongtae&#39;s Development Practice&#34; Project - Personal Introduction Site</title>
+      <link>https://gyeongtaekang.github.io/en/field/03-contents/</link>
+      <pubDate>Wed, 27 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/03-contents/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+The &#34;Gyeongtae&#39;s Development Practice&#34; project is a personal introduction site focused on sharing hobbies and experiences. The site was created to give an overview of personal skills and interests, showcasing Gyeongtae&#39;s growth process and areas of interest. Through this project, web development skills were used to organize and present personal stories and portfolios attractively and systematically.
+&lt;br&gt;
+**Purpose and Significance of the Site**  
+&#34;Gyeongtae&#39;s Development Practice&#34; is a space to introduce oneself, share various activities and hobbies, and reflect on past experiences while organizing future plans. It serves as a platform that gathers and organizes various aspects such as completed projects, awards, academic background, and hobbies, effectively telling Gyeongtae&#39;s personal story.
+&lt;p&gt;&lt;strong&gt;Key Content and Structure&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;Introduction and Profile&lt;/strong&gt;: The main page features a brief introduction and profile of Gyeongtae. Key information, such as Gyeongtae&amp;rsquo;s interests, education, and career, is well-organized, allowing visitors to quickly gain an overview.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Hobbies and Interests&lt;/strong&gt;: A dedicated page introduces Gyeongtae&amp;rsquo;s hobbies and interests beyond development work. Activities like running, music, medical AI, and data analysis are showcased through text and photos, allowing visitors to understand Gyeongtae&amp;rsquo;s passion and various areas of interest.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Portfolio and Activity Records&lt;/strong&gt;: This section consolidates various activities, including academic projects, freelance work, and personal projects that Gyeongtae has participated in. It highlights achievements and skills by including award records and project descriptions, allowing visitors to grasp Gyeongtae&amp;rsquo;s professionalism and experience.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Technical Implementation and Design&lt;/strong&gt;&lt;br&gt;
+The site is user-friendly and responsive, optimized for viewing across various devices. Leveraging modern web technologies such as CSS, JavaScript, and React, a clean and consistent style was applied to match personal branding. Design elements like photos, icons, and typography were carefully chosen to reflect Gyeongtae&amp;rsquo;s unique personality.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Significance and Value&lt;/strong&gt;&lt;br&gt;
+&amp;ldquo;Gyeongtae&amp;rsquo;s Development Practice&amp;rdquo; is more than just a self-introduction; it is a special space designed to convey Gyeongtae&amp;rsquo;s achievements and passion, effectively utilizing web development skills. This platform enables self-expression and communication with a broader audience. Furthermore, the process of creating this personal site was a valuable opportunity to enhance technical skills in web development and practice UI/UX design considerations for a better user experience.&lt;/p&gt;
+&lt;p&gt;Acting like an online business card, &amp;ldquo;Gyeongtae&amp;rsquo;s Development Practice&amp;rdquo; plays an essential role in highlighting personal charm and creating diverse opportunities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Link&lt;/strong&gt;&lt;br&gt;
+&lt;a href=&#34;https://gyeongtaekang.netlify.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Gyeongtae&amp;rsquo;s Development Practice&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Presentation | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/presentation/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/presentation/index.xml" rel="self" type="application/rss+xml" />
+    <description>Presentation</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 22 Dec 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>Presentation</title>
+      <link>https://gyeongtaekang.github.io/en/tag/presentation/</link>
+    </image>
+    
+    <item>
+      <title>2023/12/22 Sustainable Development Goals (SDGs) Presentation Contest</title>
+      <link>https://gyeongtaekang.github.io/en/notification/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5/</link>
+      <pubDate>Fri, 22 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/notification/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5/</guid>
+      <description>&lt;p&gt;Artificial intelligence (AI) has recently emerged as an innovative tool for forest protection. Deforestation due to climate change and human activities poses a significant threat to the environment, making effective management and protection one of the key challenges of the Sustainable Development Goals (SDGs).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Monitoring with Satellite Imagery and Drones&lt;/strong&gt;: AI analyzes satellite images and drone data to monitor forest area changes in real-time. By utilizing deep learning, it can quickly detect anomalies such as wildfires, illegal logging, and poaching, enabling early intervention. This helps forest managers efficiently assess forest conditions and take protective measures.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preventing Deforestation with Predictive Models&lt;/strong&gt;: Machine learning algorithms analyze past forest data along with current weather and topographical information to predict potential future deforestation. For instance, AI can help forecast deforestation risks due to climate change or human activities and assist in developing strategies to mitigate these risks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ecosystem Conservation and Biodiversity Preservation&lt;/strong&gt;: AI technology is also applied to understand the distribution and habitat changes of species within forests. This enables the protection of habitats for endangered species and the efficient establishment of conservation zones to maintain biodiversity.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smart Agroforestry for Forest Conservation&lt;/strong&gt;: AI-driven smart agroforestry techniques contribute to minimizing forest destruction while improving the efficiency of agricultural and forestry activities. By implementing systems that monitor crop conditions and predict pests and diseases using AI, the environmental impact of agricultural practices on forests can be minimized.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The presentation focused on these examples of AI applications for forest protection and sustainable development, highlighting the importance and potential of AI in future environmental conservation. AI plays a critical role in enhancing environmental monitoring and forecasting, as well as enabling rapid response and prevention strategies against deforestation.&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

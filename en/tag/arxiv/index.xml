@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ArXiv | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/arxiv/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/arxiv/index.xml" rel="self" type="application/rss+xml" />
+    <description>ArXiv</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>ArXiv</title>
+      <link>https://gyeongtaekang.github.io/en/tag/arxiv/</link>
+    </image>
+    
+    <item>
+      <title>arXiv New-Paper Digest Agent</title>
+      <link>https://gyeongtaekang.github.io/en/field/06-arxiv-agent/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/06-arxiv-agent/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+An automation agent that summarizes new arXiv papers on a topic of interest and sends them to a messenger every morning.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;It checks arXiv periodically for new papers on a chosen topic (agentic RAG).&lt;/li&gt;
+&lt;li&gt;It writes a short summary of each paper&amp;rsquo;s topic and motivation.&lt;/li&gt;
+&lt;li&gt;At 8 a.m. each day it sends the day&amp;rsquo;s papers and links as a single KakaoTalk message.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why I built it&lt;/strong&gt;&lt;br&gt;
+To keep up with new papers in my field without spending time searching every day.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

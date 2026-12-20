@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>프로젝트와 개발 | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/projects/</link>
+      <atom:link href="https://gyeongtaekang.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
+    <description>프로젝트와 개발</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ko</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>프로젝트와 개발</title>
+      <link>https://gyeongtaekang.github.io/projects/</link>
+    </image>
+    
+  </channel>
+</rss>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>App Development | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/app-development/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/app-development/index.xml" rel="self" type="application/rss+xml" />
+    <description>App Development</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 26 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>App Development</title>
+      <link>https://gyeongtaekang.github.io/en/tag/app-development/</link>
+    </image>
+    
+    <item>
+      <title>Baedal Jjok (Delivery Sharing) App Development</title>
+      <link>https://gyeongtaekang.github.io/en/field/04-aerospace/</link>
+      <pubDate>Tue, 26 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/04-aerospace/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+The &#34;Baedal Jjok&#34; app is a platform that allows users to find people nearby who are willing to share delivery fees. The app is designed to help users reduce the potentially burdensome cost of delivery when ordering food, enabling them to find others in real time to place shared orders.
+&lt;br&gt;
+&lt;h2 id=&#34;key-features-and-characteristics-of-the-app&#34;&gt;Key Features and Characteristics of the App&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Location-based Matching&lt;/strong&gt;&lt;br&gt;
+The app uses the current location of the user to find nearby people who are willing to share delivery fees. This helps reduce the cost of delivery, allowing users to enjoy their food at a more affordable price.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Real-time Matching System&lt;/strong&gt;&lt;br&gt;
+The app continuously updates the participation status of users in real time, sharing information about the menu to be ordered, the number of people involved, and the estimated delivery fee. This allows users to find others who match their preferences and share a delivery.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Convenient Chatting Feature&lt;/strong&gt;&lt;br&gt;
+Matched users can use the in-app chat to discuss what food to order and decide how to share the delivery fee. This ensures smooth communication within the matched group and helps facilitate a seamless ordering process.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Secure Payment System&lt;/strong&gt;&lt;br&gt;
+The app provides a secure payment feature for sharing the cost of food and delivery within the app. This allows users to safely and conveniently handle financial transactions with others, ensuring a hassle-free experience.&lt;/p&gt;
+&lt;h2 id=&#34;value-and-usefulness-of-the-app&#34;&gt;Value and Usefulness of the App&lt;/h2&gt;
+&lt;p&gt;The &amp;ldquo;Baedal Jjok&amp;rdquo; app offers an efficient way to share delivery costs for users who frequently order delivery food. It is particularly useful for single-person households, students, and office workers who are sensitive to delivery fees, enabling more people to enjoy food delivery at a reasonable price.&lt;/p&gt;
+&lt;p&gt;The development of this app not only helps users reduce their delivery fee burden but also creates a new experience through social matching, contributing to a new trend in food delivery culture.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

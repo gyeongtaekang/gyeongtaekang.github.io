@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RAG | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/tag/rag/</link>
+      <atom:link href="https://gyeongtaekang.github.io/tag/rag/index.xml" rel="self" type="application/rss+xml" />
+    <description>RAG</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ko</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>RAG</title>
+      <link>https://gyeongtaekang.github.io/tag/rag/</link>
+    </image>
+    
+    <item>
+      <title>흉부 X선 판독문 초안 생성과 근거 기반 검증 연구</title>
+      <link>https://gyeongtaekang.github.io/field/05-cxr-report/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/field/05-cxr-report/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+비전-언어 모델이 작성한 흉부 X선 판독문 초안이 얼마나 정확한지 측정하고, 의학 문헌 근거와 영상 재확인으로 초안을 검증하는 방법을 연구하고 있습니다. 현재 진행 중인 연구입니다.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;소속&lt;/strong&gt;&lt;br&gt;
+POSTECH 인공지능대학원 MAI Lab에서 수행하는 연구입니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;문제&lt;/strong&gt;&lt;br&gt;
+영상을 보고 판독문을 쓰는 모델은 자연스러운 문장을 만들지만, 실제 소견을 빠뜨리거나 영상에서 확인되지 않는 내용을 적는 경우가 있습니다. 문장이 자연스러울수록 이런 오류는 더 찾기 어렵습니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;접근&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;영상에 더해 검사 종류, 검사 목적, 촬영 방법 같은 임상 정보를 함께 주고 초안을 생성합니다. 실제 판독 과정과 같은 입력 조건을 맞추기 위해서입니다.&lt;/li&gt;
+&lt;li&gt;초안의 주장을 하나씩 나누어, 의학 문헌에서 찾은 근거와 영상을 다시 확인한 결과로 검증합니다.&lt;/li&gt;
+&lt;li&gt;추가 학습 없이 가능한 방법부터 실험하고, 그 한계를 확인한 뒤 학습이 필요한 부분을 구분합니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;평가&lt;/strong&gt;&lt;br&gt;
+판독문 전체를 한 번에 비교하지 않고 소견 단위로 나누어 존재 여부, 위치, 좌우, 중증도, 불확실성을 따로 채점합니다. 임상 정보나 영상을 다른 환자의 것으로 바꾸는 대조 실험으로, 모델이 실제로 입력을 보고 답하는지도 확인합니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;자료와 원칙&lt;/strong&gt;&lt;br&gt;
+공개 흉부 X선 데이터셋(MIMIC-CXR)과 공개 의료 비전-언어 모델을 사용합니다. 환자 자료는 연구 서버 안에서만 처리하고, 외부에는 비식별 집계 결과만 공유합니다.&lt;/p&gt;
+&lt;p&gt;결과는 논문으로 공개된 뒤 이 페이지에 정리하겠습니다.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>arXiv 신규 논문 요약 알림 에이전트</title>
+      <link>https://gyeongtaekang.github.io/field/06-arxiv-agent/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/field/06-arxiv-agent/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+관심 주제의 논문이 arXiv에 새로 올라오면 내용을 요약해 매일 아침 메신저로 보내 주는 자동화 에이전트입니다.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;동작&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;지정한 주제(Agentic RAG)의 신규 논문을 arXiv에서 주기적으로 확인합니다.&lt;/li&gt;
+&lt;li&gt;각 논문의 주제와 문제의식을 짧게 요약합니다.&lt;/li&gt;
+&lt;li&gt;매일 오전 8시에 그날의 논문 목록과 링크를 하나의 메시지로 묶어 카카오톡으로 전송합니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;만든 이유&lt;/strong&gt;&lt;br&gt;
+연구 분야의 새 논문을 놓치지 않으면서, 매일 직접 검색하는 시간을 줄이기 위해 만들었습니다.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RAG | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/rag/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/rag/index.xml" rel="self" type="application/rss+xml" />
+    <description>RAG</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>RAG</title>
+      <link>https://gyeongtaekang.github.io/en/tag/rag/</link>
+    </image>
+    
+    <item>
+      <title>Drafting Chest X-ray Reports and Verifying Them Against Evidence</title>
+      <link>https://gyeongtaekang.github.io/en/field/05-cxr-report/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/05-cxr-report/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+I am studying how accurate chest X-ray report drafts written by vision-language models are, and how to verify those drafts with evidence from the medical literature and a second look at the image. This research is in progress.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;Affiliation&lt;/strong&gt;&lt;br&gt;
+This research is carried out in the MAI Lab at the POSTECH Graduate School of Artificial Intelligence.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Problem&lt;/strong&gt;&lt;br&gt;
+Models that write a report from an image produce fluent sentences, but they sometimes omit real findings or state things the image does not show. The more fluent the text, the harder these errors are to spot.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Approach&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Drafts are generated from the image together with clinical information such as the exam type, the reason for the exam, and the technique, to match the inputs of real reporting.&lt;/li&gt;
+&lt;li&gt;Each claim in a draft is checked against evidence retrieved from the medical literature and against a second look at the image.&lt;/li&gt;
+&lt;li&gt;Methods that need no additional training are tested first, and their limits are used to identify what does need training.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Evaluation&lt;/strong&gt;&lt;br&gt;
+Rather than comparing whole reports at once, each report is split into findings, and presence, location, laterality, severity, and uncertainty are scored separately. Control experiments that swap in another patient&amp;rsquo;s clinical information or image check whether the model is really using its inputs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Data and principles&lt;/strong&gt;&lt;br&gt;
+The work uses a public chest X-ray dataset (MIMIC-CXR) and public medical vision-language models. Patient data is processed only on research servers, and only de-identified aggregate results are shared outside.&lt;/p&gt;
+&lt;p&gt;I will summarize results on this page once they are published.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>arXiv New-Paper Digest Agent</title>
+      <link>https://gyeongtaekang.github.io/en/field/06-arxiv-agent/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/06-arxiv-agent/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+An automation agent that summarizes new arXiv papers on a topic of interest and sends them to a messenger every morning.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;It checks arXiv periodically for new papers on a chosen topic (agentic RAG).&lt;/li&gt;
+&lt;li&gt;It writes a short summary of each paper&amp;rsquo;s topic and motivation.&lt;/li&gt;
+&lt;li&gt;At 8 a.m. each day it sends the day&amp;rsquo;s papers and links as a single KakaoTalk message.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why I built it&lt;/strong&gt;&lt;br&gt;
+To keep up with new papers in my field without spending time searching every day.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

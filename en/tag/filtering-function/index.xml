@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Filtering Function | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/filtering-function/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/filtering-function/index.xml" rel="self" type="application/rss+xml" />
+    <description>Filtering Function</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 29 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>Filtering Function</title>
+      <link>https://gyeongtaekang.github.io/en/tag/filtering-function/</link>
+    </image>
+    
+    <item>
+      <title>Map Creation, Marker Display, and Filtering Outsourcing</title>
+      <link>https://gyeongtaekang.github.io/en/field/01-medical-imaging/</link>
+      <pubDate>Fri, 29 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/01-medical-imaging/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+Creating a map and displaying markers with filtering options for a cigarette sales site was a crucial project to help users easily find and access branch locations. This outsourced work significantly improved the site&#39;s functionality and user experience, and it was executed with the following key aspects.
+&lt;br&gt;
+**Map Creation for Branch Locations**  
+A map-based system was built to provide a clear overview of branch locations on the site. The addresses and related information of each branch were collected and accurately displayed on the map, allowing users to easily find branches within a specific area. This enables customers to quickly locate the branch in their desired location.
+&lt;p&gt;&lt;strong&gt;Marker Display and Detailed Information&lt;/strong&gt;&lt;br&gt;
+Each branch on the map is represented by a marker, clearly indicating its location. When a marker is clicked, detailed information about the branch (such as branch name, address, business hours, contact information, etc.) is displayed. This intuitive design allows users to easily access branch information, providing effective information delivery through the map.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Filtering Function&lt;/strong&gt;&lt;br&gt;
+Since the site&amp;rsquo;s branches are distributed nationwide, various filtering options were added to help users find branches that meet their specific conditions. Users can search branches by region, business hours, specific services offered, and other criteria. This functionality allows users to efficiently find their desired branch, enhancing the site&amp;rsquo;s usability.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Significance and Achievements&lt;/strong&gt;&lt;br&gt;
+Through this project, the site was equipped with a map-based system that allows users to easily find the branch they want, and users were able to obtain branch information more efficiently. The filtering function greatly simplified the branch search process, significantly increasing the site&amp;rsquo;s usefulness, and the intuitive display of branch information through markers improved the user experience.&lt;/p&gt;
+&lt;p&gt;Providing branch information through a map goes beyond simply showing locations; it makes the process of finding a desired branch much simpler and more convenient. This outsourcing project has greatly contributed to enhancing the value of the cigarette sales site and helping customers use the site more conveniently.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Link&lt;/strong&gt;&lt;br&gt;
+&lt;a href=&#34;https://jkorea0201.cafe24.com/default/AIRIX/franchisee.php&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cigarette Sales Site Branch Map&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Research &amp; Projects | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/field/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/field/index.xml" rel="self" type="application/rss+xml" />
+    <description>Research &amp; Projects</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>Research &amp; Projects</title>
+      <link>https://gyeongtaekang.github.io/en/field/</link>
+    </image>
+    
+    <item>
+      <title>Drafting Chest X-ray Reports and Verifying Them Against Evidence</title>
+      <link>https://gyeongtaekang.github.io/en/field/05-cxr-report/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/05-cxr-report/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+I am studying how accurate chest X-ray report drafts written by vision-language models are, and how to verify those drafts with evidence from the medical literature and a second look at the image. This research is in progress.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;Affiliation&lt;/strong&gt;&lt;br&gt;
+This research is carried out in the MAI Lab at the POSTECH Graduate School of Artificial Intelligence.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Problem&lt;/strong&gt;&lt;br&gt;
+Models that write a report from an image produce fluent sentences, but they sometimes omit real findings or state things the image does not show. The more fluent the text, the harder these errors are to spot.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Approach&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Drafts are generated from the image together with clinical information such as the exam type, the reason for the exam, and the technique, to match the inputs of real reporting.&lt;/li&gt;
+&lt;li&gt;Each claim in a draft is checked against evidence retrieved from the medical literature and against a second look at the image.&lt;/li&gt;
+&lt;li&gt;Methods that need no additional training are tested first, and their limits are used to identify what does need training.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Evaluation&lt;/strong&gt;&lt;br&gt;
+Rather than comparing whole reports at once, each report is split into findings, and presence, location, laterality, severity, and uncertainty are scored separately. Control experiments that swap in another patient&amp;rsquo;s clinical information or image check whether the model is really using its inputs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Data and principles&lt;/strong&gt;&lt;br&gt;
+The work uses a public chest X-ray dataset (MIMIC-CXR) and public medical vision-language models. Patient data is processed only on research servers, and only de-identified aggregate results are shared outside.&lt;/p&gt;
+&lt;p&gt;I will summarize results on this page once they are published.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>arXiv New-Paper Digest Agent</title>
+      <link>https://gyeongtaekang.github.io/en/field/06-arxiv-agent/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/06-arxiv-agent/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+An automation agent that summarizes new arXiv papers on a topic of interest and sends them to a messenger every morning.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;It checks arXiv periodically for new papers on a chosen topic (agentic RAG).&lt;/li&gt;
+&lt;li&gt;It writes a short summary of each paper&amp;rsquo;s topic and motivation.&lt;/li&gt;
+&lt;li&gt;At 8 a.m. each day it sends the day&amp;rsquo;s papers and links as a single KakaoTalk message.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why I built it&lt;/strong&gt;&lt;br&gt;
+To keep up with new papers in my field without spending time searching every day.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>Reducing Hallucination by Mitigating Attention Sinks with Register Tokens</title>
+      <link>https://gyeongtaekang.github.io/en/field/07-register-token/</link>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/07-register-token/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+A POSTECH natural language processing course project, done in a team of three, testing whether register tokens can relieve the &#34;attention sink&#34; in language models, where attention piles onto a single meaningless token, and whether that reduces hallucination.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;Problem&lt;/strong&gt;&lt;br&gt;
+Transformer language models give disproportionate attention to a few tokens that carry no meaning, such as the beginning-of-sequence token. This interferes with information flow and is considered one cause of hallucination.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Idea&lt;/strong&gt;&lt;br&gt;
+In vision transformers, adding learnable register tokens has relieved a similar problem. We checked whether the same approach works for language model inference.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Method&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The weights of Llama-3.1-8B were frozen, and only the embeddings of four register tokens placed at the start of the sequence were trained.&lt;/li&gt;
+&lt;li&gt;Attention distributions before and after training were compared layer by layer.&lt;/li&gt;
+&lt;li&gt;Accuracy changes were measured on MMLU questions the model was uncertain about.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Results&lt;/strong&gt;&lt;br&gt;
+The register tokens absorbed attention in place of the beginning-of-sequence token in every layer, and accuracy on uncertain questions rose slightly. The gain was small, so a larger evaluation is needed before claiming an effect.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>Chonbuk National University Central Club CPU Website Development Project (Incomplete)</title>
+      <link>https://gyeongtaekang.github.io/en/field/00-ai/</link>
+      <pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/00-ai/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+I would like to introduce one of the projects I have attempted. The Chonbuk National University Central Club CPU website development is an important project aimed at efficiently managing the activities of club members and facilitating the participation of new members. The site is planned to provide the following key features.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;Login System&lt;/strong&gt;&lt;br&gt;
+All users accessing the site are authenticated through a login system. Existing club members can log in with their accounts to check activities and announcements within the club, and new students who wish to join can sign up through a simple procedure to access the site. This ensures that all users can access content according to their permissions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Activity Details and Club Announcements&lt;/strong&gt;&lt;br&gt;
+A clean design and well-organized bulletin board format are used so that various activities and announcements within the club can be seen at a glance. Here, you can find details about the club&amp;rsquo;s schedule, event plans, study meetings, workshops, mentoring sessions, and more. It serves as a space where members can communicate. Additionally, detailed information and updates on each activity and schedule can be checked in real-time to facilitate smooth participation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Club Membership Application&lt;/strong&gt;&lt;br&gt;
+Students interested in the club can easily apply for membership through the site. Applicants can submit a brief self-introduction and their motivation for applying, and the club will review these submissions and complete the membership through a simple approval process. This feature simplifies the previously complex offline application process, allowing many students to conveniently join the club.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Significance&lt;/strong&gt;&lt;br&gt;
+This site will provide an online platform that all current and prospective members of the central club CPU can conveniently and effectively use, supporting the activation and efficient management of club activities. Furthermore, by gathering all announcements and activity details in one place, it will encourage greater participation among existing members and actively promote new members&amp;rsquo; involvement in the club.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Link&lt;/strong&gt;&lt;br&gt;
+&lt;a href=&#34;https://lively-kataifi-3d76d7.netlify.app&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CPU Club Website&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>Map Creation, Marker Display, and Filtering Outsourcing</title>
+      <link>https://gyeongtaekang.github.io/en/field/01-medical-imaging/</link>
+      <pubDate>Fri, 29 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/01-medical-imaging/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+Creating a map and displaying markers with filtering options for a cigarette sales site was a crucial project to help users easily find and access branch locations. This outsourced work significantly improved the site&#39;s functionality and user experience, and it was executed with the following key aspects.
+&lt;br&gt;
+**Map Creation for Branch Locations**  
+A map-based system was built to provide a clear overview of branch locations on the site. The addresses and related information of each branch were collected and accurately displayed on the map, allowing users to easily find branches within a specific area. This enables customers to quickly locate the branch in their desired location.
+&lt;p&gt;&lt;strong&gt;Marker Display and Detailed Information&lt;/strong&gt;&lt;br&gt;
+Each branch on the map is represented by a marker, clearly indicating its location. When a marker is clicked, detailed information about the branch (such as branch name, address, business hours, contact information, etc.) is displayed. This intuitive design allows users to easily access branch information, providing effective information delivery through the map.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Filtering Function&lt;/strong&gt;&lt;br&gt;
+Since the site&amp;rsquo;s branches are distributed nationwide, various filtering options were added to help users find branches that meet their specific conditions. Users can search branches by region, business hours, specific services offered, and other criteria. This functionality allows users to efficiently find their desired branch, enhancing the site&amp;rsquo;s usability.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Significance and Achievements&lt;/strong&gt;&lt;br&gt;
+Through this project, the site was equipped with a map-based system that allows users to easily find the branch they want, and users were able to obtain branch information more efficiently. The filtering function greatly simplified the branch search process, significantly increasing the site&amp;rsquo;s usefulness, and the intuitive display of branch information through markers improved the user experience.&lt;/p&gt;
+&lt;p&gt;Providing branch information through a map goes beyond simply showing locations; it makes the process of finding a desired branch much simpler and more convenient. This outsourcing project has greatly contributed to enhancing the value of the cigarette sales site and helping customers use the site more conveniently.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Link&lt;/strong&gt;&lt;br&gt;
+&lt;a href=&#34;https://jkorea0201.cafe24.com/default/AIRIX/franchisee.php&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cigarette Sales Site Branch Map&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>&#34;Gyeongtae&#39;s Development Practice&#34; Project - Personal Introduction Site</title>
+      <link>https://gyeongtaekang.github.io/en/field/03-contents/</link>
+      <pubDate>Wed, 27 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/03-contents/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+The &#34;Gyeongtae&#39;s Development Practice&#34; project is a personal introduction site focused on sharing hobbies and experiences. The site was created to give an overview of personal skills and interests, showcasing Gyeongtae&#39;s growth process and areas of interest. Through this project, web development skills were used to organize and present personal stories and portfolios attractively and systematically.
+&lt;br&gt;
+**Purpose and Significance of the Site**  
+&#34;Gyeongtae&#39;s Development Practice&#34; is a space to introduce oneself, share various activities and hobbies, and reflect on past experiences while organizing future plans. It serves as a platform that gathers and organizes various aspects such as completed projects, awards, academic background, and hobbies, effectively telling Gyeongtae&#39;s personal story.
+&lt;p&gt;&lt;strong&gt;Key Content and Structure&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;Introduction and Profile&lt;/strong&gt;: The main page features a brief introduction and profile of Gyeongtae. Key information, such as Gyeongtae&amp;rsquo;s interests, education, and career, is well-organized, allowing visitors to quickly gain an overview.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Hobbies and Interests&lt;/strong&gt;: A dedicated page introduces Gyeongtae&amp;rsquo;s hobbies and interests beyond development work. Activities like running, music, medical AI, and data analysis are showcased through text and photos, allowing visitors to understand Gyeongtae&amp;rsquo;s passion and various areas of interest.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Portfolio and Activity Records&lt;/strong&gt;: This section consolidates various activities, including academic projects, freelance work, and personal projects that Gyeongtae has participated in. It highlights achievements and skills by including award records and project descriptions, allowing visitors to grasp Gyeongtae&amp;rsquo;s professionalism and experience.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Technical Implementation and Design&lt;/strong&gt;&lt;br&gt;
+The site is user-friendly and responsive, optimized for viewing across various devices. Leveraging modern web technologies such as CSS, JavaScript, and React, a clean and consistent style was applied to match personal branding. Design elements like photos, icons, and typography were carefully chosen to reflect Gyeongtae&amp;rsquo;s unique personality.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Significance and Value&lt;/strong&gt;&lt;br&gt;
+&amp;ldquo;Gyeongtae&amp;rsquo;s Development Practice&amp;rdquo; is more than just a self-introduction; it is a special space designed to convey Gyeongtae&amp;rsquo;s achievements and passion, effectively utilizing web development skills. This platform enables self-expression and communication with a broader audience. Furthermore, the process of creating this personal site was a valuable opportunity to enhance technical skills in web development and practice UI/UX design considerations for a better user experience.&lt;/p&gt;
+&lt;p&gt;Acting like an online business card, &amp;ldquo;Gyeongtae&amp;rsquo;s Development Practice&amp;rdquo; plays an essential role in highlighting personal charm and creating diverse opportunities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Link&lt;/strong&gt;&lt;br&gt;
+&lt;a href=&#34;https://gyeongtaekang.netlify.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Gyeongtae&amp;rsquo;s Development Practice&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>Baedal Jjok (Delivery Sharing) App Development</title>
+      <link>https://gyeongtaekang.github.io/en/field/04-aerospace/</link>
+      <pubDate>Tue, 26 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/04-aerospace/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+The &#34;Baedal Jjok&#34; app is a platform that allows users to find people nearby who are willing to share delivery fees. The app is designed to help users reduce the potentially burdensome cost of delivery when ordering food, enabling them to find others in real time to place shared orders.
+&lt;br&gt;
+&lt;h2 id=&#34;key-features-and-characteristics-of-the-app&#34;&gt;Key Features and Characteristics of the App&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Location-based Matching&lt;/strong&gt;&lt;br&gt;
+The app uses the current location of the user to find nearby people who are willing to share delivery fees. This helps reduce the cost of delivery, allowing users to enjoy their food at a more affordable price.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Real-time Matching System&lt;/strong&gt;&lt;br&gt;
+The app continuously updates the participation status of users in real time, sharing information about the menu to be ordered, the number of people involved, and the estimated delivery fee. This allows users to find others who match their preferences and share a delivery.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Convenient Chatting Feature&lt;/strong&gt;&lt;br&gt;
+Matched users can use the in-app chat to discuss what food to order and decide how to share the delivery fee. This ensures smooth communication within the matched group and helps facilitate a seamless ordering process.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Secure Payment System&lt;/strong&gt;&lt;br&gt;
+The app provides a secure payment feature for sharing the cost of food and delivery within the app. This allows users to safely and conveniently handle financial transactions with others, ensuring a hassle-free experience.&lt;/p&gt;
+&lt;h2 id=&#34;value-and-usefulness-of-the-app&#34;&gt;Value and Usefulness of the App&lt;/h2&gt;
+&lt;p&gt;The &amp;ldquo;Baedal Jjok&amp;rdquo; app offers an efficient way to share delivery costs for users who frequently order delivery food. It is particularly useful for single-person households, students, and office workers who are sensitive to delivery fees, enabling more people to enjoy food delivery at a reasonable price.&lt;/p&gt;
+&lt;p&gt;The development of this app not only helps users reduce their delivery fee burden but also creates a new experience through social matching, contributing to a new trend in food delivery culture.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

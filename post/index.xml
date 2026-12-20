@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>News | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/post/</link>
+      <atom:link href="https://gyeongtaekang.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+    <description>News</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ko</language><lastBuildDate>Fri, 01 Dec 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>News</title>
+      <link>https://gyeongtaekang.github.io/post/</link>
+    </image>
+    
+    <item>
+      <title>2023/12/01~03 전북대학교 아이디어 해커톤 최우수상</title>
+      <link>https://gyeongtaekang.github.io/post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/</link>
+      <pubDate>Fri, 01 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/</guid>
+      <description>&lt;p&gt;&amp;ldquo;배달 조각&amp;quot;은 배달 서비스의 새로운 경험을 선사하는 애플리케이션으로, 해커톤 기간 동안 팀이 가진 아이디어를 실현하여 최우수상을 수상했습니다. 이 앱은 사용자 친화적인 기능을 제공하며, 여러 최신 기술을 활용하여 개발되었습니다.
+팀원은 강건우,강경태입니다.&lt;/p&gt;
+&lt;p&gt;주요 기능과 기술 스택:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;구글 지도 API 활용: 사용자들이 앱에서 배달 경로를 쉽게 확인하고 최적의 배달 경로를 찾을 수 있도록, 구글 지도 API를 활용했습니다. 이를 통해 사용자 경험이 향상되었고, 배달 시간과 경로를 시각적으로 확인할 수 있게 했습니다.&lt;/li&gt;
+&lt;li&gt;카카오톡 로그인 API: 카카오톡 로그인 API를 적용하여 사용자의 빠른 로그인과 회원가입을 지원했습니다. 이를 통해 앱 사용자의 편의성을 높이고, 간편한 인증 과정을 구현했습니다.&lt;/li&gt;
+&lt;li&gt;파이어베이스와 구글 클라우드를 통한 웹호스팅: 앱의 실시간 데이터베이스 기능과 사용자 인증 관리를 위해 파이어베이스를 사용했습니다. 또한 구글 클라우드 플랫폼(GCP)을 통해 안정적인 웹호스팅 서비스를 구현함으로써 앱의 성능과 안정성을 보장했습니다.&lt;/li&gt;
+&lt;li&gt;MySQL과 Node.js: 백엔드에서는 MySQL 데이터베이스를 통해 데이터 관리를 수행하였고, Node.js를 사용하여 서버 측 로직을 구현했습니다. 이러한 스택을 통해 빠른 데이터 처리와 안정적인 서버 통신을 구현했습니다.&lt;/li&gt;
+&lt;li&gt;jQuery, 바닐라 JS, 부트스트랩 활용: 프론트엔드 개발에서는 jQuery와 바닐라 JavaScript를 사용하여 동적인 사용자 인터페이스를 구현하였으며, 부트스트랩을 통해 반응형 디자인을 적용하여 다양한 디바이스에서 사용자 친화적인 경험을 제공했습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&amp;ldquo;배달 조각&amp;rdquo; 앱은 이러한 다양한 기술의 조합을 통해 편리한 배달 서비스의 구현에 성공하였으며, 개발 기간 동안 효율적인 협업과 창의적인 아이디어가 결합된 결과였습니다. 해커톤에서 최우수상을 수상한 것은 앱의 기술적인 완성도와 아이디어의 혁신성을 인정받은 것으로, 앞으로 배달 서비스 분야에서 새로운 가능성을 제시할 수 있는 잠재력이 큰 프로젝트입니다.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

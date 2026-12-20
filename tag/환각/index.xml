@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>환각 | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/tag/%ED%99%98%EA%B0%81/</link>
+      <atom:link href="https://gyeongtaekang.github.io/tag/%ED%99%98%EA%B0%81/index.xml" rel="self" type="application/rss+xml" />
+    <description>환각</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ko</language><lastBuildDate>Wed, 20 May 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>환각</title>
+      <link>https://gyeongtaekang.github.io/tag/%ED%99%98%EA%B0%81/</link>
+    </image>
+    
+    <item>
+      <title>레지스터 토큰으로 어텐션 싱크를 완화해 언어 모델의 환각 줄이기</title>
+      <link>https://gyeongtaekang.github.io/field/07-register-token/</link>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/field/07-register-token/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+언어 모델의 어텐션이 의미 없는 토큰 하나에 몰리는 &#39;어텐션 싱크&#39; 현상을 레지스터 토큰으로 완화하면 환각이 줄어드는지 실험한 POSTECH 자연어처리 수업 프로젝트입니다. 3인 팀으로 수행했습니다.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;문제&lt;/strong&gt;&lt;br&gt;
+트랜스포머 언어 모델은 문장 시작 토큰처럼 의미가 없는 소수의 토큰에 어텐션을 과도하게 배분합니다. 이 현상은 정보 전달을 방해하고 환각의 원인 중 하나로 지목됩니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;아이디어&lt;/strong&gt;&lt;br&gt;
+비전 트랜스포머에서는 학습 가능한 레지스터 토큰을 추가해 비슷한 문제를 완화한 연구가 있습니다. 같은 방법이 언어 모델의 추론에서도 통하는지 확인했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;방법&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Llama-3.1-8B의 가중치는 고정하고, 문장 앞에 넣은 레지스터 토큰 4개의 임베딩만 학습했습니다.&lt;/li&gt;
+&lt;li&gt;학습 전후의 어텐션 분포를 층별로 비교했습니다.&lt;/li&gt;
+&lt;li&gt;MMLU에서 모델이 불확실해하는 문항을 골라 정확도 변화를 측정했습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;결과&lt;/strong&gt;&lt;br&gt;
+레지스터 토큰이 문장 시작 토큰 대신 어텐션을 흡수하는 것을 모든 층에서 확인했고, 불확실한 문항에서 정확도가 소폭 올랐습니다. 다만 향상 폭이 작아, 효과를 주장하려면 더 큰 평가가 필요합니다.&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Announcements | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/tag/announcements/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/tag/announcements/index.xml" rel="self" type="application/rss+xml" />
+    <description>Announcements</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 31 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>Announcements</title>
+      <link>https://gyeongtaekang.github.io/en/tag/announcements/</link>
+    </image>
+    
+    <item>
+      <title>Chonbuk National University Central Club CPU Website Development Project (Incomplete)</title>
+      <link>https://gyeongtaekang.github.io/en/field/00-ai/</link>
+      <pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/field/00-ai/</guid>
+      <description>&lt;div class=&#34;justify-text&#34;&gt;
+I would like to introduce one of the projects I have attempted. The Chonbuk National University Central Club CPU website development is an important project aimed at efficiently managing the activities of club members and facilitating the participation of new members. The site is planned to provide the following key features.
+&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;Login System&lt;/strong&gt;&lt;br&gt;
+All users accessing the site are authenticated through a login system. Existing club members can log in with their accounts to check activities and announcements within the club, and new students who wish to join can sign up through a simple procedure to access the site. This ensures that all users can access content according to their permissions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Activity Details and Club Announcements&lt;/strong&gt;&lt;br&gt;
+A clean design and well-organized bulletin board format are used so that various activities and announcements within the club can be seen at a glance. Here, you can find details about the club&amp;rsquo;s schedule, event plans, study meetings, workshops, mentoring sessions, and more. It serves as a space where members can communicate. Additionally, detailed information and updates on each activity and schedule can be checked in real-time to facilitate smooth participation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Club Membership Application&lt;/strong&gt;&lt;br&gt;
+Students interested in the club can easily apply for membership through the site. Applicants can submit a brief self-introduction and their motivation for applying, and the club will review these submissions and complete the membership through a simple approval process. This feature simplifies the previously complex offline application process, allowing many students to conveniently join the club.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Significance&lt;/strong&gt;&lt;br&gt;
+This site will provide an online platform that all current and prospective members of the central club CPU can conveniently and effectively use, supporting the activation and efficient management of club activities. Furthermore, by gathering all announcements and activity details in one place, it will encourage greater participation among existing members and actively promote new members&amp;rsquo; involvement in the club.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Link&lt;/strong&gt;&lt;br&gt;
+&lt;a href=&#34;https://lively-kataifi-3d76d7.netlify.app&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CPU Club Website&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

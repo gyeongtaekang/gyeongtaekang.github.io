@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>News | 강경태 | 의료 인공지능 연구</title>
+    <link>https://gyeongtaekang.github.io/en/post/</link>
+      <atom:link href="https://gyeongtaekang.github.io/en/post/index.xml" rel="self" type="application/rss+xml" />
+    <description>News</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 01 Dec 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <title>News</title>
+      <link>https://gyeongtaekang.github.io/en/post/</link>
+    </image>
+    
+    <item>
+      <title>2023/12/01~03 Chonbuk National University Idea Hackathon Grand Prize</title>
+      <link>https://gyeongtaekang.github.io/en/post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/</link>
+      <pubDate>Fri, 01 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://gyeongtaekang.github.io/en/post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/</guid>
+      <description>&lt;p&gt;The &amp;ldquo;Baedal Jjok&amp;rdquo; app is an application that offers a new delivery service experience, and during the hackathon, our team realized this idea, winning the Grand Prize. The app provides user-friendly features and was developed using various cutting-edge technologies. The team members were Geonwoo Kang and Gyeongtae Kang.&lt;/p&gt;
+&lt;h3 id=&#34;key-features-and-tech-stack&#34;&gt;Key Features and Tech Stack:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Google Maps API Integration&lt;/strong&gt;: To allow users to easily check the delivery route and find the optimal path, the Google Maps API was integrated. This enhanced the user experience, providing a visual representation of delivery times and routes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;KakaoTalk Login API&lt;/strong&gt;: The app implemented KakaoTalk&amp;rsquo;s login API to support quick user login and registration. This increased user convenience and streamlined the authentication process.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Firebase and Google Cloud for Web Hosting&lt;/strong&gt;: Firebase was used for real-time database functions and user authentication management. Additionally, stable web hosting was achieved through the Google Cloud Platform (GCP), ensuring the app&amp;rsquo;s performance and reliability.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MySQL and Node.js&lt;/strong&gt;: The backend was built using a MySQL database for data management, while server-side logic was implemented using Node.js. This stack enabled fast data processing and stable server communication.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;jQuery, Vanilla JS, and Bootstrap&lt;/strong&gt;: For frontend development, jQuery and Vanilla JavaScript were used to create a dynamic user interface. Bootstrap was applied to implement responsive design, ensuring a user-friendly experience across various devices.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The &amp;ldquo;Baedal Jjok&amp;rdquo; app successfully combined these diverse technologies to create a convenient delivery service, and it was the result of efficient collaboration and creative ideas throughout the development period. Winning the Grand Prize at the hackathon recognizes both the technical completeness and the innovative concept of the app, highlighting its great potential to present new possibilities in the delivery service industry.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
