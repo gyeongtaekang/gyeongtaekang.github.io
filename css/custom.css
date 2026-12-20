@@ -5433,3 +5433,48 @@ body.dark #navbar-main .nav-icons .nav-item.dropdown.i18n-dropdown .nav-link {
 #hobbies .section-heading h1 span {
   font-size: 100% !important;
 }
+
+/* 프로필 카드 안 취미: 작은 알약들 */
+.wg-about-biography .hobby-block {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.ul-hobbies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ul-hobbies li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  transition: transform 0.3s var(--ease), border-color 0.3s, color 0.3s;
+}
+
+.ul-hobbies li i {
+  font-size: 0.85em;
+  color: #ff6b3d;
+}
+
+.ul-hobbies li:hover {
+  transform: translateY(-2px);
+  color: var(--ink);
+  border-color: rgba(255, 107, 61, 0.4);
+}
+
+body.dark .ul-hobbies li {
+  background: rgba(255, 255, 255, 0.05);
+}
