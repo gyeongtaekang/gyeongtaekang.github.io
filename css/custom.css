@@ -5352,3 +5352,84 @@ body.dark #navbar-main .nav-icons .nav-item.dropdown.i18n-dropdown .nav-link {
     display: none !important;
   }
 }
+
+/* =========================================================
+   홈 취미: 짧고 촘촘한 카드 (PC 3열, 모바일 2열)
+   ========================================================= */
+#hobbies {
+  padding: 80px 0 !important;
+}
+
+#hobbies .row.featurette {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#hobbies .row.featurette > .col-md-12 {
+  grid-column: 1 / -1;
+  max-width: none;
+  padding: 0;
+  text-align: center;
+}
+
+#hobbies .row.featurette > .col-md-12:not(.section-heading) {
+  margin-bottom: 14px;
+  color: var(--muted);
+}
+
+#hobbies .row.featurette > .col-md-12 br {
+  display: none;
+}
+
+#hobbies .row.featurette > .col-sm-4 {
+  max-width: none;
+  width: auto;
+  margin: 0 !important;
+  padding: 20px 16px !important;
+  text-align: center;
+}
+
+#hobbies .featurette-icon {
+  width: 52px !important;
+  height: 52px !important;
+  margin: 0 auto 10px !important;
+  font-size: 1.3rem !important;
+  line-height: 52px !important;
+}
+
+#hobbies .section-subheading {
+  margin: 0 0 4px !important;
+  font-size: 1.02rem !important;
+}
+
+#hobbies .row.featurette > .col-sm-4 p {
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 575.98px) {
+  #hobbies {
+    padding: 60px 0 !important;
+  }
+
+  #hobbies .row.featurette {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 0 6px;
+  }
+
+  #hobbies .row.featurette > .col-sm-4 {
+    padding: 16px 10px !important;
+  }
+
+  #hobbies .row.featurette > .col-sm-4 p span {
+    font-size: 0.82rem !important;
+  }
+}
+
+#hobbies .section-heading h1 span {
+  font-size: 100% !important;
+}
