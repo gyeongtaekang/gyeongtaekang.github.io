@@ -121,6 +121,34 @@
     });
   }
 
+  /* ---------- 카드 3D 틸트: 마우스 위치에 따라 살짝 기울기 ---------- */
+  if (finePointer && !reduceMotion) {
+    $all(".card, .media.stream-item").forEach(function (el) {
+      var isProject = el.classList.contains("card") && el.querySelector(":scope > .card-image");
+      if (!isProject && !el.classList.contains("stream-item")) return;
+      var amp = isProject ? 6 : 2.5;
+      var raf = 0;
+      if (!el.classList.contains("spotlight")) el.classList.add("spotlight");
+      el.addEventListener("pointermove", function (ev) {
+        var r = el.getBoundingClientRect();
+        var x = (ev.clientX - r.left) / r.width - 0.5;
+        var y = (ev.clientY - r.top) / r.height - 0.5;
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(function () {
+          el.style.setProperty("--ry", (x * amp).toFixed(2) + "deg");
+          el.style.setProperty("--rx", (-y * amp).toFixed(2) + "deg");
+          el.style.setProperty("--mx", ev.clientX - r.left + "px");
+          el.style.setProperty("--my", ev.clientY - r.top + "px");
+        });
+      });
+      el.addEventListener("pointerleave", function () {
+        cancelAnimationFrame(raf);
+        el.style.setProperty("--rx", "0deg");
+        el.style.setProperty("--ry", "0deg");
+      });
+    });
+  }
+
   /* ---------- 이름 글자가 하나씩 떠오르기 ---------- */
   var nameEl = $("#profile .portrait-title h2");
   if (nameEl && !reduceMotion) {
@@ -468,8 +496,8 @@
   function heroVideo(section) {
     var conn = navigator.connection || {};
     if (reduceMotion || conn.saveData || window.innerWidth < 768) return;
-    var logo = $('link[rel="stylesheet"][href$="css/custom.css"]');
-    var base = logo ? logo.getAttribute("href").replace(/css\/custom\.css$/, "") : "";
+    var logo = $('link[rel="stylesheet"][href*="css/custom.css"]');
+    var base = logo ? logo.getAttribute("href").replace(/css\/custom\.css.*$/, "") : "";
     var v = document.createElement("video");
     v.className = "hero-video";
     v.muted = true;
@@ -543,4 +571,115 @@
     pageBody.insertBefore(band, pageBody.firstChild);
     addAurora(band);
   }
+})();
+
+/* =========================================================
+   사진 슬라이드: 양옆 사진이 살짝 보이는 자동 넘김
+   ========================================================= */
+(function () {
+  // data-peek 표시가 있는 슬라이드에만 적용 (홈 슬라이드는 예전 방식 유지)
+  var sec = document.querySelector(".wg-slider[data-peek]");
+  if (!sec) return;
+  var inner = sec.querySelector(".carousel-inner");
+  var real = Array.prototype.slice.call(inner.querySelectorAll(":scope > .carousel-item"));
+  var n = real.length;
+  if (n < 2) return;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var interval = parseInt(sec.getAttribute("data-interval"), 10) || 4000;
+  var dots = Array.prototype.slice.call(sec.querySelectorAll(".carousel-indicators li"));
+
+  sec.classList.add("is-peek");
+  sec.style.setProperty("--peek-int", interval + "ms");
+  sec.removeAttribute("data-ride");
+
+  // 앞뒤로 2장씩 복제해 끝없이 이어지게
+  var CL = 2;
+  function cloneOf(el) {
+    var c = el.cloneNode(true);
+    c.classList.add("is-clone");
+    c.classList.remove("active");
+    c.setAttribute("aria-hidden", "true");
+    c.querySelectorAll("a").forEach(function (a) { a.setAttribute("tabindex", "-1"); });
+    return c;
+  }
+  for (var i = 0; i < CL; i++) {
+    inner.insertBefore(cloneOf(real[n - 1 - i]), inner.firstChild);
+    inner.appendChild(cloneOf(real[i]));
+  }
+  var all = Array.prototype.slice.call(inner.querySelectorAll(":scope > .carousel-item"));
+  var pos = CL; // all 배열 기준 현재 위치
+  var timer = 0;
+
+  function layout(animate) {
+    var w = all[0].offsetWidth; // 확대·축소 전 실제 폭
+    var gap = parseFloat(getComputedStyle(inner).columnGap) || 0;
+    var off = (sec.clientWidth - w) / 2 - pos * (w + gap);
+    inner.style.transition = animate ? "" : "none";
+    inner.style.transform = "translate3d(" + off + "px,0,0)";
+    if (!animate) { void inner.offsetWidth; inner.style.transition = ""; }
+    var realIdx = ((pos - CL) % n + n) % n;
+    all.forEach(function (el, k) {
+      el.classList.toggle("is-current", k === pos);
+      el.classList.toggle("active", k === pos);
+    });
+    dots.forEach(function (d, k) { d.classList.toggle("active", k === realIdx); });
+  }
+
+  function go(to) {
+    pos = to;
+    layout(!reduce);
+    if (reduce) fix();
+  }
+  function fix() {
+    if (pos >= CL + n) { pos -= n; layout(false); }
+    else if (pos < CL) { pos += n; layout(false); }
+  }
+  inner.addEventListener("transitionend", function (e) { if (e.target === inner) fix(); });
+
+  // 진행 막대는 타이머와 같이 다시 시작
+  function bar(on) {
+    all.forEach(function (el) { el.classList.remove("is-timing"); });
+    if (on) { void inner.offsetWidth; all[pos].classList.add("is-timing"); }
+  }
+  function start() {
+    stop();
+    if (reduce) return;
+    bar(true);
+    timer = setInterval(function () { go(pos + 1); bar(true); }, interval);
+  }
+  function stop() { clearInterval(timer); bar(false); }
+
+  // 부트스트랩 동작 대신 직접 처리
+  function bind(el, fn) {
+    el.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); fn(); start(); }, true);
+  }
+  var prev = sec.querySelector(".carousel-control-prev");
+  var next = sec.querySelector(".carousel-control-next");
+  if (prev) bind(prev, function () { go(pos - 1); });
+  if (next) bind(next, function () { go(pos + 1); });
+  dots.forEach(function (d, k) { bind(d, function () { go(CL + k); }); });
+  // 옆에 보이는 사진을 누르면 그쪽으로 이동
+  all.forEach(function (el, k) {
+    el.addEventListener("click", function (e) {
+      if (k !== pos) { e.preventDefault(); e.stopPropagation(); go(k); start(); }
+    }, true);
+  });
+
+  // 손가락으로 밀어 넘기기
+  var sx = 0, sy = 0, moving = false;
+  inner.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; moving = true; stop(); }, { passive: true });
+  inner.addEventListener("touchend", function (e) {
+    if (!moving) return; moving = false;
+    var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(pos + (dx < 0 ? 1 : -1));
+    start();
+  });
+
+  sec.addEventListener("mouseenter", stop);
+  sec.addEventListener("mouseleave", start);
+  document.addEventListener("visibilitychange", function () { document.hidden ? stop() : start(); });
+  window.addEventListener("resize", function () { layout(false); });
+
+  layout(false);
+  start();
 })();
