@@ -29,7 +29,7 @@ https://gyeongtaekang.github.io/
 
 1. 바꾸려는 페이지의 `index.html`을 직접 고칩니다. 한국어와 영어 페이지가 따로 있으니 둘 다 고칩니다.
 2. 메뉴는 모든 페이지에 들어 있습니다. 메뉴를 바꾸면 모든 `index.html`에서 같이 바꿔야 합니다.
-3. 새 사진은 `media/`에 넣고 `/media/파일이름`으로 씁니다.
+3. 새 사진은 `media/`에 넣고, 그 페이지 위치 기준 상대 경로로 씁니다. 예: 홈에서는 `media/파일이름`, `about/` 페이지에서는 `../media/파일이름`.
 
 ## 로컬에서 보기
 
@@ -37,7 +37,7 @@ https://gyeongtaekang.github.io/
 python3 -m http.server 8000
 ```
 
-브라우저에서 http://localhost:8000/ 을 엽니다. 주소가 `/`로 시작하므로 파일을 더블클릭해서 열면 사진과 스타일이 안 보입니다.
+브라우저에서 http://localhost:8000/ 을 엽니다. `index.html`을 더블클릭하거나 VS Code Live Server로 열어도 사진과 스타일이 그대로 보입니다(모든 주소가 상대 경로). 다만 검색 기능은 서버로 띄웠을 때만 동작합니다.
 
 ## 배포
 
