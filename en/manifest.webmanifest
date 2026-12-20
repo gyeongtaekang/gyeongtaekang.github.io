@@ -1,15 +1,15 @@
 {
-  "name": "강경태 | 의료 인공지능 연구",
-  "short_name": "강경태 | 의료 인공지능 연구",
+  "name": "Gyeongtae Kang 강경태 | POSTECH Graduate School of AI",
+  "short_name": "Gyeongtae Kang 강경태 | POSTECH Graduate School of AI",
   "lang": "en-us",
   "theme_color": "#1f4e79",
   "background_color": "#1f4e79",
   "icons": [{
-    "src": "/media/icon_hu019888003e7a053d4576e1464751eb51_859407_192x192_fill_lanczos_center_3.png",
+    "src": "/media/brand/icon-192.png",
     "sizes": "192x192",
     "type": "image/png"
     }, {
-    "src": "/media/icon_hu019888003e7a053d4576e1464751eb51_859407_512x512_fill_lanczos_center_3.png",
+    "src": "/media/brand/icon-512.png",
     "sizes": "512x512",
     "type": "image/png"
      }],

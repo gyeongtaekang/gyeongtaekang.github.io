@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Awards | 강경태 | 의료 인공지능 연구</title>
+    <title>Awards | 강경태 | 포스텍(POSTECH) 인공지능대학원</title>
     <link>https://gyeongtaekang.github.io/campus-life/awards/</link>
       <atom:link href="https://gyeongtaekang.github.io/campus-life/awards/index.xml" rel="self" type="application/rss+xml" />
     <description>Awards</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ko</language>
     <image>
-      <url>https://gyeongtaekang.github.io/media/logo_hucb416709a018607b1201a39a8f06a527_97614_300x300_fit_lanczos_3.png</url>
+      <url>https://gyeongtaekang.github.io/media/brand/og-image.png</url>
       <title>Awards</title>
       <link>https://gyeongtaekang.github.io/campus-life/awards/</link>
     </image>

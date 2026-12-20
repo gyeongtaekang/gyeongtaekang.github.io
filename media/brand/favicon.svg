@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="강경태">
+  <title>강경태</title>
+  <defs>
+    <linearGradient id="kgDiagonal" gradientUnits="userSpaceOnUse" x1="4" y1="94" x2="76" y2="18"><stop offset="0" stop-color="#999BA2"/><stop offset="0.15" stop-color="#ADAFB4"/><stop offset="0.26" stop-color="#898B92"/><stop offset="0.44" stop-color="#48494F"/><stop offset="0.56" stop-color="#393A3F"/><stop offset="1" stop-color="#333438"/></linearGradient>
+    <linearGradient id="kgLight" gradientUnits="userSpaceOnUse" x1="28" y1="64" x2="94" y2="10"><stop offset="0" stop-color="#64656B"/><stop offset="0.37" stop-color="#AFB0B6"/><stop offset="0.88" stop-color="#C0C1C6"/><stop offset="1" stop-color="#A8A9AE"/></linearGradient>
+    <linearGradient id="kgBase" gradientUnits="userSpaceOnUse" x1="8" y1="96" x2="29" y2="71"><stop offset="0" stop-color="#BFC0C4"/><stop offset="0.77" stop-color="#AAABB1"/><stop offset="1" stop-color="#898A91"/></linearGradient>
+    <linearGradient id="kgLeg" gradientUnits="userSpaceOnUse" x1="53" y1="55" x2="69" y2="98"><stop offset="0" stop-color="#393A40"/><stop offset="0.25" stop-color="#525359"/><stop offset="1" stop-color="#47484F"/></linearGradient>
+    <linearGradient id="kgUpright" gradientUnits="userSpaceOnUse" x1="17" y1="0" x2="30" y2="60"><stop offset="0" stop-color="#56575C"/><stop offset="1" stop-color="#48494F"/></linearGradient>
+    <linearGradient id="kgLeaf" gradientUnits="userSpaceOnUse" x1="47" y1="70" x2="92" y2="100"><stop offset="0" stop-color="#CACBD0"/><stop offset="1" stop-color="#A3A4AB"/></linearGradient>
+  </defs>
+  <path fill="url(#kgDiagonal)" d="M0 0H36V33L69 0H96.9L0 96.9Z"/>
+  <path fill="url(#kgUpright)" d="M0 0H36V33L0 69Z"/>
+  <path fill="#242529" d="M0 0L14 19L0 69Z"/>
+  <path fill="#B9BABF" d="M0 0H36L14 19Z"/>
+  <path fill="url(#kgLeg)" d="M3.1 100L100 3.1V15L58 55L100 100H48L31.5 81.5V100Z"/>
+  <path fill="url(#kgLight)" d="M48.099999999999994 55L100 3.1V15L58 55Z"/>
+  <path fill="#45464B" d="M80.1 23L100 3.1V14.3Z"/>
+  <path fill="#28292D" d="M31.5 71.6L64 100H48L31.5 81.5Z"/>
+  <path fill="url(#kgLeaf)" d="M41 80.6L98 100H64Z"/>
+  <path fill="url(#kgBase)" d="M3.1 100L31.5 71.6V78Z"/>
+</svg>

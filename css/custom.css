@@ -2303,3 +2303,26 @@ body.dark .map-text strong {
 body.dark .card.experience.course .card-text {
   color: #c9d1dc !important;
 }
+
+/* 브랜드 로고(그래파이트 K + 강경태) */
+.navbar-brand img.brand-logo {
+  height: 34px;
+  width: auto;
+  max-height: none;
+  transition: opacity 0.25s, filter 0.3s;
+}
+
+.navbar-brand:hover img.brand-logo {
+  opacity: 0.82;
+}
+
+/* 어두운 화면에서는 글자가 보이도록 밝게 뒤집기 */
+body.dark .navbar-brand img.brand-logo {
+  filter: invert(1) hue-rotate(180deg) brightness(1.15);
+}
+
+@media (max-width: 575.98px) {
+  .navbar-brand img.brand-logo {
+    height: 28px;
+  }
+}
