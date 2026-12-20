@@ -18,7 +18,9 @@ https://gyeongtaekang.github.io/
 | `post/`, `notification/`, `event/` | 수상 소식, 발표·공모전 기록 |
 | `author/` | 프로필 페이지 |
 | `en/` | 영어 페이지 (한국어와 같은 구성) |
-| `css/wowchemy.css` | 사이트 스타일 (테마 스타일과 직접 추가한 스타일) |
+| `css/custom.css` | 디자인 (색, 카드, 애니메이션). 맨 위 변수만 바꿔도 색이 전체에 반영됨 |
+| `js/custom.js` | 움직임 효과 (첫 화면 신경망·불꽃 배경, 스크롤 효과, 궤도, 커서 빛) |
+| `css/wowchemy.css` | 원래 테마 스타일 |
 | `css/vendor-bundle.min.css`, `js/` | 부트스트랩, 아이콘 등 라이브러리 |
 | `ko/js/wowchemy.min.js`, `en/js/wowchemy.min.js` | 언어별 사이트 스크립트 (검색, 다크 모드 등) |
 | `media/` | 사진, 로고 |
