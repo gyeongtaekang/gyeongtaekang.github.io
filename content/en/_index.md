@@ -39,6 +39,98 @@ sections:
     design:
       columns: '1'
 
+  - block: features
+    id: features
+    content:
+      title: "<span style=\"font-size:75%\">Research Interests</span>"
+      text: "<br>"
+      items:
+        - name: Reducing Hallucination in Medical AI
+          icon: shield-alt
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Finding and reducing errors where a model reports findings the image does not show or asserts without evidence.</span>"
+        - name: Reliable RAG for Medical Images
+          icon: book-medical
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Retrieval-augmented generation that checks whether retrieved literature actually applies to the current patient image.</span>"
+        - name: Agent-Based Verification
+          icon: project-diagram
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Agent designs that split a report draft into claims and verify each against the image and the literature.</span>"
+        - name: Evaluation Methodology
+          icon: clipboard-check
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Scoring reports finding by finding, including presence, location, and severity.</span>"
+        - name: Multimodal Models
+          icon: images
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Vision-language models (VLMs) that handle images and language together to support diagnosis.</span>"
+        - name: Uncertainty Estimation
+          icon: question-circle
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Identifying cases where a model is unsure, so that it does not give a wrong answer with confidence.</span>"
+
+  - block: features
+    id: hobbies
+    content:
+      title: "<span style=\"font-size:75%\">Outside the Lab</span>"
+      text: "Outside the lab, I make time to move, to sing, and to read.<br><br>"
+      items:
+        - name: Swimming
+          icon: swimmer
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I have recently started taking swimming lessons. I like that in the water I focus only on breathing and movement.</span>"
+        - name: Running
+          icon: running
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I have kept running regularly. I believe stamina is what lets research last.</span>"
+        - name: Singing
+          icon: microphone
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I enjoy singing. Going to a coin karaoke booth on my own is my most reliable way to rest.</span>"
+        - name: Reading
+          icon: book
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I prefer practical books that broaden what I know in my areas of interest over fiction.</span>"
+        - name: Travel Photography
+          icon: camera
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I like taking photos when I travel.</span>"
+        - name: Understanding Myself
+          icon: compass
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I often take personality and career aptitude tests to understand myself better.</span>"
+
+  - block: collection
+    content:
+      id: section-2
+      title: Research & Projects
+      count: 3
+      offset: 0
+      order: desc
+      filters:
+        folders:
+          - field
+    design:
+      view: community/custom_card
+      columns: '2'
+
+  - block: collection
+    content:
+      id: section-1
+      title: Awards & News
+      count: 3
+      offset: 0
+      order: desc
+      filters:
+        folders:
+          - notification
+          - post
+          - event
+    design:
+      view: compact
+      columns: '2'
+
   - block: markdown
     id: explore
     content:
@@ -49,6 +141,9 @@ sections:
         <li><a href="research/">Research</a><span>Multimodal RAG for medical images and language</span></li>
         <li><a href="projects/">Projects</a><span>Freelance development, the lab's GPU monitoring system, tools I built</span></li>
         <li><a href="spec/">Background</a><span>Education, awards, languages</span></li>
+        <li><a href="campus-life/awards/">Awards</a><span>Awards from my undergraduate years</span></li>
+        <li><a href="campus-life/activities/">Activities</a><span>A year-by-year record from university entrance to now</span></li>
+        <li><a href="field/">Project Posts</a><span>Write-ups of research and development projects</span></li>
         <li><a href="life/">Life</a><span>Outside the lab</span></li>
         <li><a href="contact/">Contact</a></li>
         </ul>

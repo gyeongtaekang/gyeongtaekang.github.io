@@ -47,4 +47,106 @@ sections:
         </table>
     design:
       columns: '1'
+
+  - block: features
+    content:
+      title:
+      text: <br><span style="font-size:125%">Work Samples</span><br><span style="font-size:90%">Web and app work I did as a freelancer.</span>
+
+  - block: slider
+    content:
+      slides:
+
+      - title: <span style="font-size:90%">Personality Test Site</span>
+        content: <span style="font-size:90%">Planned and built a website for taking personality type tests.</span>
+        align: center
+        background:
+          image:
+            filename: mbti.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">Visit</span>
+          url: https://supermbti.netlify.app/
+
+      - title: <span style="font-size:90%">English Learning Site</span>
+        content: <span style="font-size:90%">Modified and redeveloped an existing English learning site.</span>
+        align: center
+        background:
+          image:
+            filename: 영어사이트.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">Visit</span>
+          url: https://abceggs.co.kr/
+
+      - title: <span style="font-size:90%">Shopping Mall Site</span>
+        content: <span style="font-size:90%">Modified and built features for a shopping mall site.</span>
+        align: center
+        background:
+          image:
+            filename: 쇼핑스팟.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">Visit</span>
+          url: https://www.shospot.kr/
+
+      - title: <span style="font-size:90%">Shopping Mall Admin Page</span>
+        content: <span style="font-size:90%">Built the admin page of a shopping mall front end.</span>
+        align: center
+        background:
+          image:
+            filename: 관리자.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">Visit</span>
+          url: https://temp1234aa.netlify.app/back-end/
+
+      - title: <span style="font-size:90%">React Native Push Notifications</span>
+        content: <span style="font-size:90%">Integrated Firebase into a React Native app to deliver push notifications.</span>
+        align: center
+        background:
+          image:
+            filename: 리액트외주.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+
+    design:
+      slide_height: '350px'
+      is_fullscreen: true
+      loop: true
+      interval: 3000
+
+  - block: collection
+    content:
+      title: Project Posts
+      count: 0
+      order: desc
+      filters:
+        folders:
+          - field
+    design:
+      view: community/custom_card
+      columns: '2'
 ---

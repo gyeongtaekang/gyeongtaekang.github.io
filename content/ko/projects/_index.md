@@ -47,4 +47,106 @@ sections:
         </table>
     design:
       columns: '1'
+
+  - block: features
+    content:
+      title:
+      text: <br><span style="font-size:125%">작업 예시</span><br><span style="font-size:90%">프리랜서로 수행한 웹·앱 개발 작업입니다.</span>
+
+  - block: slider
+    content:
+      slides:
+
+      - title: <span style="font-size:90%">심리검사 사이트</span>
+        content: <span style="font-size:90%">성격 유형 검사를 해 볼 수 있는 웹 사이트를 기획하고 제작했습니다.</span>
+        align: center
+        background:
+          image:
+            filename: mbti.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">바로가기</span>
+          url: https://supermbti.netlify.app/
+
+      - title: <span style="font-size:90%">영어 학습 사이트</span>
+        content: <span style="font-size:90%">기존 영어 학습 사이트를 수정하고 재개발했습니다.</span>
+        align: center
+        background:
+          image:
+            filename: 영어사이트.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">바로가기</span>
+          url: https://abceggs.co.kr/
+
+      - title: <span style="font-size:90%">쇼핑몰 사이트</span>
+        content: <span style="font-size:90%">쇼핑몰 사이트의 일부 기능을 수정하고 제작했습니다.</span>
+        align: center
+        background:
+          image:
+            filename: 쇼핑스팟.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">바로가기</span>
+          url: https://www.shospot.kr/
+
+      - title: <span style="font-size:90%">쇼핑몰 관리자 페이지</span>
+        content: <span style="font-size:90%">쇼핑몰 프론트엔드 중 관리자 페이지를 제작했습니다.</span>
+        align: center
+        background:
+          image:
+            filename: 관리자.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+        link:
+          icon: external-link-alt
+          icon_pack: fas
+          text: <span style="font-size:60%">바로가기</span>
+          url: https://temp1234aa.netlify.app/back-end/
+
+      - title: <span style="font-size:90%">React Native 푸시 알림 연동</span>
+        content: <span style="font-size:90%">React Native 앱에 Firebase를 연동해 푸시 알림 기능을 구현했습니다.</span>
+        align: center
+        background:
+          image:
+            filename: 리액트외주.png
+            filters:
+              brightness: 0.4
+          position: center
+          color: '#000'
+
+    design:
+      slide_height: '350px'
+      is_fullscreen: true
+      loop: true
+      interval: 3000
+
+  - block: collection
+    content:
+      title: 프로젝트 글
+      count: 0
+      order: desc
+      filters:
+        folders:
+          - field
+    design:
+      view: community/custom_card
+      columns: '2'
 ---

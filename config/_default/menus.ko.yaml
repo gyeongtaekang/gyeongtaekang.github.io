@@ -8,9 +8,37 @@ main:
   - name: 프로젝트와 개발
     url: projects/
     weight: 30
+  - parent: 프로젝트와 개발
+    name: 개요
+    url: projects/
+    weight: 31
+  - parent: 프로젝트와 개발
+    name: 프로젝트 글
+    url: field/
+    weight: 32
   - name: 스펙
     url: spec/
     weight: 40
+  - parent: 스펙
+    name: 스펙 요약
+    url: spec/
+    weight: 41
+  - parent: 스펙
+    name: 수상
+    url: campus-life/awards/
+    weight: 42
+  - parent: 스펙
+    name: 활동 이력
+    url: campus-life/activities/
+    weight: 43
+  - parent: 스펙
+    name: 수상 소식
+    url: post/
+    weight: 44
+  - parent: 스펙
+    name: 발표·공모전 기록
+    url: notification/
+    weight: 45
   - name: 일상과 취미
     url: life/
     weight: 50
