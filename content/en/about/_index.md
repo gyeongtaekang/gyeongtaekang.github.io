@@ -47,6 +47,18 @@ sections:
 
         </div>
 
+  - block: markdown
+    content:
+      title: Outside the Lab
+      text: |-
+        <div class="justify-text">
+
+        Research is a long effort, so I try to keep a steady rhythm in daily life. I have recently started taking swimming lessons, and before that I kept running regularly. When I want to clear my head I sing, and I read practical books to broaden my thinking.
+
+        I am a planner and a realist by temperament. I try to judge by evidence rather than by feeling, and I like to break a big goal into small steps and keep at it. I think that is how I managed to move from Clothing and Textiles to Computer Science, and then to medical AI research, one step at a time.
+
+        </div>
+
   - block: features
     content:
       title:

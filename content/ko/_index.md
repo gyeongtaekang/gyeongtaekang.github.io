@@ -49,6 +49,29 @@ sections:
           icon_pack: fas
           description: "<span style=\"font-size:90%\">판독문을 소견 단위로 나누어 존재 여부·위치·중증도까지 채점하는 평가를 설계합니다.</span>"
 
+  - block: features
+    id: hobbies
+    content:
+      title: "<span style=\"font-size:75%\">연구 밖에서</span>"
+      text: "연구실 밖에서는 몸을 움직이고, 노래하고, 읽는 시간을 챙깁니다.<br><br>"
+      items:
+        - name: 수영
+          icon: swimmer
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">요즘 수영을 배우러 다니고 있습니다. 물속에서는 다른 생각 없이 호흡과 동작에만 집중하게 되는 점이 좋습니다.</span>"
+        - name: 달리기
+          icon: running
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">꾸준히 달리기를 해 왔습니다. 체력이 연구를 오래 버티게 해 준다고 생각합니다.</span>"
+        - name: 노래
+          icon: microphone
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">노래 부르는 것을 좋아합니다. 혼자 코인노래방에 가는 것이 가장 확실한 휴식입니다.</span>"
+        - name: 독서
+          icon: book
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">소설보다는 관심 분야의 지식을 넓혀 주는 실용서를 즐겨 읽습니다.</span>"
+
   - block: collection
     content:
       id: section-2

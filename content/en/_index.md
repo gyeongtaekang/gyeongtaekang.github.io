@@ -49,6 +49,29 @@ sections:
           icon_pack: fas
           description: "<span style=\"font-size:90%\">Scoring reports finding by finding, including presence, location, and severity.</span>"
 
+  - block: features
+    id: hobbies
+    content:
+      title: "<span style=\"font-size:75%\">Outside the Lab</span>"
+      text: "Outside the lab, I make time to move, to sing, and to read.<br><br>"
+      items:
+        - name: Swimming
+          icon: swimmer
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I have recently started taking swimming lessons. I like that in the water I focus only on breathing and movement.</span>"
+        - name: Running
+          icon: running
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I have kept running regularly. I believe stamina is what lets research last.</span>"
+        - name: Singing
+          icon: microphone
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I enjoy singing. Going to a coin karaoke booth on my own is my most reliable way to rest.</span>"
+        - name: Reading
+          icon: book
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">I prefer practical books that broaden what I know in my areas of interest over fiction.</span>"
+
   - block: collection
     content:
       id: section-2

@@ -71,3 +71,5 @@ I study medical AI in the MAI Lab at the POSTECH Graduate School of Artificial I
 My current work is on chest X-rays: the reliability of retrieval-augmented generation (RAG) and agents applied to medical images, and evidence-based verification of report drafts. I have also worked on reducing hallucination in language models themselves, through attention sinks and register tokens.
 
 I entered Jeonbuk National University in Clothing and Textiles and transferred to Computer Science and Engineering, where I began research as an undergraduate in Professor Kyung-Soo Lee's medical AI lab. Before that, I built web and app services through hackathons and freelance work.
+
+Outside the lab, I have recently started swimming, and I keep my daily rhythm with running, singing, and reading.
