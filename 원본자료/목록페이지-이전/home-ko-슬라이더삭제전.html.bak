@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<!-- Last Published: 2026년 12월 20일 --><html lang="ko" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <link rel="stylesheet" href="css/vendor-bundle.min.css" media="print" onload="this.media='all'">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css" integrity="sha512-IW0nhlW5MgNydsXJO40En2EoCkTTjZhI3yuODrZIc8cQ4h1XcF53PsqDHa09NqnkXuIe0Oiyyj171BqZFwISBw==" crossorigin="anonymous" media="print" onload="this.media='all'">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.css" integrity="" crossorigin="anonymous" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/wowchemy.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/custom.css?v=20261221a" />
+    <link rel="stylesheet" href="css/libs/chroma/github-light.min.css" title="hl-light" media="print" onload="this.media='all'" >
+    <link rel="stylesheet" href="css/libs/chroma/dracula.min.css" title="hl-dark" media="print" onload="this.media='all'" disabled>
+  <meta name="google-site-verification" content="foEXPySUXat0TT5_gVbfRU_Qr7K2dtrR69ChBilLuhs" />
+  <meta name="author" content="강경태" />
+<meta name="description" content="포스텍(POSTECH, 포항공과대학교) 인공지능대학원 MAI Lab 석사과정 강경태입니다. 전북대학교 컴퓨터공학부를 졸업했고, 에이전트형 RAG(Agentic RAG)를 중심으로 의료 AI를 연구합니다." />
+  <link rel="alternate" hreflang="en" href="https://gyeongtaekang.github.io/en/" />
+<link rel="alternate" hreflang="ko" href="https://gyeongtaekang.github.io/" />
+<link rel="canonical" href="https://gyeongtaekang.github.io/" />
+  <link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="media/brand/favicon.svg" />
+<link rel="apple-touch-icon" type="image/png" href="media/brand/icon-180.png" />
+<meta name="theme-color" content="#1f4e79" />
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://gyeongtaekang.github.io/media/brand/og-image.png" />
+    <meta property="profile:first_name" content="Gyeongtae">
+    <meta property="profile:last_name" content="Kang">
+<meta property="og:type" content="profile" />
+<meta property="og:site_name" content="강경태 | 포스텍(POSTECH) 인공지능대학원" />
+<meta property="og:url" content="https://gyeongtaekang.github.io/" />
+<meta property="og:title" content="강경태 | 포스텍(POSTECH) 인공지능대학원 MAI Lab 석사과정" />
+<meta property="og:description" content="포스텍(POSTECH, 포항공과대학교) 인공지능대학원 MAI Lab 석사과정 강경태입니다. 전북대학교 컴퓨터공학부를 졸업했고, 에이전트형 RAG(Agentic RAG)를 중심으로 의료 AI를 연구합니다." /><meta property="og:image" content="https://gyeongtaekang.github.io/media/brand/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" /><meta property="og:locale" content="ko" />
+    <meta property="og:updated_time" content="2024-03-25T00:00:00&#43;00:00" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://gyeongtaekang.github.io/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "url": "https://gyeongtaekang.github.io/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "강경태",
+  "alternateName": [
+    "Gyeongtae Kang",
+    "Kang Gyeongtae",
+    "포스텍 강경태",
+    "POSTECH 강경태",
+    "전북대 강경태"
+  ],
+  "url": "https://gyeongtaekang.github.io/",
+  "image": "https://gyeongtaekang.github.io/author/%EA%B0%95%EA%B2%BD%ED%83%9C/avatar_hub5de518c5575503084e9d5fbe91e47bc_121624_270x270_fill_q75_lanczos_center.jpg",
+  "email": "mailto:gtkang@postech.ac.kr",
+  "jobTitle": "인공지능대학원 석사과정",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "포항공과대학교 (POSTECH, 포스텍)",
+    "alternateName": [
+      "POSTECH",
+      "포스텍",
+      "포항공대",
+      "Pohang University of Science and Technology"
+    ],
+    "url": "https://www.postech.ac.kr/"
+  },
+  "memberOf": {
+    "@type": "Organization",
+    "name": "POSTECH MAI Lab (Medical AI Lab)",
+    "url": "https://medicalai.postech.ac.kr/home"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "전북대학교",
+    "alternateName": [
+      "전북대",
+      "Jeonbuk National University",
+      "JBNU"
+    ]
+  },
+  "knowsAbout": [
+    "Agentic RAG",
+    "Retrieval-Augmented Generation",
+    "Medical AI",
+    "Multimodal AI"
+  ],
+  "sameAs": [
+    "https://github.com/gyeongtaekang",
+    "https://www.instagram.com/gyeongtae1101/"
+  ]
+}
+</script>
+    <link rel="alternate" href="/index.xml" type="application/rss+xml" title="강경태 | 포스텍(POSTECH) 인공지능대학원" />
+  <title>강경태 | 포스텍(POSTECH) 인공지능대학원 MAI Lab 석사과정</title>
+</head>
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="3976528693a0108357f4928017600865" >
+  <script src="js/wowchemy-init.min.js?v=20261221a"></script>
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>검색</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div id="search-box">
+        <input name="q" id="search-query" placeholder="검색..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="검색...">
+      </div>
+    </section>
+    <section class="section-search-results">
+      <div id="search-hits">
+      </div>
+    </section>
+  </div>
+</aside>
+  <div class="page-header header--fixed">
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+    <div class="container-xl">
+      <div class="d-none d-lg-inline-flex">
+        <a class="navbar-brand" href="index.html"><img class="brand-logo" src="media/brand/logo.svg" alt="강경태 | 포스텍(POSTECH) 인공지능대학원" width="121" height="36"></a>
+      </div>
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="네비게이션">
+      <span><i class="fas fa-bars"></i></span>
+      </button>
+      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+        <a class="navbar-brand" href="index.html"><img class="brand-logo" src="media/brand/logo.svg" alt="강경태 | 포스텍(POSTECH) 인공지능대학원" width="121" height="36"></a>
+      </div>
+      <div class="navbar-collapse main-menu-item collapse justify-content-center" id="navbar-content">
+        <ul class="navbar-nav d-md-inline-flex">
+          <li class="nav-item">
+            <a class="nav-link " href="about/index.html"><span>소개</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="research/index.html"><span>연구</span></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true"><span>프로젝트와 개발</span><span class="caret"></span></a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="projects/index.html" data-target="projects/"><span>개요</span></a>
+                <a class="dropdown-item" href="field/index.html" data-target="field/"><span>프로젝트 글</span></a>
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true"><span>이력</span><span class="caret"></span></a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="spec/index.html" data-target="spec/"><span>이력 요약</span></a>
+                <a class="dropdown-item" href="campus-life/awards/index.html" data-target="campus-life/awards/"><span>수상</span></a>
+                <a class="dropdown-item" href="campus-life/activities/index.html" data-target="campus-life/activities/"><span>활동 이력</span></a>
+                <a class="dropdown-item" href="post/index.html" data-target="post/"><span>수상 소식</span></a>
+                <a class="dropdown-item" href="notification/index.html" data-target="notification/"><span>발표·공모전 기록</span></a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="life/index.html"><span>일상과 취미</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="contact/index.html"><span>연락처</span></a>
+          </li>
+        </ul>
+      </div>
+      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+        <li class="nav-item">
+          <a class="nav-link js-search" href="#" aria-label="검색"><i class="fas fa-search" aria-hidden="true"></i></a>
+        </li>
+        <li class="nav-item dropdown theme-dropdown">
+          <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+            <i class="fas fa-moon" aria-hidden="true"></i></a>
+          <div class="dropdown-menu">
+            <a href="#" class="dropdown-item js-set-theme-light">
+              <span>Light</span></a>
+            <a href="#" class="dropdown-item js-set-theme-dark">
+              <span>Dark</span></a>
+            <a href="#" class="dropdown-item js-set-theme-auto">
+              <span>Automatic</span></a>
+          </div>
+        </li>
+        <li class="nav-item dropdown i18n-dropdown">
+          <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown"
+             aria-haspopup="true" aria-label="Languages">
+            <i class="fas fa-globe mr-1" aria-hidden="true"></i><span class="d-none d-lg-inline">한국어</span></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-item dropdown-item-active">
+              <span>한국어</span>
+            </div>
+            <a class="dropdown-item" href="en/index.html" data-target="/en/">
+              <span>English</span></a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+  </div>
+  <div class="page-body">
+<span class="js-widget-page d-none"></span>
+<section id="about" class="home-section wg-about-biography  "  >
+ <div class="home-section-bg  bg-image" style="background-image: url(&#39;media/18216_huae0f28b99b5fea48de7e0c3e1ed2336a_442517_1920x1920_fit_q75_h2_lanczos.webp&#39;);background-size: cover;background-position: center;">
+ </div>
+  <div class="container">
+<div class="row">
+  <div class="col-12 col-lg-4">
+    <div id="profile">
+      <img class="avatar avatar-circle"
+           width="270" height="270"
+           src="author/%EA%B0%95%EA%B2%BD%ED%83%9C/avatar_hub5de518c5575503084e9d5fbe91e47bc_121624_270x270_fill_q75_lanczos_center.jpg" alt="강경태">
+      <div class="portrait-title">
+        <h2>강경태</h2>
+        <h3>석사과정</h3>
+        <h3>
+          <a href="https://medicalai.postech.ac.kr/home" target="_blank" rel="noopener">
+          <span class="affil-line"><img class="affil-postech" src="media/brand/postech-logotype.svg" alt="" aria-hidden="true" width="84" height="7">인공지능대학원 · MAI Lab</span></a>
+        </h3>
+      </div>
+      <ul class="network-icon" aria-hidden="true">
+        <li>
+          <a href="mailto:gtkang@postech.ac.kr"  aria-label="envelope">
+            <i class="fas fa-envelope big-icon"></i></a>
+        </li>
+        <li>
+          <a href="https://github.com/gyeongtaekang" target="_blank" rel="noopener" aria-label="github">
+            <i class="fab fa-github big-icon"></i></a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/gyeongtae1101/" target="_blank" rel="noopener" aria-label="instagram">
+            <i class="fab fa-instagram big-icon"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="col-12 col-lg-8">
+    <div class="hero-badge"><span class="pulse-dot"></span>POSTECH 인공지능대학원 · MAI Lab 석사과정</div>
+    <h1 class="hero-headline">꾸준함으로 여기까지 왔고,<br><span class="grad-text">앞으로도 계속 갑니다.</span></h1>
+    <div class="article-style">
+      <p>POSTECH 인공지능대학원에서 의료 AI를 연구하는 석사과정 강경태입니다. 에이전트형 RAG(Agentic RAG)를 중심으로 연구하고 있습니다. 컴퓨터공학과 로봇공학을 거쳐 여기까지 왔습니다. 머리가 좋은 편은 아니지만, 목표를 정하면 될 때까지 합니다.</p>
+<p>쉽게 말하면, AI가 바로 답하지 않고 스스로 필요한 자료를 찾아 읽고, 근거를 확인하면서 답을 만들어 가게 하는 연구를 합니다. 학부 때는 해커톤과 공모전에 나가고, 프리랜서로 웹과 앱을 만들었습니다.</p>
+<p>연구 밖에서는 요즘 수영을 배우고 있고, 달리기와 노래, 독서, 여행 사진을 좋아합니다.</p>
+    </div>
+    <div class="row">
+      <div class="col-md-5">
+        <div class="section-subheading">관심분야</div>
+        <ul class="ul-interests fa-ul mb-0">
+          <li>
+            <i class="fa-li fa-solid fa-book-open"></i>
+            에이전트형 RAG
+          </li>
+          <li>
+            <i class="fa-li fa-solid fa-book-open"></i>
+            의료 영상 판독
+          </li>
+          <li>
+            <i class="fa-li fa-solid fa-book-open"></i>
+            멀티모달 RAG
+          </li>
+          <li>
+            <i class="fa-li fa-solid fa-book-open"></i>
+            환각(hallucination) 완화
+          </li>
+          <li>
+            <i class="fa-li fa-solid fa-book-open"></i>
+            불확실성 추정
+          </li>
+        </ul>
+      </div>
+      <div class="col-md-7">
+        <div class="section-subheading">학위</div>
+        <ul class="ul-edu fa-ul mb-0">
+          <li>
+            <i class="fa-li fa-solid fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">인공지능대학원 석사과정 (MAI Lab, 지도교수 박상현), 2026 입학</p>
+              <p class="institution">POSTECH(포항공과대학교)</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-li fa-solid fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">컴퓨터공학부 졸업</p>
+              <p class="institution">전북대학교</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+<section id="postech" class="home-section wg-postech">
+ <div class="home-section-bg"></div>
+ <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>POSTECH 인공지능대학원</span><span>Agentic RAG</span><span>MAI Lab</span><span>의료 AI</span><span>멀티모달 모델</span><span>RAG</span><span>환각 줄이기</span><span>흉부 X선 판독</span><span>해커톤</span><span>프리랜서 개발</span><span>수영</span><span>달리기</span><span>꾸준함</span><span>POSTECH 인공지능대학원</span><span>Agentic RAG</span><span>MAI Lab</span><span>의료 AI</span><span>멀티모달 모델</span><span>RAG</span><span>환각 줄이기</span><span>흉부 X선 판독</span><span>해커톤</span><span>프리랜서 개발</span><span>수영</span><span>달리기</span><span>꾸준함</span></div></div>
+  <div class="container">
+    <div class="postech-panel">
+      <div class="postech-copy">
+        <div class="eyebrow">NOW AT POSTECH</div>
+        <h2 class="postech-title"><img class="postech-wordmark" src="media/brand/postech-logotype.svg" alt="POSTECH" width="330" height="28"><br>인공지능대학원</h2>
+        <p class="postech-lead">2026년 봄, POSTECH 인공지능대학원 석사과정에 입학했습니다. 의료 AI를 연구하는 MAI Lab에서 에이전트형 RAG(Agentic RAG)를 중심으로, AI의 답을 더 정확하고 믿을 수 있게 만드는 연구를 합니다.</p>
+        <dl class="postech-facts"><div class="fact"><dt>연구실</dt><dd><a class="lab-link" href="https://medicalai.postech.ac.kr/home" target="_blank" rel="noopener">MAI Lab (Medical AI Lab)</a></dd></div><div class="fact"><dt>지도교수</dt><dd>박상현 교수님</dd></div><div class="fact"><dt>입학</dt><dd>2026년 봄</dd></div><div class="fact"><dt>연구</dt><dd>에이전트형 RAG (Agentic RAG)</dd></div></dl>
+        <div class="postech-actions">
+          <a class="btn btn-fire" href="research/index.html">연구 보기 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-lab" href="https://medicalai.postech.ac.kr/home" target="_blank" rel="noopener">연구실 홈페이지 <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="postech-visual" aria-hidden="false">
+        <figure class="pv-main"><img src="media/postech-cherry-blossoms.jpg" alt="POSTECH 캠퍼스의 벚꽃 길" loading="lazy" width="1024" height="768"><figcaption>POSTECH 캠퍼스, 봄</figcaption></figure>
+        <figure class="pv-sub"><img src="media/postech-gift-building.jpg" alt="POSTECH 캠퍼스 건물" loading="lazy" width="1920" height="981"></figure>
+        <img class="pv-seal" src="media/brand/postech-emblem-160.png" alt="포항공과대학교 엠블럼" width="160" height="160" loading="lazy">
+        <div class="pv-chip"><i class="fas fa-location-dot"></i> 포항</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="tagline" class="home-section wg-markdown  "  >
+ <div class="home-section-bg " >
+ </div>
+  <div class="container">
+    <div class="row  justify-content-center">
+  <div class="col-12">
+    <p class="tagline">재능보다 꾸준함으로, 누구나 좋은 의료를 받는 세상을 향해 가는 의료 AI 연구자.</p>
+  </div>
+    </div>
+  </div>
+</section>
+<section id="section-slider" class="home-section wg-slider   carousel slide"  data-ride="carousel" data-interval="3500">
+ <div class="home-section-bg " >
+ </div>
+<ol class="carousel-indicators">
+  <li data-target="#section-slider" data-slide-to="0" class="active"></li>
+  <li data-target="#section-slider" data-slide-to="1" ></li>
+  <li data-target="#section-slider" data-slide-to="2" ></li>
+  <li data-target="#section-slider" data-slide-to="3" ></li>
+  <li data-target="#section-slider" data-slide-to="4" ></li>
+</ol>
+<div class="carousel-inner">
+  <div class="carousel-item active " style=" height: 350px; background-color: #000;background-image: url(&#39;media/slider/research.webp&#39;); background-repeat: no-repeat; background-position: center; background-size: cover; ">
+    <div class="position-absolute d-flex w-100 h-100 justify-content-center align-items-center" style="-webkit-backdrop-filter: brightness(0.4); backdrop-filter: brightness(0.4);">
+      <div class="wg-hero dark container" style="margin-left: 6rem; margin-right: 6rem; text-align: center;">
+          <h1 class="hero-title ">
+            <span style="font-size:70%">연구</span>
+          </h1>
+          <p class="hero-lead" style="margin: 0 auto 0 auto;">
+            <span style="font-size:70%">스스로 찾고 검증하는 AI, 에이전트형 RAG</span>
+          </p>
+            <p>
+              <a href="research/index.html" class="btn btn-light btn-lg mt-3"><i class="fas fa-arrow-right" style="padding-right: 10px;"></i>보러 가기 →</a>
+            </p>
+        </div>
+    </div>
+  </div>
+  <div class="carousel-item " style=" height: 350px; background-color: #000;background-image: url(&#39;media/slider/projects.webp&#39;); background-repeat: no-repeat; background-position: center; background-size: cover; ">
+    <div class="position-absolute d-flex w-100 h-100 justify-content-center align-items-center" style="-webkit-backdrop-filter: brightness(0.4); backdrop-filter: brightness(0.4);">
+      <div class="wg-hero dark container" style="margin-left: 6rem; margin-right: 6rem; text-align: center;">
+          <h1 class="hero-title ">
+            <span style="font-size:70%">프로젝트와 외주</span>
+          </h1>
+          <p class="hero-lead" style="margin: 0 auto 0 auto;">
+            <span style="font-size:70%">직접 만든 웹과 앱, 외주 작업 링크</span>
+          </p>
+            <p>
+              <a href="projects/index.html" class="btn btn-light btn-lg mt-3"><i class="fas fa-arrow-right" style="padding-right: 10px;"></i>보러 가기 →</a>
+            </p>
+        </div>
+    </div>
+  </div>
+  <div class="carousel-item " style=" height: 350px; background-color: #000;background-image: url(&#39;media/slider/awards.webp&#39;); background-repeat: no-repeat; background-position: center; background-size: cover; ">
+    <div class="position-absolute d-flex w-100 h-100 justify-content-center align-items-center" style="-webkit-backdrop-filter: brightness(0.4); backdrop-filter: brightness(0.4);">
+      <div class="wg-hero dark container" style="margin-left: 6rem; margin-right: 6rem; text-align: center;">
+          <h1 class="hero-title ">
+            <span style="font-size:70%">수상과 활동</span>
+          </h1>
+          <p class="hero-lead" style="margin: 0 auto 0 auto;">
+            <span style="font-size:70%">해커톤과 공모전, 연도별 기록</span>
+          </p>
+            <p>
+              <a href="campus-life/awards/index.html" class="btn btn-light btn-lg mt-3"><i class="fas fa-arrow-right" style="padding-right: 10px;"></i>보러 가기 →</a>
+            </p>
+        </div>
+    </div>
+  </div>
+  <div class="carousel-item " style=" height: 350px; background-color: #000;background-image: url(&#39;media/slider/life.webp&#39;); background-repeat: no-repeat; background-position: center; background-size: cover; ">
+    <div class="position-absolute d-flex w-100 h-100 justify-content-center align-items-center" style="-webkit-backdrop-filter: brightness(0.4); backdrop-filter: brightness(0.4);">
+      <div class="wg-hero dark container" style="margin-left: 6rem; margin-right: 6rem; text-align: center;">
+          <h1 class="hero-title ">
+            <span style="font-size:70%">일상과 취미</span>
+          </h1>
+          <p class="hero-lead" style="margin: 0 auto 0 auto;">
+            <span style="font-size:70%">수영, 달리기, 노래, 여행 사진</span>
+          </p>
+            <p>
+              <a href="life/index.html" class="btn btn-light btn-lg mt-3"><i class="fas fa-arrow-right" style="padding-right: 10px;"></i>보러 가기 →</a>
+            </p>
+        </div>
+    </div>
+  </div>
+  <div class="carousel-item " style=" height: 350px; background-color: #000;background-image: url(&#39;media/postech-cherry-blossoms.jpg&#39;); background-repeat: no-repeat; background-position: center; background-size: cover; ">
+    <div class="position-absolute d-flex w-100 h-100 justify-content-center align-items-center" style="-webkit-backdrop-filter: brightness(0.4); backdrop-filter: brightness(0.4);">
+      <div class="wg-hero dark container" style="margin-left: 6rem; margin-right: 6rem; text-align: center;">
+          <h1 class="hero-title ">
+            <span style="font-size:70%">대학원까지</span>
+          </h1>
+          <p class="hero-lead" style="margin: 0 auto 0 auto;">
+            <span style="font-size:70%">전북대에서 POSTECH까지 온 길</span>
+          </p>
+            <p>
+              <a href="about/index.html" class="btn btn-light btn-lg mt-3"><i class="fas fa-arrow-right" style="padding-right: 10px;"></i>보러 가기 →</a>
+            </p>
+        </div>
+    </div>
+  </div>
+</div>
+<a class="carousel-control-prev" href="#section-slider" data-slide="prev">
+  <span class="carousel-control-prev-icon"></span>
+  <span class="sr-only">Previous</span></a>
+<a class="carousel-control-next" href="#section-slider" data-slide="next">
+  <span class="carousel-control-next-icon"></span>
+  <span class="sr-only">Next</span></a>
+</section>
+<section id="hobbies" class="home-section wg-features  "  >
+ <div class="home-section-bg " >
+ </div>
+  <div class="container">
+<div class="row featurette">
+  <div class="col-md-12 section-heading">
+    <h1><span style="font-size:75%">연구 밖에서</span></h1>
+  </div>
+  <div class="col-md-12">
+    연구실 밖에서는 몸을 움직이고, 노래하고, 읽는 시간을 챙깁니다.<br><br>
+  </div>
+  <div class="col-12 col-sm-4">
+    <div class="featurette-icon"><i class="fas fa-swimmer"></i></div>
+    <div class="section-subheading">수영</div>
+    <p><span style="font-size:90%">요즘 수영을 배우러 다니고 있습니다. 물속에서는 다른 생각 없이 호흡과 동작에만 집중하게 되는 점이 좋습니다.</span></p>
+  </div>
+  <div class="col-12 col-sm-4">
+    <div class="featurette-icon"><i class="fas fa-running"></i></div>
+    <div class="section-subheading">달리기</div>
+    <p><span style="font-size:90%">꾸준히 달리기를 해 왔습니다. 체력이 연구를 오래 버티게 해 준다고 생각합니다.</span></p>
+  </div>
+  <div class="col-12 col-sm-4">
+    <div class="featurette-icon"><i class="fas fa-microphone"></i></div>
+    <div class="section-subheading">노래</div>
+    <p><span style="font-size:90%">노래 부르는 것을 좋아합니다. 혼자 코인노래방에 가는 것이 가장 확실한 휴식입니다.</span></p>
+  </div>
+  <div class="col-12 col-sm-4">
+    <div class="featurette-icon"><i class="fas fa-book"></i></div>
+    <div class="section-subheading">독서</div>
+    <p><span style="font-size:90%">소설보다는 관심 분야의 지식을 넓혀 주는 실용서를 즐겨 읽습니다.</span></p>
+  </div>
+  <div class="col-12 col-sm-4">
+    <div class="featurette-icon"><i class="fas fa-camera"></i></div>
+    <div class="section-subheading">여행 사진</div>
+    <p><span style="font-size:90%">여행지에서 사진 찍는 것을 좋아합니다.</span></p>
+  </div>
+  <div class="col-12 col-sm-4">
+    <div class="featurette-icon"><i class="fas fa-compass"></i></div>
+    <div class="section-subheading">자기 이해</div>
+    <p><span style="font-size:90%">성격 검사와 직업 적성 검사를 종종 해 보며 스스로를 이해하려 합니다.</span></p>
+  </div>
+</div>
+  </div>
+</section>
+<section id="section-awards" class="home-section wg-collection home-awards"  >
+ <div class="home-section-bg " >
+ </div>
+  <div class="container">
+    <div class="row  ">
+        <div class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
+          <p class="sec-eyebrow">Awards &amp; News</p>
+      <h1 class="mb-0">수상 및 소식</h1>
+      <p class="sec-lead">팀원들과 함께 준비해 무대에 섰던 기록입니다.</p>
+      <a class="sec-more" href="campus-life/awards/index.html">수상 전체 보기</a>
+        </div>
+<div class="col-12 col-lg-8">
+<div class="media stream-item view-compact">
+  <div class="media-body">
+    <div class="section-subheading article-title mb-0 mt-0">
+      <a href="notification/%EB%B9%84%EA%B5%90%EA%B3%BC/index.html" >2024/06/17~2024/07/10 내가 만드는 비교과 프로그램 공모전 우수상</a>
+    </div>
+    <a href="notification/%EB%B9%84%EA%B5%90%EA%B3%BC/index.html"  class="summary-link">
+      <div class="article-style">
+        비교과 프로그램 공모전 우수상
+전북대 융합인재를 양성하기 위한 프로젝트로 외국인 학생들과 함께 국제 문제에 대해 논의하고 해결 방안을 모색하는 프로그램을 계획하였습니다. 이 프로그램은 다양한 문화와 시각을 가진 학생들이 모여 글로벌 이슈에 대한 의견을 교환하며 서로의 견해를 이해하고 배울 수 있도록 구성되었습니다.
+      </div></a>
+    <div class="stream-meta article-metadata">
+<div class="article-metadata">
+  <span class="article-date">
+    6월 17, 2024
+  </span>
+</div>
+    </div>
+  </div>
+  <div class="ml-3">
+      <a href="notification/%EB%B9%84%EA%B5%90%EA%B3%BC/index.html" >
+        <img class="thumb-portrait" style="object-position:50% 38%" src="notification/%EB%B9%84%EA%B5%90%EA%B3%BC/featured_hu2b022ed0c6803dd4abc959808b74a523_2654725_fbf497cfd0f053b07dedd1b9f67c82c8.webp" height="720" width="540"
+            alt="2024/06/17~2024/07/10 내가 만드는 비교과 프로그램 공모전 우수상" loading="lazy"></a>
+  </div>
+</div>
+<div class="media stream-item view-compact">
+  <div class="media-body">
+    <div class="section-subheading article-title mb-0 mt-0">
+      <a href="notification/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5/index.html" >2023/12/22 지속가능발전목표 SDGs 프레젠테이션 대회</a>
+    </div>
+    <a href="notification/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5/index.html"  class="summary-link">
+      <div class="article-style">
+        <p>인공지능은 최근 산림 보호에 있어 혁신적인 도구로 부상하고 있습니다. 특히 기후 변화와 인간 활동으로 인한 삼림 파괴는 환경에 큰 위협이 되고 있으며, 이를 효과적으로 관리하고 보호하는 것은 지속가능발전목표(SDGs)의 중요한 과제 중 하나입니다.</p>
+      </div></a>
+    <div class="stream-meta article-metadata">
+<div class="article-metadata">
+  <span class="article-date">
+    12월 22, 2023
+  </span>
+</div>
+    </div>
+  </div>
+  <div class="ml-3">
+      <a href="notification/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5/index.html" >
+        <img class="thumb-portrait" style="object-position:50% 42%" src="notification/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5/featured_huf396f312cc51d81ff8a7219fd0df0656_2250153_b8996d9e5a7ee9a60148bf2eaf41adf7.webp" height="720" width="540"
+            alt="2023/12/22 지속가능발전목표 SDGs 프레젠테이션 대회" loading="lazy"></a>
+  </div>
+</div>
+<div class="media stream-item view-compact">
+  <div class="media-body">
+    <div class="section-subheading article-title mb-0 mt-0">
+      <a href="post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/index.html" >2023/12/01~03 전북대학교 아이디어 해커톤 최우수상</a>
+    </div>
+    <a href="post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/index.html"  class="summary-link">
+      <div class="article-style">
+        &ldquo;배달 조각&quot;은 배달 서비스의 새로운 경험을 선사하는 애플리케이션으로, 해커톤 기간 동안 팀이 가진 아이디어를 실현하여 최우수상을 수상했습니다. 이 앱은 사용자 친화적인 기능을 제공하며, 여러 최신 기술을 활용하여 개발되었습니다. 팀원은 강건우,강경태입니다.
+      </div></a>
+    <div class="stream-meta article-metadata">
+<div class="article-metadata">
+  <span class="article-date">
+    12월 1, 2023
+  </span>
+  <span class="middot-divider"></span>
+  <span class="article-reading-time">
+    1 분 읽기
+  </span>
+</div>
+    </div>
+  </div>
+  <div class="ml-3">
+      <a href="post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/index.html" >
+        <img class="thumb-portrait" style="object-position:50% 25%" src="post/24-03-02-%EC%8B%A0%EC%9E%84%EA%B5%90%EC%9B%90%EC%9E%84%EC%9A%A9/featured_hub47938ecf423791d859fd5fdfb378e54_2931592_2d7f03c91fe397755bf717f6b1b7b783.webp" height="720" width="540"
+            alt="2023/12/01~03 전북대학교 아이디어 해커톤 최우수상" loading="lazy"></a>
+  </div>
+</div>
+</div>
+    </div>
+  </div>
+</section>
+  </div>
+  <div class="page-footer">
+    <div class="container">
+      <footer class="site-footer">
+  <p class="footer-affil"><a href="https://medicalai.postech.ac.kr/home" target="_blank" rel="noopener"><img src="media/brand/postech-emblem-160.png" alt="" aria-hidden="true" class="footer-emblem" width="28" height="28"><img src="media/brand/postech-logotype.svg" alt="POSTECH" class="footer-postech" width="150" height="13"><span>인공지능대학원 · MAI Lab</span></a></p>
+  <p class="powered-by copyright-license-text">
+    © 2026 강경태. This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0" rel="noopener noreferrer" target="_blank">CC BY NC ND 4.0</a>
+  </p>
+  <p class="powered-by footer-license-icons">
+    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0" rel="noopener noreferrer" target="_blank" aria-label="Creative Commons">
+      <i class="fab fa-creative-commons fa-2x" aria-hidden="true"></i>
+      <i class="fab fa-creative-commons-by fa-2x" aria-hidden="true"></i>
+        <i class="fab fa-creative-commons-nc fa-2x" aria-hidden="true"></i>
+        <i class="fab fa-creative-commons-nd fa-2x" aria-hidden="true"></i></a>
+  </p>
+  <p class="powered-by footer-extra">
+    사진 출처: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (<a href="https://unsplash.com/photos/xuTJZ7uD7PI" target="_blank" rel="noopener">1</a> · <a href="https://unsplash.com/photos/8qEB0fTe9Vw" target="_blank" rel="noopener">2</a> · <a href="https://unsplash.com/photos/bzdhc5b3Bxs" target="_blank" rel="noopener">3</a> · <a href="https://unsplash.com/photos/N_eXg_mlNv0" target="_blank" rel="noopener">4</a>)<br>
+    POSTECH 사진: Wikimedia Commons <a href="https://commons.wikimedia.org/wiki/File:Cherry_blossoms_at_POSTECH.jpeg" target="_blank" rel="noopener">벚꽃 길</a> (공용 도메인), <a href="https://commons.wikimedia.org/wiki/File:GIFT_POSTECH_New_Building.jpg" target="_blank" rel="noopener">신축 건물</a> (Graduate Institute of Ferrous Technology, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 크기 축소) · POSTECH 로고: <a href="https://commons.wikimedia.org/wiki/File:Postech_Logotype.svg" target="_blank" rel="noopener">Wikimedia Commons</a> (공용 도메인) · 첫 화면 영상: <a href="https://www.pexels.com/video/breathtaking-sunrise-over-ocean-of-clouds-34470558/" target="_blank" rel="noopener">Pexels</a><br>
+    <a href="https://github.com/gyeongtaekang/gyeongtaekang.github.io" target="_blank" rel="noopener">이 사이트의 소스 (GitHub)</a>
+  </p>
+</footer>
+    </div>
+  </div>
+<script src="js/vendor-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.js" integrity="" crossorigin="anonymous"></script>
+  <script id="search-hit-fuse-template" type="text/x-template">
+    <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+    </div>
+  </script>
+    <script src="https://cdn.jsdelivr.net/gh/krisk/Fuse@v3.2.1/dist/fuse.min.js" integrity="sha512-o38bmzBGX+hD3JHWUFCDA09btWaqrNmoJ3RXLlrysA7PP01Kgs4UlE4MhelE1v5dJR3+cxlR4qQlotsW7jKsnw==" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/gh/julmot/mark.js@8.11.1/dist/jquery.mark.min.js" integrity="sha512-mhbv5DqBMgrWL+32MmsDOt/OAvqr/cHimk6B8y/bx/xS88MVkYGPiVv2ixKVrkywF2qHplNRUvFsAHUdxZ3Krg==" crossorigin="anonymous"></script>
+<script id="page-data" type="application/json">{"use_headroom":false}</script>
+<script src="ko/js/wowchemy.min.js?v=20261221a"></script>
+  <script src="js/wowchemy-map.js" type="module"></script>
+<script src="js/custom.js?v=20261221a"></script>
+</body>
+</html>
