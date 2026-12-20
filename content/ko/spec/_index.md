@@ -1,5 +1,5 @@
 ---
-title: 스펙
+title: 이력
 date: 2026-12-20
 type: landing
 
@@ -7,7 +7,7 @@ sections:
 
   - block: markdown
     content:
-      title: 스펙
+      title: 이력
       text: |-
         ### 학력
 
@@ -36,7 +36,7 @@ sections:
 
         ### 기타
 
-        - 군 복무 마침 (육군 제15보병사단, 병장 만기 전역)
+        - 군 복무 마침 (육군 병장 만기 전역)
         - 인간 대상 연구 윤리 교육 이수 (CITI Program, 2026년 12월)
         - 동계 빅데이터 캠프 이수 (2024년 1월)
     design:

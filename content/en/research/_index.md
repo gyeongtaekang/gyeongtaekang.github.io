@@ -9,6 +9,8 @@ sections:
     content:
       title: Research
       text: |-
+        Put simply, I check whether what an AI writes after looking at an X-ray is actually right, and work on reducing where it is wrong.
+
         I study medical AI in the MAI Lab (advisor Sang Hyun Park) at the POSTECH Graduate School of Artificial Intelligence. My work combines models that handle images and language together (VLMs) with retrieval (RAG) to support diagnosis.
 
         ### Keywords

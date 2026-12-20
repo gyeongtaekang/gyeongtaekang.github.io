@@ -13,10 +13,10 @@ sections:
             Entered the Department of Clothing and Textiles at Jeonbuk National University
 
         - title: Military Service, Republic of Korea Army
-          date_start: '2020-10-05'
-          date_end: '2022-02-25'
+          date_start: '2020-10-01'
+          date_end: '2022-02-01'
           description: |
-            15th Infantry Division; discharged as a sergeant after completing service
+            Discharged as a sergeant after completing service
 
         - title: Ranked First in Department (2nd year, Clothing and Textiles)
           date_start: '2022-09-01'

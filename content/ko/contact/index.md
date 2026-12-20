@@ -11,17 +11,6 @@ sections:
       text: |-
         POSTECH 인공지능대학원 MAI Lab 강경태
       email: namwon420@naver.com
-      phone: 010-4672-1420
-      address:
-        street: 청암로 77 POSTECH
-        city: 포항시 남구
-        region: 경상북도
-        postcode: '37673'
-        country: 대한민국
-        country_code: KO
-      coordinates:
-        latitude: '36.0107'
-        longitude: '129.3219'
       directions: 
       #contact_links:
       #  - icon: comments

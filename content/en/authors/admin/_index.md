@@ -65,6 +65,6 @@ user_groups:
 
 I am Gyeongtae Kang, an M.S. student studying medical AI at the POSTECH Graduate School of Artificial Intelligence. My research uses multimodal models that handle images and language together to support diagnosis. I started in Clothing and Textiles, moved through computer science and robotics, and ended up here. I am not especially gifted, but once I set a goal, I keep at it until it is done.
 
-I currently work on chest X-rays: the reliability of RAG and agents for medical images, and evidence-based verification of report drafts. Before that I did a course project on reducing hallucination in language models (attention sinks and register tokens), and as an undergraduate I built web and app services through hackathons and freelance work.
+Put simply, I check whether what an AI writes after looking at an X-ray is actually right, and work on reducing where it is wrong. As an undergraduate I entered hackathons and contests and built websites and apps as a freelancer.
 
 Outside the lab, I have recently started swimming, and I like running, singing, reading and travel photography.

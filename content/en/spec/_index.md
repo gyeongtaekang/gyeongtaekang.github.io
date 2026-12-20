@@ -36,7 +36,7 @@ sections:
 
         ### Other
 
-        - Completed military service (15th Infantry Division, ROK Army; discharged as a sergeant)
+        - Completed military service (ROK Army, discharged as a sergeant)
         - Human subjects research ethics training (CITI Program, December 2026)
         - Winter Big Data Camp (January 2024)
     design:

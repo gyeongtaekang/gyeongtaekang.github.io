@@ -20,13 +20,31 @@ sections:
       columns: '1'
 
   - block: markdown
+    id: path-short
+    content:
+      title: How I Got Here
+      text: |-
+        I was not fast, but I did not stop.
+
+        <table class="timeline">
+        <tr><th>Start</th><td>Entered Jeonbuk National University in Clothing and Textiles, and transferred to Computer Science and Engineering after military service.</td></tr>
+        <tr><th>Undergraduate</th><td>Started with a 3.5 GPA in my first semester and graduated in the top 10%. Worked as a lifeguard in summer and at a ski resort in winter while studying.</td></tr>
+        <tr><th>Building</th><td>Entered hackathons and contests, and built websites and apps as a freelancer.</td></tr>
+        <tr><th>Research</th><td>Started medical AI in an undergraduate lab, and now do research at the POSTECH Graduate School of Artificial Intelligence.</td></tr>
+        <tr><th>English</th><td>Started studying in January and passed my target score in November.</td></tr>
+        </table>
+
+        The longer story is on the [About](about/) page.
+    design:
+      columns: '1'
+
+  - block: markdown
     id: glance
     content:
       title: At a Glance
       text: |-
         <table class="kv">
         <tr><th>Name</th><td>Gyeongtae Kang (강경태)</td></tr>
-        <tr><th>Born</th><td>2000</td></tr>
         <tr><th>Affiliation</th><td>M.S. student, Graduate School of Artificial Intelligence, POSTECH</td></tr>
         <tr><th>Lab</th><td>MAI Lab (Medical AI Lab), advisor Sang Hyun Park</td></tr>
         <tr><th>Field</th><td>Medical AI. Multimodal research combining vision-language models (VLM) with retrieval-augmented generation (RAG)</td></tr>
@@ -38,37 +56,6 @@ sections:
         </table>
     design:
       columns: '1'
-
-  - block: features
-    id: features
-    content:
-      title: "<span style=\"font-size:75%\">Research Interests</span>"
-      text: "<br>"
-      items:
-        - name: Reducing Hallucination in Medical AI
-          icon: shield-alt
-          icon_pack: fas
-          description: "<span style=\"font-size:90%\">Finding and reducing errors where a model reports findings the image does not show or asserts without evidence.</span>"
-        - name: Reliable RAG for Medical Images
-          icon: book-medical
-          icon_pack: fas
-          description: "<span style=\"font-size:90%\">Retrieval-augmented generation that checks whether retrieved literature actually applies to the current patient image.</span>"
-        - name: Agent-Based Verification
-          icon: project-diagram
-          icon_pack: fas
-          description: "<span style=\"font-size:90%\">Agent designs that split a report draft into claims and verify each against the image and the literature.</span>"
-        - name: Evaluation Methodology
-          icon: clipboard-check
-          icon_pack: fas
-          description: "<span style=\"font-size:90%\">Scoring reports finding by finding, including presence, location, and severity.</span>"
-        - name: Multimodal Models
-          icon: images
-          icon_pack: fas
-          description: "<span style=\"font-size:90%\">Vision-language models (VLMs) that handle images and language together to support diagnosis.</span>"
-        - name: Uncertainty Estimation
-          icon: question-circle
-          icon_pack: fas
-          description: "<span style=\"font-size:90%\">Identifying cases where a model is unsure, so that it does not give a wrong answer with confidence.</span>"
 
   - block: features
     id: hobbies
@@ -100,6 +87,37 @@ sections:
           icon: compass
           icon_pack: fas
           description: "<span style=\"font-size:90%\">I often take personality and career aptitude tests to understand myself better.</span>"
+
+  - block: features
+    id: features
+    content:
+      title: "<span style=\"font-size:75%\">Research Interests</span>"
+      text: "Put simply, I check whether what an AI writes after looking at an X-ray is actually right, and work on reducing where it is wrong.<br><br>"
+      items:
+        - name: Reducing Hallucination in Medical AI
+          icon: shield-alt
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Finding and reducing errors where a model reports findings the image does not show or asserts without evidence.</span>"
+        - name: Reliable RAG for Medical Images
+          icon: book-medical
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Retrieval-augmented generation that checks whether retrieved literature actually applies to the current patient image.</span>"
+        - name: Agent-Based Verification
+          icon: project-diagram
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Agent designs that split a report draft into claims and verify each against the image and the literature.</span>"
+        - name: Evaluation Methodology
+          icon: clipboard-check
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Scoring reports finding by finding, including presence, location, and severity.</span>"
+        - name: Multimodal Models
+          icon: images
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Vision-language models (VLMs) that handle images and language together to support diagnosis.</span>"
+        - name: Uncertainty Estimation
+          icon: question-circle
+          icon_pack: fas
+          description: "<span style=\"font-size:90%\">Identifying cases where a model is unsure, so that it does not give a wrong answer with confidence.</span>"
 
   - block: collection
     content:

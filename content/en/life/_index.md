@@ -9,6 +9,8 @@ sections:
     content:
       title: Life and Hobbies
       text: |-
+        This is how I spend time outside the lab.
+
         ### Hobbies and Interests
 
         - **Swimming.** I have recently started taking swimming lessons. I like that in the water I focus only on breathing and movement.
@@ -21,7 +23,7 @@ sections:
 
         ### Daily Life
 
-        I tend to go to the lab on weekdays and weekends alike, and I have studied English after work. I take supplements such as vitamins and omega-3. I live in Pohang and plan to move into a POSTECH dormitory.
+        I tend to go to the lab on weekdays and weekends alike, and I have studied English after work. I take supplements such as vitamins and omega-3. I live in Pohang.
     design:
       columns: '1'
 

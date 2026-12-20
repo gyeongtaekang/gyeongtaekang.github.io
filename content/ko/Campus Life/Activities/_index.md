@@ -13,10 +13,10 @@ sections:
             전북대학교 의류학과 입학
 
         - title: 대한민국 육군 복무
-          date_start: '2020-10-05'
-          date_end: '2022-02-25'
+          date_start: '2020-10-01'
+          date_end: '2022-02-01'
           description: |
-            육군 제15보병사단, 병장 만기 전역
+            육군 병장 만기 전역
 
         - title: 전북대학교 의류학과 2학년 학과 수석
           date_start: '2022-09-01'
