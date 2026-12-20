@@ -2326,3 +2326,61 @@ body.dark .navbar-brand img.brand-logo {
     height: 28px;
   }
 }
+
+/* 연구실 링크 */
+a.lab-link {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(31, 78, 121, 0.35);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  transition: color 0.2s, text-decoration-color 0.2s;
+}
+
+a.lab-link:hover {
+  color: #1f4e79;
+  text-decoration-color: #ff6b3d;
+}
+
+body.dark a.lab-link:hover {
+  color: #9cc3ec;
+}
+
+.postech-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn.btn-lab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid rgba(15, 27, 45, 0.14);
+  box-shadow: var(--shadow-sm, 0 2px 6px rgba(15, 27, 45, 0.06));
+  transition: transform 0.25s var(--ease), border-color 0.25s, color 0.25s;
+}
+
+.btn.btn-lab:hover {
+  transform: translateY(-2px);
+  color: #1f4e79;
+  border-color: rgba(31, 78, 121, 0.45);
+}
+
+.btn.btn-lab i {
+  font-size: 0.75em;
+}
+
+body.dark .btn.btn-lab {
+  color: #e8edf4;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+}
