@@ -38,12 +38,21 @@
   document.body.appendChild(toTop);
 
   var navbar = $("#navbar-main");
+  var lastY = window.scrollY || 0;
   var ticking = false;
   function onScroll() {
     var y = window.scrollY || window.pageYOffset;
     var max = document.documentElement.scrollHeight - window.innerHeight;
     bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
-    if (navbar) navbar.classList.toggle("is-scrolled", y > 8);
+    if (navbar) {
+      navbar.classList.toggle("is-scrolled", y > 8);
+      // 아래로 내릴 때는 숨기고, 위로 올리면 다시 보이기 (메뉴가 열려 있으면 유지)
+      var open = navbar.querySelector(".navbar-collapse.show, .dropdown-menu.show");
+      var down = y > lastY + 4, up = y < lastY - 4;
+      if (!open && down && y > 320) navbar.classList.add("is-hidden");
+      else if (up || y < 320 || open) navbar.classList.remove("is-hidden");
+      if (down || up) lastY = y;
+    }
     toTop.classList.toggle("show", y > 600);
     ticking = false;
   }
@@ -682,4 +691,55 @@
 
   layout(false);
   start();
+})();
+
+
+/* =========================================================
+   상단 메뉴: 마우스를 따라 미끄러지는 강조 알약 + 현재 페이지 표시
+   ========================================================= */
+(function () {
+  var nav = document.querySelector("#navbar-main .main-menu-item > ul.navbar-nav");
+  if (!nav) return;
+  var links = Array.prototype.slice.call(nav.querySelectorAll(":scope > li > .nav-link"));
+
+  // 현재 페이지 메뉴 찾기 (하위 메뉴 주소 포함)
+  var here = location.pathname.replace(/index\.html$/, "");
+  var current = null;
+  nav.querySelectorAll("a[href]").forEach(function (a) {
+    var h = a.getAttribute("href");
+    if (!h || h === "#") return;
+    var path = new URL(h, location.href).pathname.replace(/index\.html$/, "");
+    if (path === here) {
+      var top = a.closest(".nav-item");
+      if (top && top.parentElement === nav) current = top.querySelector(":scope > .nav-link");
+      a.classList.add("is-current");
+    }
+  });
+  if (current) current.classList.add("is-current");
+
+  var pill = document.createElement("span");
+  pill.className = "nav-pill";
+  pill.setAttribute("aria-hidden", "true");
+  nav.appendChild(pill);
+
+  function moveTo(el, instant) {
+    if (!el || window.innerWidth < 992) { pill.style.opacity = "0"; return; }
+    var r = el.getBoundingClientRect(), pr = nav.getBoundingClientRect();
+    if (instant) pill.style.transition = "none";
+    pill.style.width = r.width + "px";
+    pill.style.transform = "translateX(" + (r.left - pr.left) + "px)";
+    pill.style.opacity = "1";
+    if (instant) { void pill.offsetWidth; pill.style.transition = ""; }
+  }
+  function rest() { if (current) moveTo(current); else pill.style.opacity = "0"; }
+
+  links.forEach(function (l) {
+    l.addEventListener("mouseenter", function () { moveTo(l); });
+    l.addEventListener("focus", function () { moveTo(l); });
+  });
+  nav.addEventListener("mouseleave", rest);
+  window.addEventListener("resize", function () { if (current) moveTo(current, true); else rest(); });
+  // 글꼴이 늦게 로드되면 폭이 달라지므로 다시 맞춤
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (current) moveTo(current, true); });
+  if (current) moveTo(current, true);
 })();
