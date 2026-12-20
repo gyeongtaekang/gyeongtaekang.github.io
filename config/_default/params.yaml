@@ -10,10 +10,10 @@ marketing:
   seo:
     site_type: Person  # 사이트 유형 (Person, Organization 등)
     local_business_type: ''  # 로컬 비즈니스 유형 (필요한 경우 지정)
-    org_name: '경태의 개발연습'  # 사이트 또는 개인/단체 이름
-    description: '전북대학교 컴퓨터공학부 강경태의 두번째 자기소개 사이트입니다.'  # 사이트 설명
-    twitter: 'GetResearchDev'  # 트위터 핸들 (있다면)
-    keywords: ['전북대학교', '컴퓨터공학', '개발자', '강경태', '웹 개발', 'AI 연구', '개인 블로그','전북대 강경태']  # 검색 엔진 최적화 키워드
+    org_name: '강경태'  # 사이트 또는 개인/단체 이름
+    description: 'POSTECH 인공지능대학원 MAI Lab에서 의료 인공지능을 연구하는 강경태의 프로필 사이트입니다.'  # 사이트 설명
+    twitter: ''  # 트위터 핸들 (있다면)
+    keywords: ['강경태', 'POSTECH', '포스텍', '의료 인공지능', '의료 영상', '비전-언어 모델', '판독문 생성', '전북대학교']  # 검색 엔진 최적화 키워드
   analytics:
     google_analytics: ''  # 구글 애널리틱스 추적 ID (있다면)
     baidu_tongji: ''  # Baidu Analytics (있다면)
@@ -30,7 +30,7 @@ social_media:
     page_id: ''
   twitter:
     card_type: summary_large_image
-    site: '@GetResearchDev'
+    site: ''
 
 # Site header settings
 header:
@@ -55,7 +55,7 @@ header:
 # Site footer settings
 footer:
   copyright:
-    notice: '© {year} Me. This work is licensed under {license}'
+    notice: '© {year} 강경태. This work is licensed under {license}'
     license:
       enable: true
       allow_derivatives: false
@@ -125,9 +125,9 @@ publications:
 
 # Personal information
 name: 강경태
-role: 학생
-organization: 전북대학교 컴퓨터공학부
-organization_url: 'https://csai.jbnu.ac.kr/csai/index.do'
+role: 대학원생
+organization: POSTECH 인공지능대학원 MAI Lab
+organization_url: 'https://www.postech.ac.kr'
 email: 'namwon420@naver.com'
 
 # ogImage setting (Optional)

@@ -1,5 +1,5 @@
 ---
-title: Research Fields
+title: Research & Projects
 
 # Listing view
 view: community/custom_card

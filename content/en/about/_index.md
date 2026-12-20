@@ -1,40 +1,63 @@
 ---
-# Leave the homepage title empty to use the site title
-title: Experience
+title: About
 date: 2024-03-25
 type: landing
 
 sections:
 
-  - block: hero
+  - block: markdown
     content:
-      title: |
-        <span style="font-size:75%">About My Personality</span>
-      image:
-        filename: my_mbti.png # Change to the desired image filename
-      text: |
-        <br>
-        <span style="font-size:80%">I created this page to share a bit more about myself.
-        <br>As you can see from my MBTI test results, I am a <strong>highly introverted person</strong> and <strong>extremely realistic</strong>. 😊 I tend to act <em>logically and thoughtfully</em> rather than being driven by emotions. When it comes to spending, I <strong>plan carefully</strong> rather than making impulsive decisions.
-        <br>Both <strong>ISTJ</strong> and <strong>ESTJ</strong> personalities are known to be good at <strong>managing finances</strong>, and I take pride in being an ISTJ. 💰✨
-        <br>
-        <br>Additionally, as a representative of introverts at Chonbuk National University, I strive to uphold the interests of introverts. 💪</span>
-    design:
-      height: '400px' # Adjust the height of the banner as needed (px value can be changed)
+      title: About
+      text: |-
+        <div class="justify-text">
 
+        I am Gyeongtae Kang, and I study medical AI in the MAI Lab at the POSTECH Graduate School of Artificial Intelligence. I entered Jeonbuk National University (JBNU) in the Department of Clothing and Textiles, but I was drawn to building things that solve problems, so I transferred to Computer Science and Engineering. Through hackathons, contests, and freelance work, I built web and app services from planning to deployment.
+
+        In 2024 I began research in Professor Kyung-Soo Lee's medical AI lab at JBNU. I now work on reducing hallucination in medical AI at POSTECH.
+
+        </div>
+
+  - block: markdown
+    content:
+      title: From JBNU to POSTECH
+      text: |-
+        <div class="justify-text">
+
+        - **Clothing and Textiles (2020)**: I entered JBNU in the Department of Clothing and Textiles, enlisted the same year, and completed my service in the 15th Infantry Division of the Republic of Korea Army as a sergeant.
+        - **Transfer to Computer Science and Engineering**: After returning, I ranked first in my department, but I wanted to build things that solve problems, so I transferred to Computer Science and Engineering.
+        - **Building (2023–2024)**: I won the Grand Prize at the JBNU Idea Hackathon with "Baedal Jogak," an app for splitting delivery fees, along with the Best Pitch Award at the Startup Idea Makethon and an Excellence Award at the SDGs Presentation Contest. I also worked as a freelance web and app developer.
+        - **Starting research (2024)**: Moving a step beyond building services, I began medical imaging research in Professor Kyung-Soo Lee's medical AI lab at JBNU.
+        - **POSTECH**: To study medical AI in more depth, I entered the POSTECH Graduate School of Artificial Intelligence and joined the MAI Lab, advised by Professor Sang Hyun Park. After a natural language processing course project on hallucination in language models, I now study the reliability of RAG and agents for medical images, using chest X-rays.
+
+        </div>
+
+  - block: markdown
+    content:
+      title: Research
+      text: |-
+        <div class="justify-text">
+
+        The question behind my research is when an answer from medical AI can be trusted. Models that write a report from an image produce fluent sentences, but they omit findings and state things the image does not show. The more fluent the text, the harder these errors are to find.
+
+        - **Reliable RAG for medical images**: Adding literature retrieval sometimes raises accuracy and sometimes lowers it. Even when a retrieved passage is relevant to the question, whether it applies to this patient's image has to be checked separately. I study methods that compare the conditions stated in the literature with the image evidence for each candidate finding.
+        - **Evidence-based verification of report drafts**: I experiment with agent designs that split a draft into claims and verify each with a second look at the image and with literature evidence, and I design evaluations that score reports finding by finding.
+        - **Hallucination in language models**: I tested whether register tokens can relieve attention sinks, where attention piles onto tokens that carry no meaning, and thereby reduce hallucination.
+
+        Patient data is processed only on research servers and only de-identified aggregate results are shared outside. I have completed human subjects research ethics training (CITI Program). I will summarize results from ongoing work here once they are published.
+
+        </div>
 
   - block: features
     content:
-      title: 
-      text: <br><span style="font-size:125%">Here's a brief introduction to my experiences working on freelance projects.</span>
+      title:
+      text: <br><span style="font-size:125%">Development Experience</span><br><span style="font-size:90%">Web and app work I did as a freelancer.</span>
 
   - block: slider
     content:
       slides:
 
-      # 1. MBTI Test Site
-      - title: <span style="font-size:90%">MBTI Test Site</span>
-        content: <span style="font-size:90%">A site where you can take psychological tests. Initially created to earn advertising revenue through Google AdSense, but it's now generating income through freelancing.</span>
+      - title: <span style="font-size:90%">Personality Test Site</span>
+        content: <span style="font-size:90%">Planned and built a website for taking personality type tests.</span>
         align: center
         background:
           image:
@@ -47,15 +70,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">Visit</span>
-          text-color: '#fff'
           url: https://supermbti.netlify.app/
-          style: "transition: background-color 0.3s ease; background-color: #007BFF; color: #fff;"
-          hover_style: "background-color: #FFD700;"
 
-
-      # 2. English Learning Site
       - title: <span style="font-size:90%">English Learning Site</span>
-        content: <span style="font-size:90%">A site for learning English that I revised and redeveloped.</span>
+        content: <span style="font-size:90%">Modified and redeveloped an existing English learning site.</span>
         align: center
         background:
           image:
@@ -68,12 +86,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">Visit</span>
-          text-color: '#fff'
           url: https://abceggs.co.kr/
 
-      # 3. Shopping Mall Site
       - title: <span style="font-size:90%">Shopping Mall Site</span>
-        content: <span style="font-size:90%">Contributed to developing and revising specific functionalities of a shopping mall site.</span>
+        content: <span style="font-size:90%">Modified and built features for a shopping mall site.</span>
         align: center
         background:
           image:
@@ -86,12 +102,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">Visit</span>
-          text-color: '#fff'
           url: https://www.shospot.kr/
 
-      # 4. Shopping Mall Admin Page
       - title: <span style="font-size:90%">Shopping Mall Admin Page</span>
-        content: <span style="font-size:90%">Developed the admin page for the frontend part of a shopping mall site.</span>
+        content: <span style="font-size:90%">Built the admin page of a shopping mall front end.</span>
         align: center
         background:
           image:
@@ -104,12 +118,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">Visit</span>
-          text-color: '#fff'
           url: https://temp1234aa.netlify.app/back-end/
 
-      # 5. React Native Push Notification Freelancing
-      - title: <span style="font-size:90%">React Native Push Notification Freelancing</span>
-        content: <span style="font-size:90%">Assisted in integrating push notifications in a React Native app using Firebase.</span>
+      - title: <span style="font-size:90%">React Native Push Notifications</span>
+        content: <span style="font-size:90%">Integrated Firebase into a React Native app to deliver push notifications.</span>
         align: center
         background:
           image:
@@ -120,12 +132,9 @@ sections:
           color: '#000'
 
     design:
-      # Slide height is automatic unless you force a specific height (e.g. '400px')
       slide_height: '350px'
       is_fullscreen: true
-      # Automatically transition through slides?
       loop: true
-      # Duration of transition between slides (in ms)
       interval: 3000
 
 ---

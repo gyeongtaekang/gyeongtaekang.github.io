@@ -1,40 +1,63 @@
 ---
-# Leave the homepage title empty to use the site title
-title: 경험
+title: 소개
 date: 2024-03-25
 type: landing
 
 sections:
 
-  - block: hero
+  - block: markdown
     content:
-      title: |
-        <span style="font-size:75%">나의 성격 소개</span>
-      image:
-        filename: 내mbti.png # 원하는 이미지 파일명으로 변경하세요
-      text: |
-        <br>
-        <span style="font-size:80%">저에 대해 조금더 알려드리기 위해 이 페이지를 만들었습니다.
-        <br>저는 MBTI 검사 결과를 보시는거 처럼 <strong>매우 내향적인 인간</strong>이며, <strong>극도로 현실적인 사람</strong>입니다. 😊 감정에 휘둘리지 않고 <em>계획적으로</em> 행동하며, 소비할 때도 <strong>충동적이기보다</strong> 신중하게 계획하고 실행하는 편입니다.
-        <br><strong>ISTJ</strong>와 <strong>ESTJ</strong>가 위와 같은 성격으로서 <strong>돈을 잘 모으는 편</strong>이기 때문에 ISTJ라는 것에 <em>자부심</em>을 가지고 있는 편입니다. 💰✨
-        <br>
-        <br>또한, 전북대 내향인들의 대표로서 내향인들의 공익을 지키기 위해 노력합니다. 💪</span>
-    design:
-      height: '400px' # 배너의 높이를 조절할 수 있습니다 (px 값 변경 가능)
+      title: 소개
+      text: |-
+        <div class="justify-text">
 
+        POSTECH 인공지능대학원 MAI Lab에서 의료 인공지능을 연구하는 강경태입니다. 전북대학교 의류학과에 입학했지만, 직접 무언가를 만들어 문제를 푸는 일에 끌려 컴퓨터공학부로 전과했습니다. 이후 해커톤과 공모전, 프리랜서 외주 개발을 통해 웹과 앱 서비스를 기획부터 배포까지 만들어 보았습니다.
+
+        2024년 전북대학교 이경수 교수님의 의료 인공지능 연구실에서 연구를 시작했고, 지금은 POSTECH에서 의료 AI의 환각을 줄이는 연구를 하고 있습니다.
+
+        </div>
+
+  - block: markdown
+    content:
+      title: 전북대에서 POSTECH까지
+      text: |-
+        <div class="justify-text">
+
+        - **의류학과 입학 (2020)**: 전북대학교 의류학과에 입학했고, 같은 해 입대해 육군 제15보병사단에서 병장으로 만기 전역했습니다.
+        - **컴퓨터공학부 전과**: 복학 후 의류학과에서 학과 수석을 했지만, 직접 만들어 문제를 푸는 일을 하고 싶어 컴퓨터공학부로 전과했습니다.
+        - **만들어 보기 (2023~2024)**: 전북대 아이디어 해커톤에서 배달비를 나누는 앱 '배달 조각'으로 최우수상을 받았고, 창업 아이디어 메이커톤 베스트 피칭상, SDGs 프레젠테이션 대회 우수상을 받았습니다. 프리랜서로 웹·앱 외주 개발도 수행했습니다.
+        - **연구 시작 (2024)**: 서비스를 만드는 일에서 한 걸음 더 들어가, 전북대학교 이경수 교수님의 의료 인공지능 연구실에서 의료 영상 연구를 시작했습니다.
+        - **POSTECH 진학**: 의료 인공지능을 더 깊이 연구하기 위해 POSTECH 인공지능대학원에 진학해 MAI Lab(지도교수 박상현)에 합류했습니다. 자연어처리 수업 프로젝트로 언어 모델의 환각을 다룬 뒤, 지금은 흉부 X선을 대상으로 의료 영상 RAG와 에이전트의 신뢰성을 연구하고 있습니다.
+
+        </div>
+
+  - block: markdown
+    content:
+      title: 연구
+      text: |-
+        <div class="justify-text">
+
+        제 연구의 질문은 "의료 AI의 답을 언제 믿을 수 있는가"입니다. 영상을 보고 판독문을 쓰는 모델은 자연스러운 문장을 만들지만, 소견을 빠뜨리거나 영상에 없는 내용을 적습니다. 문장이 자연스러울수록 이런 오류는 찾기 어렵습니다.
+
+        - **의료 영상 RAG의 신뢰성**: 문헌 검색을 더하면 정확도가 오르기도 하지만 떨어지기도 합니다. 검색한 문헌이 질문과 관련 있더라도, 그 내용이 지금 이 환자의 영상에 해당하는지는 따로 확인해야 합니다. 후보 소견마다 문헌의 조건과 영상 근거를 대조하는 방법을 연구합니다.
+        - **판독문 초안의 근거 기반 검증**: 초안의 주장을 하나씩 나누어 영상 재확인과 문헌 근거로 검증하는 에이전트 구조를 실험하고, 판독문을 소견 단위로 채점하는 평가 방식을 설계합니다.
+        - **언어 모델의 환각**: 어텐션이 의미 없는 토큰에 몰리는 어텐션 싱크 현상을 레지스터 토큰으로 완화해 환각을 줄일 수 있는지 실험했습니다.
+
+        환자 자료는 연구 서버 안에서만 처리하고 외부에는 비식별 집계 결과만 공유하며, 인간 대상 연구 윤리 교육(CITI Program)을 이수했습니다. 진행 중인 연구의 결과는 논문으로 공개된 뒤 이 사이트에 정리하겠습니다.
+
+        </div>
 
   - block: features
     content:
-      title: 
-      text: <br><span style="font-size:125%">외주와 함께 진행했던 경험을 간략하게 소개해드리겠습니다.</span>
+      title:
+      text: <br><span style="font-size:125%">개발 경험</span><br><span style="font-size:90%">프리랜서로 수행한 웹·앱 개발 작업입니다.</span>
 
   - block: slider
     content:
       slides:
 
-      # 1. MBTI 검사 사이트
-      - title: <span style="font-size:90%">MBTI 검사 사이트</span>
-        content: <span style="font-size:90%">심리검사 테스트를 해볼 수 있는 사이트입니다. 구글 애드센스로 광고 수입을 받기 위해 만들었으나, 현재는 외주로 수익을 내고 있습니다.</span>
+      - title: <span style="font-size:90%">심리검사 사이트</span>
+        content: <span style="font-size:90%">성격 유형 검사를 해 볼 수 있는 웹 사이트를 기획하고 제작했습니다.</span>
         align: center
         background:
           image:
@@ -47,15 +70,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">바로가기</span>
-          text-color: '#fff'
           url: https://supermbti.netlify.app/
-          style: "transition: background-color 0.3s ease; background-color: #007BFF; color: #fff;"
-          hover_style: "background-color: #FFD700;"
 
-
-      # 2. 영어 학습 사이트
       - title: <span style="font-size:90%">영어 학습 사이트</span>
-        content: <span style="font-size:90%">제가 수정하고 재개발한 영어 학습 사이트입니다.</span>
+        content: <span style="font-size:90%">기존 영어 학습 사이트를 수정하고 재개발했습니다.</span>
         align: center
         background:
           image:
@@ -68,12 +86,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">바로가기</span>
-          text-color: '#fff'
           url: https://abceggs.co.kr/
 
-      # 3. 쇼핑몰 사이트
       - title: <span style="font-size:90%">쇼핑몰 사이트</span>
-        content: <span style="font-size:90%">쇼핑몰 사이트의 일부 기능을 수정하고 제작하였습니다.</span>
+        content: <span style="font-size:90%">쇼핑몰 사이트의 일부 기능을 수정하고 제작했습니다.</span>
         align: center
         background:
           image:
@@ -86,12 +102,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">바로가기</span>
-          text-color: '#fff'
           url: https://www.shospot.kr/
 
-      # 4. 쇼핑몰 관리자페이지
-      - title: <span style="font-size:90%">쇼핑몰 관리자페이지</span>
-        content: <span style="font-size:90%">쇼핑몰 사이트 프론트부분중 관리자 페이지를 제작하였습니다</span>
+      - title: <span style="font-size:90%">쇼핑몰 관리자 페이지</span>
+        content: <span style="font-size:90%">쇼핑몰 프론트엔드 중 관리자 페이지를 제작했습니다.</span>
         align: center
         background:
           image:
@@ -104,12 +118,10 @@ sections:
           icon: external-link-alt
           icon_pack: fas
           text: <span style="font-size:60%">바로가기</span>
-          text-color: '#fff'
           url: https://temp1234aa.netlify.app/back-end/
 
-      # 5. 리액트 네이치브 푸쉬알림 보내기 외주
-      - title: <span style="font-size:90%">리액트 네이치브 푸쉬알림 보내기 외주</span>
-        content: <span style="font-size:90%">리액트 네이티브앱에서 파이어베이스와 연동해서 푸쉬 앱알림을 도와드렸습니다.</span>
+      - title: <span style="font-size:90%">React Native 푸시 알림 연동</span>
+        content: <span style="font-size:90%">React Native 앱에 Firebase를 연동해 푸시 알림 기능을 구현했습니다.</span>
         align: center
         background:
           image:
@@ -120,12 +132,9 @@ sections:
           color: '#000'
 
     design:
-      # Slide height is automatic unless you force a specific height (e.g. '400px')
       slide_height: '350px'
       is_fullscreen: true
-      # Automatically transition through slides?
       loop: true
-      # Duration of transition between slides (in ms)
       interval: 3000
 
 ---

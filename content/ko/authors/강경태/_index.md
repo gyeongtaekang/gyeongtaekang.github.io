@@ -3,7 +3,7 @@
 title: 강경태
 
 # Full Name (for SEO)
-first_name: gyeongtae 강경태
+first_name: Gyeongtae
 last_name: Kang
 
 # Username (this should match the folder name)
@@ -14,27 +14,28 @@ authors:
 superuser: true
 
 # Role/position
-role: 대학생
+role: 대학원생
 
 # Organizations/Affiliations
 organizations:
-  - name: '경태의 개발연습'
-    url: 'https://gyeongta1101.netlify.app'
-
+  - name: POSTECH 인공지능대학원 · MAI Lab
+    url: 'https://www.postech.ac.kr'
 
 # Short bio (displayed in user profile at end of posts)
-bio: 전북대학교 컴퓨터공학부 학생으로, AI와 데이터 분석에 열정을 쏟고 있습니다. 전북대 아이디어 해커톤 최우수상, 창업 아이디어 메이커톤 베스트 피칭상 등 다양한 수상 경험을 가지고 있으며, 의료 인공지능 분야의 전문성을 쌓고자 이경수 교수님의 연구실에서 활발히 활동하고 있습니다. 프로젝트 및 연구를 통해 기술 혁신과 문제 해결 능력을 키우며, 서비스업 경험과 학업 성과를 바탕으로 사회에 긍정적인 변화를 일으키는 것을 목표로 하고 있습니다.
+bio: POSTECH 인공지능대학원 MAI Lab에서 의료 인공지능을 연구합니다. 의료 AI가 그럴듯하게 틀리는 문제를 측정하고, 영상과 문헌 근거로 줄이는 방법을 다룹니다.
 
 interests:
-  - 인공지능 및 딥러닝
-  - 데이터 분석 및 빅데이터
-  - 소프트웨어 개발 및 프로그래밍
-  - 창업 및 아이디어 구현
-  - 사회 문제 해결 및 지속가능성
-  - 서비스 경험 및 소통
+  - 의료 영상 인공지능 (흉부 X선)
+  - 의료 비전-언어 모델의 환각 감소
+  - 검색 증강 생성(RAG)의 신뢰성
+  - 에이전트 기반 검증
+  - 판독문 평가 방법론
 
 education:
   courses:
+    - course: 인공지능대학원 (MAI Lab, 지도교수 박상현)
+      institution: POSTECH(포항공과대학교)
+      year: 재학 중
     - course: 컴퓨터공학부
       institution: 전북대학교(JBNU)
       year: 2020 - 2025
@@ -43,24 +44,16 @@ education:
       year: 2016 - 2019
 
 # Social/Academic Networking
-# For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-  - icon: instagram
-    icon_pack: fab
-    link: https://www.instagram.com/gyeongtae1101/
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:namwon420@naver.com'
   - icon: github
     icon_pack: fab
     link: https://github.com/gyeongtaekang
-  - icon: cv
-    icon_pack: ai
-    link: 'https://gyeongtaekang.github.io/publication/0020-fine-grained-binary-object-segmentation-in-remote-sensing-imagery-via-path-selective-test-time-adaptation/자기소개.pdf'
-# Link to a PDF of your resume/CV from the About widget.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-# - icon: cv
-#   icon_pack: ai
-#   link: files/cv.pdf
+  - icon: instagram
+    icon_pack: fab
+    link: https://www.instagram.com/gyeongtae1101/
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: 'namwon420@naver.com'
@@ -69,11 +62,12 @@ email: 'namwon420@naver.com'
 highlight_name: true
 
 # Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
   - human
-
-
 ---
 
-전북대학교 컴퓨터공학부 학생으로, 의류학과에서 전과해 AI와 데이터 분석에 열정을 쏟고 있습니다. 전북대 아이디어 해커톤 최우수상, 창업 아이디어 메이커톤 베스트 피칭상 등 다양한 수상을 했으며, 현재는 이경수 교수님의 의료 인공지능 연구실에서 활동 중입니다. 서비스직 경험과 학업 성과를 바탕으로 기술과 혁신을 통해 사회에 기여하고자 합니다.
+POSTECH 인공지능대학원 MAI Lab(지도교수 박상현)에서 의료 인공지능을 연구합니다. 관심 있는 문제는 하나입니다. 의료 AI는 그럴듯하게 틀립니다. 영상을 보고 쓴 판독문에 없는 소견이 들어가고, 근거를 찾아 주려고 붙인 검색이 오히려 정확도를 떨어뜨리기도 합니다. 저는 이런 오류를 정확히 측정하고, 영상과 문헌 근거를 다시 확인해 줄이는 방법을 연구합니다.
+
+현재는 흉부 X선을 대상으로, 검색 증강 생성(RAG)과 에이전트를 의료 영상에 적용할 때의 신뢰성 문제와 판독문 초안의 근거 기반 검증을 다루고 있습니다. 언어 모델 자체의 환각을 줄이는 연구(어텐션 싱크와 레지스터 토큰)도 수행했습니다.
+
+전북대학교 의류학과에 입학해 컴퓨터공학부로 전과했고, 학부 시절 이경수 교수님의 의료 인공지능 연구실에서 연구를 시작했습니다. 그 전에는 해커톤과 프리랜서 외주로 웹·앱 서비스를 직접 만들었습니다.

@@ -9,19 +9,19 @@ sections:
     content:
       title: Contact
       text: |-
-        <br> <span style="font-size:95%">Jeonbuk National University, Department of Computer Science, Class of 2020 - Gyeongtae Kang</span> <br>
+        <br> <span style="font-size:95%">Gyeongtae Kang, MAI Lab, POSTECH Graduate School of Artificial Intelligence</span> <br>
       email: namwon420@naver.com
       phone: 010-4672-1420
       address:
-        street: Room 533, College of Engineering Building 7, Jeonbuk National University
-        city: Jeonju
-        region: Jeollabuk-do
-        postcode: '54896'
+        street: POSTECH, 77 Cheongam-ro
+        city: Nam-gu, Pohang
+        region: Gyeongsangbuk-do
+        postcode: '37673'
         country: South Korea
         country_code: KO
       coordinates:
-        latitude: '35.84601324617979'
-        longitude: '127.13444961966684'
+        latitude: '36.0107'
+        longitude: '129.3219'
       directions: 
       #contact_links:
       #  - icon: comments

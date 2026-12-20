@@ -9,19 +9,19 @@ sections:
     content:
       title: Contact
       text: |-
-        <br> <span style="font-size:95%">전북대학교 컴퓨터공학부 20학번 강경태 </span> <br>
+        <br> <span style="font-size:95%">POSTECH 인공지능대학원 MAI Lab 강경태 </span> <br>
       email: namwon420@naver.com
       phone: 010-4672-1420
       address:
-        street: 전북대학교 공과대학 7호관 533호
-        city: 전주시
-        region: 전라북도
-        postcode: '54896'
+        street: 청암로 77 POSTECH
+        city: 포항시 남구
+        region: 경상북도
+        postcode: '37673'
         country: 대한민국
         country_code: KO
       coordinates:
-        latitude: '35.84601324617979'
-        longitude: '127.13444961966684'
+        latitude: '36.0107'
+        longitude: '129.3219'
       directions: 
       #contact_links:
       #  - icon: comments

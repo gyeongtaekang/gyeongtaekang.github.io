@@ -1,44 +1,28 @@
 main:
-  # 소개 메뉴
-  - name: Introduction
-    url: people
-    weight: 200
-  - parent: Introduction
-    name: My Profile
+  # 프로필
+  - name: Profile
     url: /author/강경태/
-    weight: 210
-  - parent: Introduction
-    name: My Pet
-    url: people
-    weight: 220
+    weight: 200
 
-  # 관심사와 프로젝트 메뉴
-  - name: Passion & Work
-    url: publication
-    weight: 300
-  - parent: Passion & Work
-    name: My Interests
-    url: publication
-    weight: 310
-  - parent: Passion & Work
-    name: My Projects
+  # 연구 및 프로젝트
+  - name: Research & Projects
     url: field
-    weight: 320
+    weight: 300
 
-  # 캠퍼스 생활 메뉴
-  - name: University Life
-    url: publication
+  # 수상 및 활동
+  - name: Experience
+    url: /Campus Life/Awards/
     weight: 330
-  - parent: University Life
-    name: Achievements
+  - parent: Experience
+    name: Awards
     url: /Campus Life/Awards/
     weight: 340
-  - parent: University Life
+  - parent: Experience
     name: Activities
     url: /Campus Life/Activities/
     weight: 350
 
-  # 알림 메뉴
+  # 소식
   - name: Updates
     url: post
     weight: 600
@@ -55,9 +39,9 @@ main:
     url: event
     weight: 630
 
-  # 정보 메뉴
+  # 정보
   - name: Info
-    url: information
+    url: about
     weight: 800
   - parent: Info
     name: About Me

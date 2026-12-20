@@ -1,35 +1,82 @@
 ---
-title: Activity-Awards
+title: Awards
 type: landing
 
 sections:
   - block: accomplishments
     content:
-      title: Career
-      subtitle: 'My Awards and Activities'
+      title: Awards
+      subtitle: 'Awards and completed programs'
       text: ''
       items:
-        - title: Grand Prize at JBNU Idea Hackathon
+        - title: Human Subjects Research Ethics Training
+          certificate_url: ''
+          date_start: '16 Dec 2026'
+          description: 'Completed the Human Research course, Data or Specimens Only Research track'
+          icon: certificate
+          organization: CITI Program
+          organization_url: 'https://about.citiprogram.org'
+          url: ''
+
+        - title: Excellence Award, Extracurricular Program Design Contest
+          certificate_url: ''
+          date_start: '17 Jun 2024'
+          date_end: '10 Jul 2024'
+          description: 'Designed a program for discussing global issues with international students'
+          icon: award
+          organization: Jeonbuk National University
+          organization_url: ''
+          url: ''
+
+        - title: Best Pitch Award, Startup Idea Makethon
+          certificate_url: ''
+          date_start: '02 Feb 2024'
+          description: 'Awarded for a startup idea pitch'
+          icon: bullhorn
+          organization: Startup Idea Makethon
+          organization_url: ''
+          url: ''
+
+        - title: Winter Big Data Camp
+          certificate_url: ''
+          date_start: '09 Jan 2024'
+          date_end: '12 Jan 2024'
+          description: 'Completed training in data analysis'
+          icon: chart-bar
+          organization: Big Data Camp
+          organization_url: ''
+          url: ''
+
+        - title: Excellence Award, SDGs Presentation Contest
+          certificate_url: ''
+          date_start: '22 Dec 2023'
+          description: 'Presented on protecting forests with AI'
+          icon: globe
+          organization: SDGs Presentation Contest
+          organization_url: ''
+          url: ''
+
+        - title: Grand Prize, JBNU Idea Hackathon
           certificate_url: ''
           date_start: '01 Dec 2023'
           date_end: '03 Dec 2023'
-          description: 'Developed "BaeDalJoGak," an app based on Android Studio'
+          description: 'Built "Baedal Jogak," a location-based matching app for splitting delivery fees'
           icon: academic-cap
-          organization: Jeonbuk National University (JBNU)
+          organization: Jeonbuk National University
           organization_url: ''
           url: ''
 
-        - title: Encouragement Award in AI Learning Experience Contest
+        - title: Encouragement Award, AI-Assisted Learning Essay Contest
           certificate_url: ''
           date_start: '27 Nov 2023'
           date_end: '29 Dec 2023'
-          description: 'Submitted an essay on learning techniques using AI technology'
+          description: 'Essay on learning methods that use AI tools'
           icon: trophy
-          organization: AI Learning Support Center
+          organization: AI-Assisted Learning Essay Contest
           organization_url: ''
           url: ''
 
-        - title: Encouragement Award in Study Tips Contest
+        - title: Encouragement Award, Study Tips Contest
           certificate_url: ''
           date_start: '27 Nov 2023'
           date_end: '29 Dec 2023'
@@ -39,64 +86,6 @@ sections:
           organization_url: ''
           url: ''
 
-        - title: Excellence Award in SDGs Presentation Contest
-          certificate_url: ''
-          date_start: '22 Dec 2023'
-          description: 'Received Excellence Award in a presentation contest on Sustainable Development Goals (SDGs)'
-          icon: globe
-          organization: SDGs Contest Organizing Committee
-          organization_url: ''
-          url: ''
-
-        - title: Completed Winter Big Data Camp
-          certificate_url: ''
-          date_start: '09 Jan 2024'
-          date_end: '12 Jan 2024'
-          description: 'Completed training to enhance data analysis and utilization skills'
-          icon: chart-bar
-          organization: Big Data Camp
-          organization_url: ''
-          url: ''
-
-        - title: Best Pitch Award at Startup Idea Makethon
-          certificate_url: ''
-          date_start: '02 Feb 2024'
-          description: 'Awarded for outstanding pitching of startup ideas'
-          icon: bullhorn
-          organization: Makethon Organizing Committee
-          organization_url: ''
-          url: ''
-
-        - title: Freelancer on Kmong Platform
-          certificate_url: ''
-          date_start: '01 Feb 2024'
-          date_end: '15 Apr 2024'
-          description: 'Worked as a freelancer on the Kmong platform (paused due to academic priorities)'
-          icon: handshake
-          organization: Kmong
-          organization_url: 'https://kmong.com'
-          url: ''
-
-        - title: Excellence Award in Comparative Program Development Contest
-          certificate_url: ''
-          date_start: '17 Jun 2024'
-          date_end: '10 Jul 2024'
-          description: 'Developed a comparative program and won the Excellence Award'
-          icon: award
-          organization: Comparative Program Development Contest Committee
-          organization_url: ''
-          url: ''
-
-        - title: Gamaek Waiter in Jeonju
-          certificate_url: ''
-          date_start: '01 Jul 2024'
-          date_end: '31 Aug 2024'
-          description: 'Participated in various activities as a Gamaek waiter in Jeonju'
-          icon: beer
-          organization: Jeonju Gamaek
-          organization_url: ''
-          url: ''
-      
     design:
       columns: '2'
 ---

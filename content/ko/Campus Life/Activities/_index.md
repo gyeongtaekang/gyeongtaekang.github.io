@@ -1,54 +1,27 @@
 ---
-title: "Awards & Achievements"
+title: "Activities"
 type: landing
 
 sections:
   - block: experience
     content:
-      title: 수상 경력 및 활동 기록
+      title: 활동 이력
       items:
         - title: 전북대학교 의류학과 입학
           date_start: '2020-03-01'
           description: |
-            의류학과 입학 후 다양한 경험을 쌓음
+            전북대학교 의류학과 입학
 
-        - title: 대한민국 육군 15사단 입대
+        - title: 대한민국 육군 복무
           date_start: '2020-10-05'
+          date_end: '2022-02-25'
           description: |
-            육군 복무를 시작하여 병장으로 만기 전역
+            육군 제15보병사단, 병장 만기 전역
 
-        - title: 군대 첫 휴가
-          date_start: '2021-05-04'
-          date_end: '2021-05-18'
+        - title: 전북대학교 의류학과 2학년 학과 수석
+          date_start: '2022-09-01'
           description: |
-            군복무 중 유일한 휴가 기간
-
-        - title: 대한민국 육군 병장 만기 조기 전역
-          date_start: '2022-02-25'
-          description: |
-            육군 병장으로 만기 전역
-
-        - title: 대면 수업 복학
-          date_start: '2022-03-01'
-          description: |
-            재수와 군 복무 후 꿈에 그리던 대면 수업 복학
-
-        - title: 케리비안베이 라이프가드 (서비스직 경험)
-          date_start: '2022-06-16'
-          date_end: '2024-08-25'
-          description: |
-            서비스 직종 경험을 쌓음
-
-        - title: 하이원 스키장 리프트 탑승 보조 알바
-          date_start: '2022-12-27'
-          date_end: '2023-02-28'
-          description: |
-            겨울 스포츠 경험 및 알바 활동
-
-        - title: 전북대학교 의류학과 2학년 과탑
-          date_start: '2022-09-01'  # 날짜 형식을 변경
-          description: |
-            학과에서 우수한 성적으로 과탑 수상
+            학과 성적 최우수
 
         - title: 컴퓨터공학부로 전과
           date_start: '2022-02-15'
@@ -59,64 +32,74 @@ sections:
           date_start: '2023-12-01'
           date_end: '2023-12-03'
           description: |
-            창의적인 아이디어를 통해 최우수상 수상
+            배달비를 나누어 내는 위치 기반 매칭 앱 '배달 조각' 개발
 
         - title: AI 활용 학습 수기 공모전 장려상
           date_start: '2023-11-27'
           date_end: '2023-12-29'
           description: |
-            AI 기술을 활용한 학습 수기 공모전에서 장려상 수상
+            AI 기술을 활용한 학습 방법 수기 제출
 
-        - title: 다양한 학습 꿀팁 공모전 수상
+        - title: 학습 꿀팁 공모전 장려상
           date_start: '2023-11-27'
           date_end: '2023-12-29'
           description: |
-            학습 꿀팁과 노하우를 공유하는 다양한 공모전에서 입상 및 장려상 수상
+            학습 전략 공유 공모전 입상
 
-        - title: 지속가능발전목표 SDGs 프레젠테이션 대회 우수상
+        - title: 지속가능발전목표(SDGs) 프레젠테이션 대회 우수상
           date_start: '2023-12-22'
           description: |
-            SDGs 프레젠테이션 대회에서 우수한 성과로 우수상 수상
+            인공지능을 활용한 산림 보호를 주제로 발표
 
         - title: 동계 빅데이터 캠프 이수
           date_start: '2024-01-09'
           date_end: '2024-01-12'
           description: |
-            데이터 분석 및 활용 역량 강화
+            데이터 분석 및 활용 교육 이수
 
         - title: 창업 아이디어 메이커톤 베스트 피칭상
           date_start: '2024-02-02'
           description: |
-            창업 아이디어로 메이커톤에서 베스트 피칭상 수상
+            창업 아이디어 발표로 베스트 피칭상 수상
 
-        - title: 크몽 프리랜서 활동
+        - title: 프리랜서 웹 개발 (크몽)
           date_start: '2024-02-01'
           date_end: '2024-04-15'
           description: |
-            크몽에서 프리랜서로 활동 (학교 공부 이슈로 중단)
+            웹 사이트 제작·수정 외주 수행
 
         - title: 하이파이브 서포터즈
           date_start: '2024-02-28'
           date_end: '2024-08-31'
           description: |
-            하이파이브 서포터즈로 다양한 활동 참여
+            서포터즈 활동
 
         - title: 의료 인공지능 연구실
           date_start: '2024-04-01'
           description: |
-            이경수 교수님 연구실에서 의료 AI 연구 진행 중
+            전북대학교 이경수 교수님 연구실에서 의료 인공지능 연구 시작
 
-        - title: 비교과 프로그램 공모전 우수상
+        - title: 내가 만드는 비교과 프로그램 공모전 우수상
           date_start: '2024-06-17'
           date_end: '2024-07-10'
           description: |
-            비교과 프로그램 개발 공모전에서 우수상 수상
+            외국인 학생과 함께 국제 문제를 논의하는 비교과 프로그램 기획
 
-        - title: 전주 가맥지기
-          date_start: '2024-07-01'
-          date_end: '2024-08-31'
+        - title: 언어 모델 환각 감소 프로젝트 (POSTECH 자연어처리 수업)
+          date_start: '2026-02-23'
+          date_end: '2026-05-20'
           description: |
-            전주의 가맥지기로 활동하며 다양한 경험
+            레지스터 토큰으로 어텐션 싱크를 완화해 환각을 줄이는 실험 (3인 팀)
+
+        - title: 인간 대상 연구 윤리 교육 이수 (CITI Program)
+          date_start: '2026-12-16'
+          description: |
+            Human Research, Data or Specimens Only Research 과정 이수
+
+        - title: AI연구용 컴퓨팅 지원 프로젝트 기술교류회 참가
+          date_start: '2026-12-18'
+          description: |
+            과학기술정보통신부 주최, 포항공과대학교 소속으로 참가
 banner:
   caption: 'Image credit: [**Unsplash**](https://unsplash.com/)'
   image: 'featured.jpg'
