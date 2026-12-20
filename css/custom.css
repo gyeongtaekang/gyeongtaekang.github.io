@@ -2384,3 +2384,93 @@ body.dark .btn.btn-lab {
   background: rgba(255, 255, 255, 0.06);
   border-color: rgba(255, 255, 255, 0.16);
 }
+
+/* 대표 사진 틀이 사진보다 낮아 본문을 덮지 않게 */
+.featured-image-wrapper {
+  max-height: none !important;
+  height: auto !important;
+}
+
+.featured-image-wrapper img.featured-image {
+  border-radius: 18px;
+}
+
+/* =========================================================
+   POSTECH 로고 (공식 크림슨 #C60150)
+   ========================================================= */
+
+/* POSTECH 구역 제목: 글자 대신 공식 로고 */
+.postech-title img.postech-wordmark {
+  display: inline-block;
+  width: min(300px, 78%);
+  height: auto;
+  margin: 6px 0 14px;
+}
+
+/* 프로필 소속 줄: 작은 로고 + 학교 이름 */
+.affil-line {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.affil-line img.affil-postech {
+  width: 84px;
+  height: auto;
+  transform: translateY(-1px);
+}
+
+/* 바닥글 소속 줄 */
+.site-footer .footer-affil {
+  margin: 0 0 18px;
+  text-align: center;
+}
+
+.site-footer .footer-affil a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  color: var(--muted) !important;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-decoration: none !important;
+  border: 1px solid rgba(15, 27, 45, 0.08);
+  background: rgba(255, 255, 255, 0.6);
+  transition: border-color 0.25s, transform 0.25s var(--ease);
+}
+
+.site-footer .footer-affil a:hover {
+  transform: translateY(-1px);
+  border-color: rgba(198, 1, 80, 0.35);
+}
+
+.site-footer .footer-affil img.footer-postech {
+  width: 118px;
+  height: auto;
+}
+
+.site-footer .footer-affil span {
+  padding-left: 12px;
+  border-left: 1px solid rgba(15, 27, 45, 0.14);
+}
+
+body.dark .site-footer .footer-affil a {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark .site-footer .footer-affil span {
+  border-left-color: rgba(255, 255, 255, 0.18);
+}
+
+/* 어두운 화면에서 크림슨 로고가 묻히지 않게 살짝 밝게 */
+body.dark img.postech-wordmark,
+body.dark img.affil-postech,
+body.dark img.footer-postech {
+  filter: brightness(1.35) saturate(1.1);
+}
