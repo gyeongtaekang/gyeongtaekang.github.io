@@ -21,13 +21,16 @@ sections:
 
         - 14 awards as an undergraduate
         - Graduated in the top 10%; ranked first in the department for one semester
+        - Excellence Award, 2nd Honam Region Startup Idea Competition (September 2025)
+        - Top Excellence Award, 3rd Startup Idea Competition (June 2025)
+        - Grand Prize, SW Capstone Design Competition (December 2024)
         - Grand Prize, JBNU Idea Hackathon (December 2023)
         - Excellence Award, SDGs Presentation Contest (December 2023)
         - Encouragement Awards, AI-Assisted Learning Essay Contest and Study Tips Contest (December 2023)
         - Best Pitch Award, Startup Idea Makethon (February 2024)
         - Excellence Award, Extracurricular Program Design Contest (July 2024)
 
-        Details are on the [Awards](../campus-life/awards/) and [Activities](../campus-life/activities/) pages.
+        The full list of 14 is on the [Awards](../campus-life/awards/) page; other records are on the [Activities](../campus-life/activities/) page.
 
         ### Languages
 

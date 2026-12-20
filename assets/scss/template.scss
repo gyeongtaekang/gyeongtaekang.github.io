@@ -65,6 +65,12 @@ table.spec tr:first-child th {
   border-bottom: 1px solid rgba(128, 128, 128, 0.5);
 }
 
+// 수상 목록: 시기 칸은 줄바꿈하지 않는다
+table.awards th:last-child,
+table.awards td:last-child {
+  white-space: nowrap;
+}
+
 @media (max-width: 576px) {
   table.kv th,
   table.timeline th {

@@ -3,10 +3,37 @@ title: Awards
 type: landing
 
 sections:
-  - block: accomplishments
+  - block: markdown
+    id: award-list
     content:
       title: Awards
-      subtitle: 'I received 14 awards as an undergraduate. Some of them, and programs I completed, are listed below.'
+      text: |-
+        The 14 awards I received as an undergraduate, most recent first.
+
+        <table class="spec awards">
+        <tr><th>Award</th><th>Organizer</th><th>Date</th></tr>
+        <tr><td>Excellence Award, 2nd Honam Region Startup Idea Competition</td><td>Honam SW-Centered University Consortium</td><td>Sep 2025</td></tr>
+        <tr><td>Top Excellence Award, 3rd Startup Idea Competition</td><td>Jeonbuk National University</td><td>Jun 2025</td></tr>
+        <tr><td>Grand Prize, Fall Semester SW Capstone Design Competition</td><td>Jeonbuk National University</td><td>Dec 2024</td></tr>
+        <tr><td>Extracurricular Program Design Contest (2024-2)</td><td>Jeonbuk National University</td><td>Aug 2024</td></tr>
+        <tr><td>2023 Startup Idea Makethon Camp</td><td>Jeonbuk National University</td><td>Feb 2024</td></tr>
+        <tr><td>2024 Startup Idea Makethon Camp</td><td>Jeonbuk National University</td><td>Feb 2024</td></tr>
+        <tr><td>Encouragement Award, 2023 Study Tips Contest</td><td>Jeonbuk National University</td><td>Jan 2024</td></tr>
+        <tr><td>2023 My Study Know-how Contest</td><td>Jeonbuk National University</td><td>Jan 2024</td></tr>
+        <tr><td>2023 Extracurricular Program Development Contest</td><td>Jeonbuk National University</td><td>Jan 2024</td></tr>
+        <tr><td>AI-Assisted Learning Essay Contest (2024)</td><td>Jeonbuk National University</td><td>Jan 2024</td></tr>
+        <tr><td>My Study Know-how Contest</td><td>Jeonbuk National University</td><td>Jan 2024</td></tr>
+        <tr><td>Extracurricular Program Development Contest (2024-1)</td><td>Jeonbuk National University</td><td>Jan 2024</td></tr>
+        <tr><td>Excellence Award, 2023 Jeonbuk Region University Student SDGs Presentation Contest</td><td>Jeonbuk National University</td><td>Dec 2023</td></tr>
+        <tr><td>Top Excellence Award, 1st Open Source SW Idea Hackathon Camp</td><td>Jeonbuk National University</td><td>Dec 2023</td></tr>
+        </table>
+    design:
+      columns: '1'
+
+  - block: accomplishments
+    content:
+      title: Award Details and Completed Programs
+      subtitle: 'Details on some of the awards above, and programs I completed.'
       text: ''
       items:
         - title: Human Subjects Research Ethics Training

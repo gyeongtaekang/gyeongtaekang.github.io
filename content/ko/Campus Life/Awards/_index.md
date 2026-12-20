@@ -3,10 +3,37 @@ title: Awards
 type: landing
 
 sections:
+  - block: markdown
+    id: award-list
+    content:
+      title: 수상 경력
+      text: |-
+        학부 재학 중 받은 상 14건입니다. 최근 순으로 적었습니다.
+
+        <table class="spec awards">
+        <tr><th>수상명</th><th>주관</th><th>시기</th></tr>
+        <tr><td>제2회 호남권 창업아이디어 경진대회 우수상</td><td>호남권 소프트웨어중심사업단</td><td>2025년 9월</td></tr>
+        <tr><td>제3회 창업아이디어 경진대회 최우수상</td><td>전북대학교</td><td>2025년 6월</td></tr>
+        <tr><td>2학기 SW캡스톤디자인 경진대회 대상</td><td>전북대학교</td><td>2024년 12월</td></tr>
+        <tr><td>내가 만드는 비교과 프로그램 공모전 (2024-2)</td><td>전북대학교</td><td>2024년 8월</td></tr>
+        <tr><td>2023년도 창업 아이디어 메이커톤 캠프</td><td>전북대학교</td><td>2024년 2월</td></tr>
+        <tr><td>2024 창업아이디어 메이커톤 캠프</td><td>전북대학교</td><td>2024년 2월</td></tr>
+        <tr><td>2023 학습꿀팁 공모전 장려상</td><td>전북대학교</td><td>2024년 1월</td></tr>
+        <tr><td>2023년도 나만의 학습 노하우 공모전</td><td>전북대학교</td><td>2024년 1월</td></tr>
+        <tr><td>2023년도 내가 만드는 비교과 프로그램 개발 공모전</td><td>전북대학교</td><td>2024년 1월</td></tr>
+        <tr><td>AI활용 학습 수기 공모전 (2024)</td><td>전북대학교</td><td>2024년 1월</td></tr>
+        <tr><td>나만의 학습 노하우 공모전</td><td>전북대학교</td><td>2024년 1월</td></tr>
+        <tr><td>내가 만드는 비교과 프로그램 개발 공모전 (2024-1)</td><td>전북대학교</td><td>2024년 1월</td></tr>
+        <tr><td>2023 전북지역 대학생 지속가능발전목표(SDGs) 프레젠테이션 대회 우수상</td><td>전북대학교</td><td>2023년 12월</td></tr>
+        <tr><td>제1회 오픈소스 SW 아이디어 해커톤 캠프 최우수상</td><td>전북대학교</td><td>2023년 12월</td></tr>
+        </table>
+    design:
+      columns: '1'
+
   - block: accomplishments
     content:
-      title: 수상
-      subtitle: '학부 재학 중 14번 상을 받았습니다. 아래는 그중 일부와 이수 내역입니다.'
+      title: 수상 상세와 이수 내역
+      subtitle: '위 목록 중 일부의 자세한 내용과 교육 이수 내역입니다.'
       text: ''
       items:
         - title: 인간 대상 연구 윤리 교육 이수
