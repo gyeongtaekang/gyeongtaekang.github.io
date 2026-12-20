@@ -17,8 +17,8 @@
       <link>https://gyeongtaekang.github.io/en/author/gyeongtae-kang/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://gyeongtaekang.github.io/en/author/gyeongtae-kang/</guid>
-      <description>&lt;p&gt;I am Gyeongtae Kang, an M.S. student studying medical AI at the POSTECH Graduate School of Artificial Intelligence. My research uses multimodal models that handle images and language together to support diagnosis. I came here by way of computer science and robotics. I am not especially gifted, but once I set a goal, I keep at it until it is done.&lt;/p&gt;
-&lt;p&gt;Put simply, I check whether what an AI writes after looking at an X-ray is actually right, and work on reducing where it is wrong. As an undergraduate I entered hackathons and contests and built websites and apps as a freelancer.&lt;/p&gt;
+      <description>&lt;p&gt;I am Gyeongtae Kang, an M.S. student studying medical AI at the POSTECH Graduate School of Artificial Intelligence. My research focuses on agentic RAG (agentic retrieval-augmented generation). I came here by way of computer science and robotics. I am not especially gifted, but once I set a goal, I keep at it until it is done.&lt;/p&gt;
+&lt;p&gt;Put simply, instead of answering right away, the AI looks up the material it needs, reads it, and checks the evidence as it builds its answer. As an undergraduate I entered hackathons and contests and built websites and apps as a freelancer.&lt;/p&gt;
 &lt;p&gt;Outside the lab, I have recently started swimming, and I like running, singing, reading and travel photography.&lt;/p&gt;
 </description>
     </item>

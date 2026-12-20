@@ -73,6 +73,7 @@
     ".tagline",
     ".postech-panel",
     ".postech-facts .fact",
+    ".postech-visual",
     ".stats-title",
     ".stat",
     ".universal-wrapper > *",
@@ -463,9 +464,64 @@
     start();
   }
 
+  /* 첫 화면 배경 영상: 넓은 화면에서만, 데이터 절약·움직임 줄이기 설정이면 받지 않음 */
+  function heroVideo(section) {
+    var conn = navigator.connection || {};
+    if (reduceMotion || conn.saveData || window.innerWidth < 768) return;
+    var logo = $('link[rel="stylesheet"][href$="css/custom.css"]');
+    var base = logo ? logo.getAttribute("href").replace(/css\/custom\.css$/, "") : "";
+    var v = document.createElement("video");
+    v.className = "hero-video";
+    v.muted = true;
+    v.loop = true;
+    v.autoplay = true;
+    v.playsInline = true;
+    v.setAttribute("muted", "");
+    v.setAttribute("playsinline", "");
+    v.setAttribute("aria-hidden", "true");
+    v.preload = "auto";
+    v.src = base + "media/hero-sunrise.mp4";
+    v.addEventListener("canplay", function () {
+      v.classList.add("ready");
+      section.classList.add("has-video");
+    }, { once: true });
+    section.insertBefore(v, section.firstChild);
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting) {
+          var q = v.play();
+          if (q && q.catch) q.catch(function () {});
+        } else v.pause();
+      }).observe(section);
+    }
+  }
+
+  /* POSTECH 사진: 마우스 방향으로 살짝 움직이는 깊이감 */
+  var pv = $(".postech-visual");
+  if (pv && finePointer && !reduceMotion) {
+    var pvMain = $(".pv-main", pv), pvSub = $(".pv-sub", pv);
+    pv.addEventListener("pointermove", function (ev) {
+      var r = pv.getBoundingClientRect();
+      var x = (ev.clientX - r.left) / r.width - 0.5, y = (ev.clientY - r.top) / r.height - 0.5;
+      pvMain.style.translate = (x * -14).toFixed(1) + "px " + (y * -10).toFixed(1) + "px";
+      pvSub.style.translate = (x * 18).toFixed(1) + "px " + (y * 14).toFixed(1) + "px";
+    });
+    pv.addEventListener("pointerleave", function () {
+      pvMain.style.translate = "";
+      pvSub.style.translate = "";
+    });
+  }
+
   var hero = $("section.wg-about-biography");
   if (hero) {
     hero.classList.add("hero-dynamic");
+    var veil = document.createElement("div");
+    veil.className = "hero-veil";
+    veil.setAttribute("aria-hidden", "true");
+    hero.insertBefore(veil, hero.firstChild);
+    heroVideo(hero);
     addAurora(hero);
     neuralField(hero, { density: 13000, max: 95, link: 150, lineAlpha: 0.3, pulses: 14, sparks: 60 });
   }
