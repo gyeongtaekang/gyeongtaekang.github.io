@@ -36,7 +36,7 @@ education:
     - course: M.S. Student, Graduate School of AI (MAI Lab, advisor Sang Hyun Park)
       institution: POSTECH
       year: Entered 2026
-    - course: B.S., Computer Science and Engineering (transferred from Clothing and Textiles)
+    - course: B.S., Computer Science and Engineering
       institution: Jeonbuk National University
       year: ''
 
@@ -63,7 +63,7 @@ user_groups:
   - admin
 ---
 
-I am Gyeongtae Kang, an M.S. student studying medical AI at the POSTECH Graduate School of Artificial Intelligence. My research uses multimodal models that handle images and language together to support diagnosis. I started in Clothing and Textiles, moved through computer science and robotics, and ended up here. I am not especially gifted, but once I set a goal, I keep at it until it is done.
+I am Gyeongtae Kang, an M.S. student studying medical AI at the POSTECH Graduate School of Artificial Intelligence. My research uses multimodal models that handle images and language together to support diagnosis. I came here by way of computer science and robotics. I am not especially gifted, but once I set a goal, I keep at it until it is done.
 
 Put simply, I check whether what an AI writes after looking at an X-ray is actually right, and work on reducing where it is wrong. As an undergraduate I entered hackathons and contests and built websites and apps as a freelancer.
 

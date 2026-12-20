@@ -14,7 +14,7 @@ sections:
         <table class="spec">
         <tr><th>학교</th><th>전공</th><th>비고</th></tr>
         <tr><td>POSTECH 인공지능대학원</td><td>석사과정 (MAI Lab)</td><td>2026년 입학, 재학 중</td></tr>
-        <tr><td>전북대학교</td><td>의류학과 입학, 컴퓨터공학부로 전과해 졸업</td><td>상위 10% 성적 졸업</td></tr>
+        <tr><td>전북대학교</td><td>컴퓨터공학부 졸업</td><td>상위 10% 성적 졸업</td></tr>
         </table>
 
         ### 수상과 성적

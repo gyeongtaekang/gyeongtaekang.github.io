@@ -7,10 +7,10 @@ sections:
     content:
       title: 활동 이력
       items:
-        - title: 전북대학교 의류학과 입학
+        - title: 전북대학교 입학
           date_start: '2020-03-01'
           description: |
-            전북대학교 의류학과 입학
+            전북대학교 입학
 
         - title: 대한민국 육군 복무
           date_start: '2020-10-01'
@@ -18,15 +18,10 @@ sections:
           description: |
             육군 병장 만기 전역
 
-        - title: 전북대학교 의류학과 2학년 학과 수석
+        - title: 전북대학교 학과 수석 (2학년)
           date_start: '2022-09-01'
           description: |
             학과 성적 최우수
-
-        - title: 컴퓨터공학부로 전과
-          date_start: '2022-02-15'
-          description: |
-            의류학과에서 컴퓨터공학부로 전과
 
         - title: 전북대학교 아이디어 해커톤 최우수상
           date_start: '2023-12-01'

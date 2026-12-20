@@ -9,6 +9,13 @@ sections:
     content:
       title: ''
       username: admin
+    design:
+      background:
+        image:
+          filename: 18216.jpg
+          size: cover
+          position: center
+          parallax: false
 
   - block: markdown
     id: tagline
@@ -19,6 +26,90 @@ sections:
     design:
       columns: '1'
 
+  - block: slider
+    content:
+      slides:
+        - title: "<span style=\"font-size:70%\">Research</span>"
+          content: "<span style=\"font-size:70%\">Finding and reducing where medical AI goes wrong</span>"
+          align: center
+          background:
+            image:
+              filename: forest.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "See more →"
+            url: research/
+        - title: "<span style=\"font-size:70%\">Projects and Freelance Work</span>"
+          content: "<span style=\"font-size:70%\">Websites and apps I built, with links</span>"
+          align: center
+          background:
+            image:
+              filename: forest1.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "See more →"
+            url: projects/
+        - title: "<span style=\"font-size:70%\">Awards and Activities</span>"
+          content: "<span style=\"font-size:70%\">Hackathons, contests, a year-by-year record</span>"
+          align: center
+          background:
+            image:
+              filename: forest2.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "See more →"
+            url: campus-life/awards/
+        - title: "<span style=\"font-size:70%\">Life and Hobbies</span>"
+          content: "<span style=\"font-size:70%\">Swimming, running, singing, travel photography</span>"
+          align: center
+          background:
+            image:
+              filename: 런닝.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "See more →"
+            url: life/
+        - title: "<span style=\"font-size:70%\">The Road to Graduate School</span>"
+          content: "<span style=\"font-size:70%\">From Jeonbuk National University to POSTECH</span>"
+          align: center
+          background:
+            image:
+              filename: 공부.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "See more →"
+            url: about/
+    design:
+      slide_height: '350px'
+      is_fullscreen: false
+      loop: true
+      interval: 3500
+
   - block: markdown
     id: path-short
     content:
@@ -27,7 +118,7 @@ sections:
         I was not fast, but I did not stop.
 
         <table class="timeline">
-        <tr><th>Start</th><td>Entered Jeonbuk National University in Clothing and Textiles, and transferred to Computer Science and Engineering after military service.</td></tr>
+        <tr><th>Start</th><td>Entered Jeonbuk National University, and studied Computer Science and Engineering after military service.</td></tr>
         <tr><th>Undergraduate</th><td>Started with a 3.5 GPA in my first semester and graduated in the top 10%. Worked as a lifeguard in summer and at a ski resort in winter while studying.</td></tr>
         <tr><th>Building</th><td>Entered hackathons and contests, and built websites and apps as a freelancer.</td></tr>
         <tr><th>Research</th><td>Started medical AI in an undergraduate lab, and now do research at the POSTECH Graduate School of Artificial Intelligence.</td></tr>

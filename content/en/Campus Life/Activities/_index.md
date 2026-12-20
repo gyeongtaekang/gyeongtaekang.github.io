@@ -7,10 +7,10 @@ sections:
     content:
       title: Activities
       items:
-        - title: Entered JBNU Department of Clothing and Textiles
+        - title: Entered Jeonbuk National University
           date_start: '2020-03-01'
           description: |
-            Entered the Department of Clothing and Textiles at Jeonbuk National University
+            Entered Jeonbuk National University
 
         - title: Military Service, Republic of Korea Army
           date_start: '2020-10-01'
@@ -18,15 +18,10 @@ sections:
           description: |
             Discharged as a sergeant after completing service
 
-        - title: Ranked First in Department (2nd year, Clothing and Textiles)
+        - title: Ranked First in Department (2nd year)
           date_start: '2022-09-01'
           description: |
             Top grades in the department
-
-        - title: Transferred to Computer Science and Engineering
-          date_start: '2022-02-15'
-          description: |
-            Transferred from Clothing and Textiles to Computer Science and Engineering
 
         - title: Grand Prize, JBNU Idea Hackathon
           date_start: '2023-12-01'

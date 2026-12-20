@@ -10,6 +10,13 @@ sections:
     content:
       title: ''
       username: admin
+    design:
+      background:
+        image:
+          filename: 18216.jpg
+          size: cover
+          position: center
+          parallax: false
 
   - block: markdown
     id: tagline
@@ -20,6 +27,90 @@ sections:
     design:
       columns: '1'
 
+  - block: slider
+    content:
+      slides:
+        - title: "<span style=\"font-size:70%\">연구</span>"
+          content: "<span style=\"font-size:70%\">의료 AI가 틀리는 곳을 찾아 줄이는 연구</span>"
+          align: center
+          background:
+            image:
+              filename: forest.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "보러 가기 →"
+            url: research/
+        - title: "<span style=\"font-size:70%\">프로젝트와 외주</span>"
+          content: "<span style=\"font-size:70%\">직접 만든 웹과 앱, 외주 작업 링크</span>"
+          align: center
+          background:
+            image:
+              filename: forest1.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "보러 가기 →"
+            url: projects/
+        - title: "<span style=\"font-size:70%\">수상과 활동</span>"
+          content: "<span style=\"font-size:70%\">해커톤과 공모전, 연도별 기록</span>"
+          align: center
+          background:
+            image:
+              filename: forest2.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "보러 가기 →"
+            url: campus-life/awards/
+        - title: "<span style=\"font-size:70%\">일상과 취미</span>"
+          content: "<span style=\"font-size:70%\">수영, 달리기, 노래, 여행 사진</span>"
+          align: center
+          background:
+            image:
+              filename: 런닝.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "보러 가기 →"
+            url: life/
+        - title: "<span style=\"font-size:70%\">대학원까지</span>"
+          content: "<span style=\"font-size:70%\">전북대에서 POSTECH까지 온 길</span>"
+          align: center
+          background:
+            image:
+              filename: 공부.jpg
+              filters:
+                brightness: 0.4
+            position: center
+            color: '#000'
+          link:
+            icon: arrow-right
+            icon_pack: fas
+            text: "보러 가기 →"
+            url: about/
+    design:
+      slide_height: '350px'
+      is_fullscreen: false
+      loop: true
+      interval: 3500
+
   - block: markdown
     id: path-short
     content:
@@ -28,7 +119,7 @@ sections:
         빠르지는 않았지만 멈추지는 않았습니다.
 
         <table class="timeline">
-        <tr><th>시작</th><td>전북대학교 의류학과에 입학했고, 군 복무를 마친 뒤 컴퓨터공학부로 전과했습니다.</td></tr>
+        <tr><th>시작</th><td>전북대학교에 입학했고, 군 복무를 마친 뒤 컴퓨터공학부에서 공부했습니다.</td></tr>
         <tr><th>학부</th><td>1학년 1학기 학점 3.5에서 시작해 상위 10% 성적으로 졸업했습니다. 여름에는 라이프가드로, 겨울에는 스키장에서 일하며 학교를 다녔습니다.</td></tr>
         <tr><th>만들기</th><td>해커톤과 공모전에 나가고, 프리랜서로 웹과 앱을 만들었습니다.</td></tr>
         <tr><th>연구</th><td>학부 연구실에서 의료 AI를 시작해, 지금은 POSTECH 인공지능대학원에서 연구합니다.</td></tr>
@@ -156,7 +247,7 @@ sections:
       title: 더 보기
       text: |-
         <ul class="nav-list">
-        <li><a href="about/">소개</a><span>전북대 의류학과에서 POSTECH까지, 성격과 가치관, 목표</span></li>
+        <li><a href="about/">소개</a><span>전북대에서 POSTECH까지, 성격과 가치관, 목표</span></li>
         <li><a href="research/">연구</a><span>의료 영상과 언어를 함께 다루는 멀티모달 RAG</span></li>
         <li><a href="projects/">프로젝트와 개발</a><span>프리랜서 개발, 연구실 GPU 모니터링 시스템, 직접 만든 도구</span></li>
         <li><a href="spec/">이력</a><span>학력, 수상과 성적, 어학</span></li>

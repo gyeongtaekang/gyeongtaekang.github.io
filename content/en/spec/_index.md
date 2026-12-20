@@ -14,7 +14,7 @@ sections:
         <table class="spec">
         <tr><th>School</th><th>Program</th><th>Notes</th></tr>
         <tr><td>POSTECH Graduate School of AI</td><td>M.S. (MAI Lab)</td><td>Entered 2026, in progress</td></tr>
-        <tr><td>Jeonbuk National University</td><td>Entered Clothing and Textiles, transferred to and graduated from Computer Science and Engineering</td><td>Graduated in the top 10%</td></tr>
+        <tr><td>Jeonbuk National University</td><td>B.S. in Computer Science and Engineering</td><td>Graduated in the top 10%</td></tr>
         </table>
 
         ### Awards and Grades

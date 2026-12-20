@@ -36,6 +36,18 @@ sections:
         - TOEIC Test Center Map: a survey project collecting information about TOEIC test centers (Google Apps Script)
         - Self-grading TOEIC grammar quiz and vocabulary test pages (HTML)
 
+        ### Work Links
+
+        Sites I built as freelance and personal projects.
+
+        - [Personality test site](https://supermbti.netlify.app/)
+        - [English learning site (modified and redeveloped)](https://abceggs.co.kr/)
+        - [Shopping mall site (feature work)](https://www.shospot.kr/)
+        - [Shopping mall admin page](https://temp1234aa.netlify.app/back-end/)
+        - [Store map with markers and filters (freelance)](https://jkorea0201.cafe24.com/default/AIRIX/franchisee.php)
+        - [JBNU CPU club website](https://lively-kataifi-3d76d7.netlify.app)
+        - [Personal site "Gyeongtae's Development Practice"](https://gyeongtaekang.netlify.app/)
+
         ### Tech Stack
 
         <table class="kv">

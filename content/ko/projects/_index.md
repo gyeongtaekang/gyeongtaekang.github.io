@@ -36,6 +36,18 @@ sections:
         - 토익대동여지도: 토익 고사장 정보를 모으는 설문 프로젝트 (Google Apps Script)
         - 토익 문법 자가 채점 퀴즈와 단어 테스트 웹페이지 (HTML)
 
+        ### 작업 링크
+
+        외주와 개인 프로젝트로 만든 사이트입니다.
+
+        - [심리검사 사이트](https://supermbti.netlify.app/)
+        - [영어 학습 사이트 (수정·재개발)](https://abceggs.co.kr/)
+        - [쇼핑몰 사이트 (기능 수정·제작)](https://www.shospot.kr/)
+        - [쇼핑몰 관리자 페이지](https://temp1234aa.netlify.app/back-end/)
+        - [지점 지도·마커·필터 (외주)](https://jkorea0201.cafe24.com/default/AIRIX/franchisee.php)
+        - [전북대 중앙동아리 CPU 사이트](https://lively-kataifi-3d76d7.netlify.app)
+        - [자기소개 사이트 "경태의 개발연습"](https://gyeongtaekang.netlify.app/)
+
         ### 기술 스택
 
         <table class="kv">

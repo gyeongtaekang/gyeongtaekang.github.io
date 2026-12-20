@@ -35,7 +35,18 @@ sections:
 
         Research is a long effort, so I try to keep a steady rhythm in daily life. I have recently started taking swimming lessons, and before that I kept running regularly. When I want to clear my head I sing, and I read practical books to broaden my thinking.
 
-        I am a planner and a realist by temperament. I try to judge by evidence rather than by feeling, and I like to break a big goal into small steps and keep at it. I think that is how I managed to move from Clothing and Textiles to Computer Science, and then to medical AI research, one step at a time.
+        I am a planner and a realist by temperament. I try to judge by evidence rather than by feeling, and I like to break a big goal into small steps and keep at it. I think that is how I made it to medical AI research, one step at a time.
 
         </div>
+
+  - block: hero
+    content:
+      title: |
+        <span style="font-size:75%">MBTI</span>
+      image:
+        filename: 내mbti.png
+      text: |
+        <span style="font-size:90%">ISTJ. About five years ago it was INFJ. I am most comfortable making a plan and working through it step by step.</span>
+    design:
+      height: '400px'
 ---

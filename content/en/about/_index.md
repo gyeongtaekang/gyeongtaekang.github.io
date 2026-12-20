@@ -9,7 +9,7 @@ sections:
     content:
       title: About
       text: |-
-        I began university in the Department of Clothing and Textiles at Jeonbuk National University. After military service I transferred to Computer Science and Engineering, went on to Robotics and Mechatronics Engineering at DGIST, and am now at the POSTECH Graduate School of Artificial Intelligence. The path looks like it changed several times, but the direction I chose in high school was artificial intelligence from the start.
+        I began university at Jeonbuk National University. After military service I moved into Computer Science and Engineering, went on to Robotics and Mechatronics Engineering at DGIST, and am now at the POSTECH Graduate School of Artificial Intelligence. The path looks like it changed several times, but the direction I chose in high school was artificial intelligence from the start.
 
         Honestly, I am not especially gifted. Things others understood in an hour took me five, and after a first semester I thought I had worked hard in, my GPA was 3.5. I think I got this far because my goal was clear and I was a little more persistent than others.
 
@@ -29,8 +29,8 @@ sections:
         <table class="timeline">
         <tr><th>Childhood</th><td>Grew up fishing in rivers and gathering pine mushrooms and maple sap in the mountains.</td></tr>
         <tr><th>High school</th><td>Heard from visiting speakers that science, technology and AI would change jobs. Decided that a job in AI itself would not disappear, and chose that path.</td></tr>
-        <tr><th>Entering university</th><td>Entered the Department of Clothing and Textiles at Jeonbuk National University. Not out of interest in fashion: the plan was to enter the best school my entrance exam score allowed and then transfer.</td></tr>
-        <tr><th>Military service</th><td>Served in the ROK Army and was discharged as a sergeant. Transferred to Computer Science and Engineering after completing service.</td></tr>
+        <tr><th>Entering university</th><td>Entered Jeonbuk National University. Studying computer science was the goal from the start.</td></tr>
+        <tr><th>Military service</th><td>Served in the ROK Army and was discharged as a sergeant. Began studying Computer Science and Engineering after completing service.</td></tr>
         <tr><th>JBNU Computer Science</th><td>Started with a 3.5 GPA in the first semester and graduated in the top 10%. Ranked first in the department for one semester and received 14 awards. Worked in an undergraduate lab while doing freelance development. The awards include the Grand Prize at the JBNU Idea Hackathon, the Best Pitch Award at the Startup Idea Makethon and an Excellence Award at the SDGs Presentation Contest. From 2024 I did undergraduate research in Professor Kyung-Soo Lee's medical AI lab.</td></tr>
         <tr><th>DGIST</th><td>Entered graduate school in Robotics and Mechatronics Engineering. The professor I applied to was in that department, and the lab focused on deep learning, so the actual work was AI research.</td></tr>
         <tr><th>Spring 2026</th><td>When the lab moved from DGIST to POSTECH, entered the M.S. program at the POSTECH Graduate School of Artificial Intelligence.</td></tr>
