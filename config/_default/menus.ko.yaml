@@ -1,0 +1,19 @@
+main:
+  - name: 소개
+    url: about/
+    weight: 10
+  - name: 연구
+    url: research/
+    weight: 20
+  - name: 프로젝트와 개발
+    url: projects/
+    weight: 30
+  - name: 스펙
+    url: spec/
+    weight: 40
+  - name: 일상과 취미
+    url: life/
+    weight: 50
+  - name: 연락처
+    url: contact/
+    weight: 60

@@ -14,7 +14,7 @@ authors:
 superuser: true
 
 # Role/position
-role: 대학원생
+role: 석사과정
 
 # Organizations/Affiliations
 organizations:
@@ -22,26 +22,23 @@ organizations:
     url: 'https://www.postech.ac.kr'
 
 # Short bio (displayed in user profile at end of posts)
-bio: POSTECH 인공지능대학원 MAI Lab에서 의료 인공지능을 연구합니다. 의료 AI가 그럴듯하게 틀리는 문제를 측정하고, 영상과 문헌 근거로 줄이는 방법을 다룹니다.
+bio: 재능보다 꾸준함으로, 누구나 좋은 의료를 받는 세상을 향해 가는 의료 AI 연구자.
 
 interests:
-  - 의료 영상 인공지능 (흉부 X선)
-  - 의료 비전-언어 모델의 환각 감소
-  - 검색 증강 생성(RAG)의 신뢰성
-  - 에이전트 기반 검증
-  - 판독문 평가 방법론
+  - 의료 영상 판독
+  - 멀티모달 RAG
+  - 에이전트형 RAG
+  - 환각(hallucination) 완화
+  - 불확실성 추정
 
 education:
   courses:
-    - course: 인공지능대학원 (MAI Lab, 지도교수 박상현)
+    - course: 인공지능대학원 석사과정 (MAI Lab, 지도교수 박상현)
       institution: POSTECH(포항공과대학교)
-      year: 재학 중
-    - course: 컴퓨터공학부
-      institution: 전북대학교(JBNU)
-      year: 2020 - 2025
-    - course: 일반계(이공계열)
-      institution: 전주고등학교
-      year: 2016 - 2019
+      year: 2026 입학
+    - course: 컴퓨터공학부 졸업 (의류학과 입학 후 전과)
+      institution: 전북대학교
+      year: ''
 
 # Social/Academic Networking
 social:
@@ -66,10 +63,4 @@ user_groups:
   - admin
 ---
 
-POSTECH 인공지능대학원 MAI Lab(지도교수 박상현)에서 의료 인공지능을 연구합니다. 관심 있는 문제는 하나입니다. 의료 AI는 그럴듯하게 틀립니다. 영상을 보고 쓴 판독문에 없는 소견이 들어가고, 근거를 찾아 주려고 붙인 검색이 오히려 정확도를 떨어뜨리기도 합니다. 저는 이런 오류를 정확히 측정하고, 영상과 문헌 근거를 다시 확인해 줄이는 방법을 연구합니다.
-
-현재는 흉부 X선을 대상으로, 검색 증강 생성(RAG)과 에이전트를 의료 영상에 적용할 때의 신뢰성 문제와 판독문 초안의 근거 기반 검증을 다루고 있습니다. 언어 모델 자체의 환각을 줄이는 연구(어텐션 싱크와 레지스터 토큰)도 수행했습니다.
-
-전북대학교 의류학과에 입학해 컴퓨터공학부로 전과했고, 학부 시절 이경수 교수님의 의료 인공지능 연구실에서 연구를 시작했습니다. 그 전에는 해커톤과 프리랜서 외주로 웹·앱 서비스를 직접 만들었습니다.
-
-연구 밖에서는 요즘 수영을 배우고 있고, 달리기와 노래, 독서로 일상의 리듬을 지킵니다.
+POSTECH 인공지능대학원에서 의료 AI를 연구하는 석사과정 강경태입니다. 영상과 언어를 함께 다루는 멀티모달 모델로 진단을 돕는 연구를 하고 있습니다. 의류학과에서 출발해 컴퓨터공학, 로봇공학을 거쳐 여기까지 왔습니다. 머리가 좋은 편은 아니지만, 목표를 정하면 될 때까지 합니다.

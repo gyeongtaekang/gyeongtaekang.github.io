@@ -10,17 +10,17 @@ baseURL: 'https://gyeongtaekang.github.io/' # Website URL
 
 # Site title and description
 title: "강경태 | 의료 인공지능 연구"
-description: "POSTECH 인공지능대학원 MAI Lab에서 의료 인공지능을 연구하는 강경태의 프로필 사이트입니다. 의료 AI의 환각을 줄이는 연구와 프로젝트, 수상·활동 이력을 정리합니다."
+description: "재능보다 꾸준함으로, 누구나 좋은 의료를 받는 세상을 향해 가는 의료 AI 연구자. POSTECH 인공지능대학원 MAI Lab 석사과정 강경태의 소개 페이지입니다."
 
 # Keywords for search engines
-keywords: ["강경태", "POSTECH", "포스텍", "의료 인공지능", "의료 영상", "비전-언어 모델", "판독문 생성", "전북대학교"]
+keywords: ["강경태", "POSTECH", "포스텍", "MAI Lab", "의료 AI", "비전-언어 모델", "멀티모달 RAG", "전북대학교"]
 
 # Author name
 author: "강경태"
 
 # Open Graph settings (for social media previews)
 params:
-  description: "POSTECH 인공지능대학원 MAI Lab에서 의료 AI의 환각을 줄이는 연구를 하는 강경태의 프로필"
+  description: "재능보다 꾸준함으로, 누구나 좋은 의료를 받는 세상을 향해 가는 의료 AI 연구자 강경태"
   author: "강경태"
   ogImage: "me.jpg"  # 사이트를 대표하는 이미지의 경로
   ogType: "website"

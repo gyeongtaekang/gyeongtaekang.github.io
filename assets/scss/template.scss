@@ -1,62 +1,130 @@
-// 예시: 파스텔 블루 사용
-$primary-bg-color: #A9CCE3;
-$primary-text-color: #3B3C36;
-$link-color: #FF6F61;
-$header-bg-color: #2cb376;
-$header-text-color: #ffffff;
+// 깔끔하고 절제된 스타일. 색은 data/themes/custom.toml의 남색 하나만 쓴다.
 
-// 페이지 헤더 정렬
 .universal-wrapper h1 {
   text-align: center;
 }
 
-// CTA 버튼 중앙 정렬
-.cta-group {
-  justify-content: center;
+// 본문 가독성
+.article-style p,
+.article-style li {
+  line-height: 1.85;
 }
 
-// 전체 배경색 및 텍스트 색상
-body {
-  background-color: $primary-bg-color; // 하늘색 적용
-  color: $primary-text-color;
+.article-style h3 {
+  margin-top: 2.2rem;
+  margin-bottom: 0.8rem;
+  font-size: 1.15rem;
+  font-weight: 600;
 }
 
-// 링크 색상
-a {
-  color: $link-color;
+// 홈 한 줄 소개
+.tagline {
+  margin: 0;
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
 }
 
-// 헤더와 네비게이션의 배경 및 텍스트 색상
-header, nav {
-  background-color: $header-bg-color;
-  color: $header-text-color;
+// 표: 한눈에 보기, 살아온 길, 기술 스택, 학력
+table.kv,
+table.timeline,
+table.spec {
+  width: 100%;
+  margin: 1rem 0 1.5rem;
+  border-collapse: collapse;
+  font-size: 0.97rem;
+
+  th,
+  td {
+    padding: 0.7rem 0.8rem;
+    border: 0;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.22);
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.7;
+  }
+
+  th {
+    font-weight: 600;
+    opacity: 0.75;
+  }
 }
 
-/* 기본 버튼 스타일 */
-.cta-group a {
-  background-color: #3e9a51; /* 기본 배경색 */
-  color: #fff; /* 기본 텍스트 색 */
-  transition: background-color 0.3s ease; /* 호버 효과의 부드러운 전환 */
+table.kv th {
+  width: 8.5em;
+  white-space: nowrap;
 }
 
-/* 호버 시 노란색으로 변경 */
-.cta-group a:hover {
-  background-color: #FFD700; /* 노란색 */
+table.timeline th {
+  width: 11em;
+}
+
+table.spec tr:first-child th {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+@media (max-width: 576px) {
+  table.kv th,
+  table.timeline th {
+    width: auto;
+    white-space: normal;
+  }
+}
+
+// 인용
+.article-style blockquote {
+  margin: 1.5rem 0;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  border-left: 3px solid rgba(128, 128, 128, 0.35);
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+// 홈 더 보기 목록
+ul.nav-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.22);
+  }
+
+  a {
+    display: inline-block;
+    min-width: 9em;
+    font-weight: 600;
+  }
+
+  span {
+    opacity: 0.7;
+  }
+}
+
+// 관심 키워드
+ul.tags-plain {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  li {
+    padding: 0.25rem 0.8rem;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-radius: 999px;
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
 }
 
 .justify-text {
   text-align: justify;
 }
 
-.cta-button {
-  background-color: #3e9a51;
-  color: #fff;
-  padding: 10px 20px;
-  border-radius: 5px;
-  text-decoration: none;
-  transition: background-color 0.3s ease;
-}
-
-.cta-button:hover {
-  background-color: #FFD700;
+// 글 블록은 읽기 좋은 폭으로 좁힌다 (프로필 블록은 그대로)
+.wg-markdown .container {
+  max-width: 880px;
 }

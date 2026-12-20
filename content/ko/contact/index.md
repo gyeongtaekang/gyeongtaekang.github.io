@@ -1,5 +1,5 @@
 ---
-title: Contact
+title: 연락처
 date: 2022-10-24
 
 type: landing
@@ -7,9 +7,9 @@ type: landing
 sections:
   - block: contact
     content:
-      title: Contact
+      title: 연락처
       text: |-
-        <br> <span style="font-size:95%">POSTECH 인공지능대학원 MAI Lab 강경태 </span> <br>
+        POSTECH 인공지능대학원 MAI Lab 강경태
       email: namwon420@naver.com
       phone: 010-4672-1420
       address:

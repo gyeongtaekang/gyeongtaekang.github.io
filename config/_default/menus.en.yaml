@@ -1,0 +1,19 @@
+main:
+  - name: About
+    url: about/
+    weight: 10
+  - name: Research
+    url: research/
+    weight: 20
+  - name: Projects
+    url: projects/
+    weight: 30
+  - name: Background
+    url: spec/
+    weight: 40
+  - name: Life
+    url: life/
+    weight: 50
+  - name: Contact
+    url: contact/
+    weight: 60

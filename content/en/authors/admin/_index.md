@@ -1,6 +1,6 @@
 ---
 # Display name
-title: 강경태
+title: Gyeongtae Kang
 
 # Full Name (for SEO)
 first_name: Gyeongtae
@@ -14,7 +14,7 @@ authors:
 superuser: true
 
 # Role/position
-role: Graduate Student
+role: M.S. Student
 
 # Organizations/Affiliations
 organizations:
@@ -22,26 +22,23 @@ organizations:
     url: 'https://www.postech.ac.kr'
 
 # Short bio (displayed in user profile at end of posts)
-bio: "I study medical AI in the MAI Lab at the POSTECH Graduate School of Artificial Intelligence: measuring where medical AI is convincingly wrong, and reducing those errors with image and literature evidence."
+bio: A medical AI researcher who got here through persistence rather than talent, working toward a world where everyone can get good medical care.
 
 interests:
-  - Medical Imaging AI (Chest X-ray)
-  - Reducing Hallucination in Medical Vision-Language Models
-  - Reliability of Retrieval-Augmented Generation (RAG)
-  - Agent-Based Verification
-  - Report Evaluation Methodology
+  - Medical image interpretation
+  - Multimodal RAG
+  - Agentic RAG
+  - Hallucination mitigation
+  - Uncertainty estimation
 
 education:
   courses:
-    - course: "Graduate School of Artificial Intelligence (MAI Lab, advisor Sang Hyun Park)"
+    - course: M.S. Student, Graduate School of AI (MAI Lab, advisor Sang Hyun Park)
       institution: POSTECH
-      year: Present
-    - course: Computer Science and Engineering
-      institution: Jeonbuk National University (JBNU)
-      year: 2020 - 2025
-    - course: General High School (Science and Engineering Track)
-      institution: Jeonju High School
-      year: 2016 - 2019
+      year: Entered 2026
+    - course: B.S., Computer Science and Engineering (transferred from Clothing and Textiles)
+      institution: Jeonbuk National University
+      year: ''
 
 # Social/Academic Networking
 social:
@@ -66,10 +63,4 @@ user_groups:
   - admin
 ---
 
-I study medical AI in the MAI Lab at the POSTECH Graduate School of Artificial Intelligence, advised by Professor Sang Hyun Park. I care about one problem: medical AI is wrong in convincing ways. A report written from an image can include findings that are not there, and retrieval added to supply evidence can lower accuracy instead. I work on measuring these errors precisely and reducing them by checking the image and the literature again.
-
-My current work is on chest X-rays: the reliability of retrieval-augmented generation (RAG) and agents applied to medical images, and evidence-based verification of report drafts. I have also worked on reducing hallucination in language models themselves, through attention sinks and register tokens.
-
-I entered Jeonbuk National University in Clothing and Textiles and transferred to Computer Science and Engineering, where I began research as an undergraduate in Professor Kyung-Soo Lee's medical AI lab. Before that, I built web and app services through hackathons and freelance work.
-
-Outside the lab, I have recently started swimming, and I keep my daily rhythm with running, singing, and reading.
+I am Gyeongtae Kang, an M.S. student studying medical AI at the POSTECH Graduate School of Artificial Intelligence. My research uses multimodal models that handle images and language together to support diagnosis. I started in Clothing and Textiles, moved through computer science and robotics, and ended up here. I am not especially gifted, but once I set a goal, I keep at it until it is done.

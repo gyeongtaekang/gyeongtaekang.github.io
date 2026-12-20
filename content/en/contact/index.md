@@ -9,7 +9,7 @@ sections:
     content:
       title: Contact
       text: |-
-        <br> <span style="font-size:95%">Gyeongtae Kang, MAI Lab, POSTECH Graduate School of Artificial Intelligence</span> <br>
+        Gyeongtae Kang, MAI Lab, POSTECH Graduate School of Artificial Intelligence
       email: namwon420@naver.com
       phone: 010-4672-1420
       address:
