@@ -2065,3 +2065,241 @@ img.featured-image {
   margin-right: auto;
   object-fit: contain;
 }
+
+/* 세로 사진을 카드·목록의 가로 틀에 맞춰 잘라, 제목과 요약이 사진 바로 아래에 오게 */
+.card-image img.img-portrait {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 22%;
+}
+
+.stream-item img.thumb-portrait {
+  width: 150px !important;
+  height: 113px !important;
+  max-width: none;
+  object-fit: cover;
+}
+
+/* =========================================================
+   한글 조판 다듬기: 단어 중간에서 줄이 바뀌지 않게
+   ========================================================= */
+html:lang(ko) body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* 표의 항목 이름(사는 곳, 연구 분야, AI 연구…)은 한 줄로 */
+table.kv th,
+table.timeline th {
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  table.kv th,
+  table.kv td {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
+
+/* =========================================================
+   연락처: 큰 지도 카드
+   ========================================================= */
+.contact-map {
+  position: relative;
+  margin-top: 32px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(15, 27, 45, 0.08);
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: clamp(380px, 58vh, 560px);
+  border: 0;
+}
+
+body.dark .contact-map {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark .contact-map iframe {
+  filter: invert(0.9) hue-rotate(180deg) saturate(0.75) brightness(0.95);
+}
+
+.map-chip {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: calc(100% - 40px);
+  padding: 14px 16px 14px 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: var(--shadow-md);
+}
+
+body.dark .map-chip {
+  background: rgba(16, 22, 34, 0.88);
+}
+
+.map-pin {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, #ff6b3d, #ffb547);
+  box-shadow: 0 6px 18px rgba(255, 107, 61, 0.35);
+}
+
+.map-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.map-text strong {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+body.dark .map-text strong {
+  color: #f1f4f9;
+}
+
+.map-text span {
+  font-size: 0.85rem;
+  color: var(--muted, #6b7280);
+}
+
+.map-btn {
+  flex: none;
+  margin-left: 6px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff !important;
+  background: var(--ink);
+  text-decoration: none !important;
+  transition: transform 0.25s var(--ease), background 0.25s;
+}
+
+.map-btn:hover {
+  transform: translateY(-2px);
+  background: #1f4e79;
+}
+
+.map-btn i {
+  font-size: 0.75em;
+  margin-left: 4px;
+}
+
+@media (max-width: 767.98px) {
+  .contact-map iframe {
+    height: 340px;
+  }
+
+  .map-chip {
+    position: static;
+    max-width: none;
+    flex-wrap: wrap;
+    border-radius: 0;
+    box-shadow: none;
+    background: var(--surface);
+  }
+
+  .map-btn {
+    margin-left: 58px;
+  }
+}
+
+/* 수상 표: 휴대폰에서는 한 줄씩 카드처럼 (수상명 위, 주관·시기 아래) */
+@media (max-width: 575.98px) {
+  table.spec.awards,
+  table.spec.awards tbody,
+  table.spec.awards tr,
+  table.spec.awards td {
+    display: block;
+    width: 100%;
+  }
+
+  table.spec.awards tr:first-child {
+    display: none;
+  }
+
+  table.spec.awards tr {
+    padding: 14px 18px;
+    border-bottom: 1px solid rgba(15, 27, 45, 0.07);
+  }
+
+  table.spec.awards tr:last-child {
+    border-bottom: 0;
+  }
+
+  table.spec.awards td {
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  table.spec.awards td:first-child {
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  body.dark table.spec.awards td:first-child {
+    color: #f1f4f9;
+  }
+
+  table.spec.awards td:nth-child(2),
+  table.spec.awards td:nth-child(3) {
+    display: inline;
+    width: auto;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  table.spec.awards td:nth-child(3)::before {
+    content: " · ";
+  }
+}
+
+/* 수상 상세 카드: 설명 줄을 제목과 같은 선에 맞추고 위계 정리 */
+.card.experience.course .card-body {
+  padding: 18px 22px;
+}
+
+.card.experience.course .card-text {
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+  font-size: 15px !important;
+  line-height: 1.6;
+  color: #3a4556 !important;
+}
+
+.card.experience.course .card-text p {
+  margin: 0;
+  font-size: inherit !important;
+  color: inherit !important;
+}
+
+body.dark .card.experience.course .card-text {
+  color: #c9d1dc !important;
+}
